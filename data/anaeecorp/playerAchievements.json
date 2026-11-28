@@ -1,9 +1,9 @@
 {
   "version": "1.0.0",
-  "generatedAt": "2026-11-22T22:41:51.732Z",
+  "generatedAt": "2026-11-28T23:58:29.823Z",
   "teamName": "Anaee Corp",
   "totalPlayers": 44,
-  "totalGames": 185,
+  "totalGames": 193,
   "recentGamesCount": 15,
   "categories": {
     "victories": {
@@ -4735,20 +4735,19 @@
     "76561198007547842": {
       "playerId": "76561198007547842",
       "playerName": "axelwlt",
-      "totalUnlocked": 68,
+      "totalUnlocked": 72,
       "achievements": [
         {
           "id": "victories-villageois",
-          "currentValue": 55,
-          "recentValue": 7,
+          "currentValue": 58,
+          "recentValue": 6,
           "recentGameIds": [
-            "Botmog-20261114222658",
-            "Botmog-20261115203517",
-            "Botmog-20261115212338",
-            "Botmog-20261115214003",
             "Botmog-20261122201235",
             "Botmog-20261122211637",
-            "Botmog-20261122213826"
+            "Botmog-20261122213826",
+            "Holdener-20261128204111",
+            "Holdener-20261128205256",
+            "Holdener-20261128232557"
           ],
           "unlockedLevels": [
             {
@@ -4787,7 +4786,7 @@
             "subLevel": 3,
             "threshold": 70
           },
-          "progress": 0.7857142857142857
+          "progress": 0.8285714285714286
         },
         {
           "id": "victories-loup",
@@ -4820,9 +4819,11 @@
         },
         {
           "id": "victories-solo",
-          "currentValue": 2,
-          "recentValue": 0,
-          "recentGameIds": [],
+          "currentValue": 3,
+          "recentValue": 1,
+          "recentGameIds": [
+            "Holdener-20261128215130"
+          ],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -4835,14 +4836,20 @@
               "subLevel": 2,
               "threshold": 2,
               "unlockedAtGame": "Botmog-20261114210146"
+            },
+            {
+              "tier": "bronze",
+              "subLevel": 3,
+              "threshold": 3,
+              "unlockedAtGame": "Holdener-20261128215130"
             }
           ],
           "nextLevel": {
-            "tier": "bronze",
-            "subLevel": 3,
-            "threshold": 3
+            "tier": "argent",
+            "subLevel": 1,
+            "threshold": 5
           },
-          "progress": 0.6666666666666666
+          "progress": 0.6
         },
         {
           "id": "vegan-wolf",
@@ -4926,11 +4933,11 @@
         },
         {
           "id": "speed-run",
-          "currentValue": 8,
+          "currentValue": 9,
           "recentValue": 2,
           "recentGameIds": [
-            "Botmog-20261114222658",
-            "Botmog-20261122222929"
+            "Botmog-20261122222929",
+            "Holdener-20261128204111"
           ],
           "unlockedLevels": [
             {
@@ -4951,7 +4958,7 @@
             "subLevel": 3,
             "threshold": 10
           },
-          "progress": 0.8
+          "progress": 0.9
         },
         {
           "id": "remede-de-loup",
@@ -5155,9 +5162,8 @@
         {
           "id": "wolf-kills",
           "currentValue": 43,
-          "recentValue": 7,
+          "recentValue": 6,
           "recentGameIds": [
-            "Botmog-20261115205431",
             "Botmog-20261122204455",
             "Botmog-20261122222929"
           ],
@@ -5196,16 +5202,18 @@
         },
         {
           "id": "hunter-kill-enemy",
-          "currentValue": 1,
-          "recentValue": 0,
-          "recentGameIds": [],
+          "currentValue": 2,
+          "recentValue": 1,
+          "recentGameIds": [
+            "Holdener-20261128232557"
+          ],
           "unlockedLevels": [],
           "nextLevel": {
             "tier": "bronze",
             "subLevel": 1,
             "threshold": 5
           },
-          "progress": 0.2
+          "progress": 0.4
         },
         {
           "id": "hunter-kill-villager",
@@ -5244,6 +5252,28 @@
               "subLevel": 1,
               "threshold": 1,
               "unlockedAtGame": "Karnarok-20261018191037"
+            }
+          ],
+          "nextLevel": {
+            "tier": "argent",
+            "subLevel": 1,
+            "threshold": 3
+          },
+          "progress": 0.3333333333333333
+        },
+        {
+          "id": "hunter-kills-last-wolf",
+          "currentValue": 1,
+          "recentValue": 1,
+          "recentGameIds": [
+            "Holdener-20261128232557"
+          ],
+          "unlockedLevels": [
+            {
+              "tier": "bronze",
+              "subLevel": 1,
+              "threshold": 1,
+              "unlockedAtGame": "Holdener-20261128232557"
             }
           ],
           "nextLevel": {
@@ -5316,10 +5346,8 @@
         {
           "id": "revenge-kill",
           "currentValue": 4,
-          "recentValue": 1,
-          "recentGameIds": [
-            "Botmog-20261115205431"
-          ],
+          "recentValue": 0,
+          "recentGameIds": [],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -5377,30 +5405,39 @@
         },
         {
           "id": "solo-master",
-          "currentValue": 2,
-          "recentValue": 0,
-          "recentGameIds": [],
+          "currentValue": 3,
+          "recentValue": 1,
+          "recentGameIds": [
+            "Holdener-20261128215130"
+          ],
           "unlockedLevels": [
             {
               "tier": "bronze",
               "subLevel": 1,
               "threshold": 1,
               "unlockedAtGame": "Botmog-20260730203438"
+            },
+            {
+              "tier": "argent",
+              "subLevel": 1,
+              "threshold": 3,
+              "unlockedAtGame": "Holdener-20261128215130"
             }
           ],
           "nextLevel": {
-            "tier": "argent",
+            "tier": "or",
             "subLevel": 1,
-            "threshold": 3
+            "threshold": 6
           },
-          "progress": 0.6666666666666666
+          "progress": 0.5
         },
         {
           "id": "villageois-top-loot",
-          "currentValue": 13,
-          "recentValue": 1,
+          "currentValue": 15,
+          "recentValue": 2,
           "recentGameIds": [
-            "Botmog-20261115203517"
+            "Holdener-20261128204111",
+            "Holdener-20261128222457"
           ],
           "unlockedLevels": [
             {
@@ -5414,14 +5451,20 @@
               "subLevel": 1,
               "threshold": 10,
               "unlockedAtGame": "Botmog-20261029224247"
+            },
+            {
+              "tier": "or",
+              "subLevel": 1,
+              "threshold": 15,
+              "unlockedAtGame": "Holdener-20261128222457"
             }
           ],
           "nextLevel": {
-            "tier": "or",
+            "tier": "lycans",
             "subLevel": 1,
-            "threshold": 15
+            "threshold": 30
           },
-          "progress": 0.8666666666666667
+          "progress": 0.5
         },
         {
           "id": "max-loot-single-game",
@@ -5466,12 +5509,12 @@
         },
         {
           "id": "spider-man-pointing",
-          "currentValue": 20,
+          "currentValue": 21,
           "recentValue": 3,
           "recentGameIds": [
-            "Botmog-20261115210700",
             "Botmog-20261122211637",
-            "Botmog-20261122213826"
+            "Botmog-20261122213826",
+            "Holdener-20261128204111"
           ],
           "unlockedLevels": [
             {
@@ -5504,7 +5547,7 @@
             "subLevel": 2,
             "threshold": 30
           },
-          "progress": 0.6666666666666666
+          "progress": 0.7
         },
         {
           "id": "misunderstood",
@@ -5561,10 +5604,11 @@
         },
         {
           "id": "meneur",
-          "currentValue": 25,
-          "recentValue": 1,
+          "currentValue": 26,
+          "recentValue": 2,
           "recentGameIds": [
-            "Botmog-20261122211637"
+            "Botmog-20261122211637",
+            "Holdener-20261128204111"
           ],
           "unlockedLevels": [
             {
@@ -5607,7 +5651,7 @@
               "tier": "or",
               "subLevel": 1,
               "threshold": 25,
-              "unlockedAtGame": "Botmog-20261122211637"
+              "unlockedAtGame": "Holdener-20261128204111"
             }
           ],
           "nextLevel": {
@@ -5615,7 +5659,7 @@
             "subLevel": 2,
             "threshold": 30
           },
-          "progress": 0.8333333333333334
+          "progress": 0.8666666666666667
         },
         {
           "id": "democrat",
@@ -5648,7 +5692,7 @@
           "currentValue": 1,
           "recentValue": 1,
           "recentGameIds": [
-            "Botmog-20261114222658"
+            "Botmog-20261122201235"
           ],
           "unlockedLevels": [
             {
@@ -7932,20 +7976,20 @@
     "76561198064367175": {
       "playerId": "76561198064367175",
       "playerName": "Holdener",
-      "totalUnlocked": 83,
+      "totalUnlocked": 86,
       "achievements": [
         {
           "id": "victories-villageois",
-          "currentValue": 46,
+          "currentValue": 50,
           "recentValue": 7,
           "recentGameIds": [
-            "Botmog-20261108223559",
-            "Botmog-20261115203517",
-            "Botmog-20261115212338",
-            "Botmog-20261115214003",
             "Botmog-20261122211637",
             "Botmog-20261122213826",
-            "Botmog-20261122221720"
+            "Botmog-20261122221720",
+            "Holdener-20261128211417",
+            "Holdener-20261128224151",
+            "Holdener-20261128231017",
+            "Holdener-20261128232557"
           ],
           "unlockedLevels": [
             {
@@ -7971,22 +8015,26 @@
               "subLevel": 1,
               "threshold": 30,
               "unlockedAtGame": "Holdener-20260924193455"
+            },
+            {
+              "tier": "argent",
+              "subLevel": 2,
+              "threshold": 50,
+              "unlockedAtGame": "Holdener-20261128232557"
             }
           ],
           "nextLevel": {
             "tier": "argent",
-            "subLevel": 2,
-            "threshold": 50
+            "subLevel": 3,
+            "threshold": 70
           },
-          "progress": 0.92
+          "progress": 0.7142857142857143
         },
         {
           "id": "victories-loup",
           "currentValue": 11,
-          "recentValue": 1,
-          "recentGameIds": [
-            "Botmog-20261115210700"
-          ],
+          "recentValue": 0,
+          "recentGameIds": [],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -8151,10 +8199,8 @@
         {
           "id": "wolf-sabotages",
           "currentValue": 38,
-          "recentValue": 3,
-          "recentGameIds": [
-            "Botmog-20261115210700"
-          ],
+          "recentValue": 0,
+          "recentGameIds": [],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -8304,9 +8350,15 @@
         },
         {
           "id": "deaths-all-zones",
-          "currentValue": 7,
-          "recentValue": 0,
-          "recentGameIds": [],
+          "currentValue": 8,
+          "recentValue": 1,
+          "recentGameIds": [
+            "Botmog-20261122201235",
+            "Holdener-20261128222457",
+            "Botmog-20261122222929",
+            "Botmog-20261122204455",
+            "Botmog-20261122221720"
+          ],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -8326,7 +8378,7 @@
             "subLevel": 1,
             "threshold": 10
           },
-          "progress": 0.7
+          "progress": 0.8
         },
         {
           "id": "idiot-survived-with-votes",
@@ -8376,11 +8428,10 @@
         },
         {
           "id": "wolf-kills",
-          "currentValue": 48,
-          "recentValue": 4,
+          "currentValue": 51,
+          "recentValue": 3,
           "recentGameIds": [
-            "Botmog-20261115205431",
-            "Botmog-20261115210700"
+            "Holdener-20261128215130"
           ],
           "unlockedLevels": [
             {
@@ -8405,15 +8456,21 @@
               "tier": "argent",
               "subLevel": 1,
               "threshold": 30,
-              "unlockedAtGame": "Botmog-20261115210700"
+              "unlockedAtGame": "Holdener-20261128215130"
+            },
+            {
+              "tier": "argent",
+              "subLevel": 2,
+              "threshold": 50,
+              "unlockedAtGame": "Holdener-20261128215130"
             }
           ],
           "nextLevel": {
             "tier": "argent",
-            "subLevel": 2,
-            "threshold": 50
+            "subLevel": 3,
+            "threshold": 70
           },
-          "progress": 0.96
+          "progress": 0.7285714285714285
         },
         {
           "id": "hunter-kill-enemy",
@@ -8431,10 +8488,8 @@
         {
           "id": "consecutive-same-victim-kill",
           "currentValue": 4,
-          "recentValue": 1,
-          "recentGameIds": [
-            "Botmog-20261115210700"
-          ],
+          "recentValue": 0,
+          "recentGameIds": [],
           "unlockedLevels": [],
           "nextLevel": {
             "tier": "bronze",
@@ -8484,16 +8539,25 @@
         },
         {
           "id": "same-color-kills",
-          "currentValue": 2,
-          "recentValue": 0,
-          "recentGameIds": [],
-          "unlockedLevels": [],
+          "currentValue": 3,
+          "recentValue": 1,
+          "recentGameIds": [
+            "Holdener-20261128215130"
+          ],
+          "unlockedLevels": [
+            {
+              "tier": "bronze",
+              "subLevel": 1,
+              "threshold": 3,
+              "unlockedAtGame": "Holdener-20261128215130"
+            }
+          ],
           "nextLevel": {
-            "tier": "bronze",
+            "tier": "argent",
             "subLevel": 1,
-            "threshold": 3
+            "threshold": 8
           },
-          "progress": 0.6666666666666666
+          "progress": 0.375
         },
         {
           "id": "revenge-kill",
@@ -8537,10 +8601,10 @@
         },
         {
           "id": "villageois-top-loot",
-          "currentValue": 19,
+          "currentValue": 20,
           "recentValue": 1,
           "recentGameIds": [
-            "Botmog-20261108223559"
+            "Holdener-20261128211417"
           ],
           "unlockedLevels": [
             {
@@ -8567,14 +8631,14 @@
             "subLevel": 1,
             "threshold": 30
           },
-          "progress": 0.6333333333333333
+          "progress": 0.6666666666666666
         },
         {
           "id": "max-loot-single-game",
           "currentValue": 755,
-          "recentValue": 355,
+          "recentValue": 415,
           "recentGameIds": [
-            "Botmog-20261108223559"
+            "Holdener-20261128211417"
           ],
           "unlockedLevels": [
             {
@@ -8599,9 +8663,11 @@
         },
         {
           "id": "wolf-transform-kill-nights",
-          "currentValue": 13,
-          "recentValue": 0,
-          "recentGameIds": [],
+          "currentValue": 14,
+          "recentValue": 1,
+          "recentGameIds": [
+            "Holdener-20261128215130"
+          ],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -8621,14 +8687,13 @@
             "subLevel": 1,
             "threshold": 15
           },
-          "progress": 0.8666666666666667
+          "progress": 0.9333333333333333
         },
         {
           "id": "spider-man-pointing",
           "currentValue": 17,
-          "recentValue": 3,
+          "recentValue": 2,
           "recentGameIds": [
-            "Botmog-20261115201533",
             "Botmog-20261122204455",
             "Botmog-20261122211637"
           ],
@@ -8741,9 +8806,11 @@
         },
         {
           "id": "lone-non-voter",
-          "currentValue": 5,
-          "recentValue": 0,
-          "recentGameIds": [],
+          "currentValue": 6,
+          "recentValue": 1,
+          "recentGameIds": [
+            "Holdener-20261128232557"
+          ],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -8763,15 +8830,16 @@
             "subLevel": 1,
             "threshold": 8
           },
-          "progress": 0.625
+          "progress": 0.75
         },
         {
           "id": "meneur",
-          "currentValue": 16,
-          "recentValue": 2,
+          "currentValue": 18,
+          "recentValue": 4,
           "recentGameIds": [
             "Botmog-20261122211637",
-            "Botmog-20261122213826"
+            "Botmog-20261122213826",
+            "Holdener-20261128224151"
           ],
           "unlockedLevels": [
             {
@@ -8802,7 +8870,7 @@
               "tier": "argent",
               "subLevel": 2,
               "threshold": 15,
-              "unlockedAtGame": "Botmog-20261122213826"
+              "unlockedAtGame": "Holdener-20261128224151"
             }
           ],
           "nextLevel": {
@@ -8810,7 +8878,7 @@
             "subLevel": 3,
             "threshold": 20
           },
-          "progress": 0.8
+          "progress": 0.9
         },
         {
           "id": "stubborn",
@@ -8837,7 +8905,7 @@
           "currentValue": 12,
           "recentValue": 1,
           "recentGameIds": [
-            "Botmog-20261108223559"
+            "Botmog-20261122211637"
           ],
           "unlockedLevels": [
             {
@@ -8907,10 +8975,8 @@
         {
           "id": "winning-months",
           "currentValue": 1,
-          "recentValue": 1,
-          "recentGameIds": [
-            "Botmog-20261122222929"
-          ],
+          "recentValue": 0,
+          "recentGameIds": [],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -9970,21 +10036,20 @@
     "76561199216324750": {
       "playerId": "76561199216324750",
       "playerName": "MôA",
-      "totalUnlocked": 79,
+      "totalUnlocked": 80,
       "achievements": [
         {
           "id": "victories-villageois",
-          "currentValue": 43,
-          "recentValue": 8,
+          "currentValue": 48,
+          "recentValue": 7,
           "recentGameIds": [
-            "Botmog-20261114211942",
-            "Botmog-20261114220746",
-            "Botmog-20261114222658",
-            "Botmog-20261115203517",
-            "Botmog-20261115205431",
-            "Botmog-20261115212338",
             "Botmog-20261115214003",
-            "Botmog-20261122211637"
+            "Botmog-20261122211637",
+            "Holdener-20261128204111",
+            "Holdener-20261128205256",
+            "Holdener-20261128211417",
+            "Holdener-20261128224151",
+            "Holdener-20261128231017"
           ],
           "unlockedLevels": [
             {
@@ -10017,7 +10082,7 @@
             "subLevel": 2,
             "threshold": 50
           },
-          "progress": 0.86
+          "progress": 0.96
         },
         {
           "id": "victories-loup",
@@ -10121,10 +10186,10 @@
         },
         {
           "id": "speed-run",
-          "currentValue": 7,
+          "currentValue": 8,
           "recentValue": 1,
           "recentGameIds": [
-            "Botmog-20261114222658"
+            "Holdener-20261128204111"
           ],
           "unlockedLevels": [
             {
@@ -10145,7 +10210,7 @@
             "subLevel": 3,
             "threshold": 10
           },
-          "progress": 0.7
+          "progress": 0.8
         },
         {
           "id": "lost-after-camp-switch",
@@ -10169,10 +10234,11 @@
         },
         {
           "id": "wolf-sabotages",
-          "currentValue": 39,
-          "recentValue": 4,
+          "currentValue": 43,
+          "recentValue": 8,
           "recentGameIds": [
-            "Botmog-20261122221720"
+            "Botmog-20261122221720",
+            "Holdener-20261128232557"
           ],
           "unlockedLevels": [
             {
@@ -10197,33 +10263,39 @@
               "tier": "argent",
               "subLevel": 1,
               "threshold": 10,
-              "unlockedAtGame": "Botmog-20261122221720"
+              "unlockedAtGame": "Holdener-20261128232557"
             },
             {
               "tier": "argent",
               "subLevel": 2,
               "threshold": 15,
-              "unlockedAtGame": "Botmog-20261122221720"
+              "unlockedAtGame": "Holdener-20261128232557"
             },
             {
               "tier": "argent",
               "subLevel": 3,
               "threshold": 20,
-              "unlockedAtGame": "Botmog-20261122221720"
+              "unlockedAtGame": "Holdener-20261128232557"
             },
             {
               "tier": "or",
               "subLevel": 1,
               "threshold": 30,
-              "unlockedAtGame": "Botmog-20261122221720"
+              "unlockedAtGame": "Holdener-20261128232557"
+            },
+            {
+              "tier": "or",
+              "subLevel": 2,
+              "threshold": 40,
+              "unlockedAtGame": "Holdener-20261128232557"
             }
           ],
           "nextLevel": {
             "tier": "or",
-            "subLevel": 2,
-            "threshold": 40
+            "subLevel": 3,
+            "threshold": 50
           },
-          "progress": 0.975
+          "progress": 0.86
         },
         {
           "id": "alakazam",
@@ -10287,10 +10359,8 @@
         {
           "id": "death-turn1",
           "currentValue": 9,
-          "recentValue": 1,
-          "recentGameIds": [
-            "Botmog-20261115210700"
-          ],
+          "recentValue": 0,
+          "recentGameIds": [],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -10561,10 +10631,8 @@
         {
           "id": "hunter-killed-by-wolf",
           "currentValue": 8,
-          "recentValue": 3,
+          "recentValue": 1,
           "recentGameIds": [
-            "Botmog-20261114211942",
-            "Botmog-20261114214348",
             "Botmog-20261122204455"
           ],
           "unlockedLevels": [
@@ -10585,10 +10653,8 @@
         {
           "id": "assassin-potion-kill-enemy",
           "currentValue": 1,
-          "recentValue": 1,
-          "recentGameIds": [
-            "Botmog-20261114220746"
-          ],
+          "recentValue": 0,
+          "recentGameIds": [],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -10646,10 +10712,8 @@
         {
           "id": "revenge-kill",
           "currentValue": 2,
-          "recentValue": 1,
-          "recentGameIds": [
-            "Botmog-20261114220746"
-          ],
+          "recentValue": 0,
+          "recentGameIds": [],
           "unlockedLevels": [],
           "nextLevel": {
             "tier": "bronze",
@@ -10720,9 +10784,11 @@
         },
         {
           "id": "loup-devin-ultimate",
-          "currentValue": 4,
-          "recentValue": 0,
-          "recentGameIds": [],
+          "currentValue": 5,
+          "recentValue": 1,
+          "recentGameIds": [
+            "Holdener-20261128232557"
+          ],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -10742,7 +10808,7 @@
             "subLevel": 1,
             "threshold": 8
           },
-          "progress": 0.5
+          "progress": 0.625
         },
         {
           "id": "solo-master",
@@ -10772,9 +10838,11 @@
         },
         {
           "id": "villageois-top-loot",
-          "currentValue": 8,
-          "recentValue": 0,
-          "recentGameIds": [],
+          "currentValue": 9,
+          "recentValue": 1,
+          "recentGameIds": [
+            "Holdener-20261128231017"
+          ],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -10788,7 +10856,7 @@
             "subLevel": 1,
             "threshold": 10
           },
-          "progress": 0.8
+          "progress": 0.9
         },
         {
           "id": "max-loot-single-game",
@@ -10814,9 +10882,12 @@
         },
         {
           "id": "spider-man-pointing",
-          "currentValue": 15,
-          "recentValue": 0,
-          "recentGameIds": [],
+          "currentValue": 17,
+          "recentValue": 2,
+          "recentGameIds": [
+            "Holdener-20261128204111",
+            "Holdener-20261128205256"
+          ],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -10842,7 +10913,7 @@
             "subLevel": 1,
             "threshold": 20
           },
-          "progress": 0.75
+          "progress": 0.85
         },
         {
           "id": "misunderstood",
@@ -10874,13 +10945,15 @@
         },
         {
           "id": "meneur",
-          "currentValue": 15,
-          "recentValue": 4,
+          "currentValue": 18,
+          "recentValue": 6,
           "recentGameIds": [
-            "Botmog-20261114222658",
             "Botmog-20261115214003",
             "Botmog-20261122204455",
-            "Botmog-20261122222929"
+            "Botmog-20261122222929",
+            "Holdener-20261128204111",
+            "Holdener-20261128215130",
+            "Holdener-20261128231017"
           ],
           "unlockedLevels": [
             {
@@ -10911,7 +10984,7 @@
               "tier": "argent",
               "subLevel": 2,
               "threshold": 15,
-              "unlockedAtGame": "Botmog-20261122222929"
+              "unlockedAtGame": "Holdener-20261128204111"
             }
           ],
           "nextLevel": {
@@ -10919,7 +10992,7 @@
             "subLevel": 3,
             "threshold": 20
           },
-          "progress": 0.75
+          "progress": 0.9
         },
         {
           "id": "democrat",
@@ -10966,9 +11039,9 @@
           "currentValue": 8,
           "recentValue": 3,
           "recentGameIds": [
-            "Botmog-20261114211942",
-            "Botmog-20261115203517",
-            "Botmog-20261122211637"
+            "Botmog-20261115214003",
+            "Botmog-20261122211637",
+            "Holdener-20261128204111"
           ],
           "unlockedLevels": [
             {
@@ -11050,10 +11123,8 @@
         {
           "id": "juste-un-dernier-verre",
           "currentValue": 3,
-          "recentValue": 1,
-          "recentGameIds": [
-            "Botmog-20261114220746"
-          ],
+          "recentValue": 0,
+          "recentGameIds": [],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -11078,10 +11149,8 @@
         {
           "id": "collectionneur",
           "currentValue": 7,
-          "recentValue": 1,
-          "recentGameIds": [
-            "Botmog-20261114220746"
-          ],
+          "recentValue": 0,
+          "recentGameIds": [],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -11108,18 +11177,19 @@
     "76561198330793890": {
       "playerId": "76561198330793890",
       "playerName": "Stacy176",
-      "totalUnlocked": 60,
+      "totalUnlocked": 62,
       "achievements": [
         {
           "id": "victories-villageois",
-          "currentValue": 34,
-          "recentValue": 5,
+          "currentValue": 38,
+          "recentValue": 6,
           "recentGameIds": [
-            "Botmog-20261108203601",
-            "Botmog-20261108222105",
-            "Botmog-20261108223559",
             "Botmog-20261122211637",
-            "Botmog-20261122221720"
+            "Botmog-20261122221720",
+            "Holdener-20261128205256",
+            "Holdener-20261128224151",
+            "Holdener-20261128231017",
+            "Holdener-20261128232557"
           ],
           "unlockedLevels": [
             {
@@ -11152,7 +11222,7 @@
             "subLevel": 2,
             "threshold": 50
           },
-          "progress": 0.68
+          "progress": 0.76
         },
         {
           "id": "victories-loup",
@@ -11280,10 +11350,8 @@
         {
           "id": "wolf-sabotages",
           "currentValue": 4,
-          "recentValue": 1,
-          "recentGameIds": [
-            "Botmog-20261108225528"
-          ],
+          "recentValue": 0,
+          "recentGameIds": [],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -11340,10 +11408,11 @@
         },
         {
           "id": "death-turn1",
-          "currentValue": 4,
-          "recentValue": 1,
+          "currentValue": 5,
+          "recentValue": 2,
           "recentGameIds": [
-            "Botmog-20261122215948"
+            "Botmog-20261122215948",
+            "Holdener-20261128204111"
           ],
           "unlockedLevels": [
             {
@@ -11351,14 +11420,20 @@
               "subLevel": 1,
               "threshold": 3,
               "unlockedAtGame": "Botmog-20261025212654"
+            },
+            {
+              "tier": "bronze",
+              "subLevel": 2,
+              "threshold": 5,
+              "unlockedAtGame": "Holdener-20261128204111"
             }
           ],
           "nextLevel": {
             "tier": "bronze",
-            "subLevel": 2,
-            "threshold": 5
+            "subLevel": 3,
+            "threshold": 10
           },
-          "progress": 0.8
+          "progress": 0.5
         },
         {
           "id": "voted-as-villager",
@@ -11382,9 +11457,11 @@
         },
         {
           "id": "avenger-death",
-          "currentValue": 1,
-          "recentValue": 0,
-          "recentGameIds": [],
+          "currentValue": 2,
+          "recentValue": 1,
+          "recentGameIds": [
+            "Holdener-20261128205256"
+          ],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -11398,7 +11475,7 @@
             "subLevel": 2,
             "threshold": 3
           },
-          "progress": 0.3333333333333333
+          "progress": 0.6666666666666666
         },
         {
           "id": "deaths-all-zones",
@@ -11415,13 +11492,13 @@
         },
         {
           "id": "wolf-kills",
-          "currentValue": 33,
-          "recentValue": 8,
+          "currentValue": 39,
+          "recentValue": 12,
           "recentGameIds": [
-            "Botmog-20261108225528",
             "Botmog-20261122201235",
             "Botmog-20261122213826",
-            "Botmog-20261122222929"
+            "Botmog-20261122222929",
+            "Holdener-20261128211417"
           ],
           "unlockedLevels": [
             {
@@ -11446,7 +11523,7 @@
               "tier": "argent",
               "subLevel": 1,
               "threshold": 30,
-              "unlockedAtGame": "Botmog-20261122222929"
+              "unlockedAtGame": "Holdener-20261128211417"
             }
           ],
           "nextLevel": {
@@ -11454,7 +11531,7 @@
             "subLevel": 2,
             "threshold": 50
           },
-          "progress": 0.66
+          "progress": 0.78
         },
         {
           "id": "hunter-kill-enemy",
@@ -11472,10 +11549,8 @@
         {
           "id": "hunter-killed-by-wolf",
           "currentValue": 2,
-          "recentValue": 1,
-          "recentGameIds": [
-            "Botmog-20261108214801"
-          ],
+          "recentValue": 0,
+          "recentGameIds": [],
           "unlockedLevels": [],
           "nextLevel": {
             "tier": "bronze",
@@ -11532,9 +11607,11 @@
         },
         {
           "id": "same-color-kills",
-          "currentValue": 5,
-          "recentValue": 0,
-          "recentGameIds": [],
+          "currentValue": 6,
+          "recentValue": 1,
+          "recentGameIds": [
+            "Holdener-20261128211417"
+          ],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -11548,20 +11625,29 @@
             "subLevel": 1,
             "threshold": 8
           },
-          "progress": 0.625
+          "progress": 0.75
         },
         {
           "id": "revenge-kill",
-          "currentValue": 2,
-          "recentValue": 0,
-          "recentGameIds": [],
-          "unlockedLevels": [],
+          "currentValue": 3,
+          "recentValue": 1,
+          "recentGameIds": [
+            "Holdener-20261128211417"
+          ],
+          "unlockedLevels": [
+            {
+              "tier": "bronze",
+              "subLevel": 1,
+              "threshold": 3,
+              "unlockedAtGame": "Holdener-20261128211417"
+            }
+          ],
           "nextLevel": {
-            "tier": "bronze",
+            "tier": "argent",
             "subLevel": 1,
-            "threshold": 3
+            "threshold": 10
           },
-          "progress": 0.6666666666666666
+          "progress": 0.3
         },
         {
           "id": "agent-wins",
@@ -11631,11 +11717,10 @@
         },
         {
           "id": "villageois-top-loot",
-          "currentValue": 10,
-          "recentValue": 2,
+          "currentValue": 11,
+          "recentValue": 1,
           "recentGameIds": [
-            "Botmog-20261108210745",
-            "Botmog-20261108220157"
+            "Holdener-20261128224151"
           ],
           "unlockedLevels": [
             {
@@ -11656,7 +11741,7 @@
             "subLevel": 1,
             "threshold": 15
           },
-          "progress": 0.6666666666666666
+          "progress": 0.7333333333333333
         },
         {
           "id": "max-loot-single-game",
@@ -11703,11 +11788,10 @@
         },
         {
           "id": "spider-man-pointing",
-          "currentValue": 15,
-          "recentValue": 2,
+          "currentValue": 16,
+          "recentValue": 1,
           "recentGameIds": [
-            "Botmog-20261108220157",
-            "Botmog-20261108222105"
+            "Holdener-20261128215130"
           ],
           "unlockedLevels": [
             {
@@ -11734,7 +11818,7 @@
             "subLevel": 1,
             "threshold": 20
           },
-          "progress": 0.75
+          "progress": 0.8
         },
         {
           "id": "bavard",
@@ -11805,10 +11889,8 @@
         {
           "id": "meneur",
           "currentValue": 7,
-          "recentValue": 1,
-          "recentGameIds": [
-            "Botmog-20261108210745"
-          ],
+          "recentValue": 0,
+          "recentGameIds": [],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -11863,7 +11945,7 @@
           "currentValue": 12,
           "recentValue": 1,
           "recentGameIds": [
-            "Botmog-20261108203601"
+            "Botmog-20261122211637"
           ],
           "unlockedLevels": [
             {
@@ -12027,20 +12109,19 @@
     "76561198047490206": {
       "playerId": "76561198047490206",
       "playerName": "Rigner",
-      "totalUnlocked": 71,
+      "totalUnlocked": 72,
       "achievements": [
         {
           "id": "victories-villageois",
-          "currentValue": 34,
-          "recentValue": 7,
+          "currentValue": 36,
+          "recentValue": 6,
           "recentGameIds": [
-            "Botmog-20261108203601",
-            "Botmog-20261108222105",
-            "Botmog-20261108225528",
             "Botmog-20261122201235",
             "Botmog-20261122211637",
             "Botmog-20261122213826",
-            "Botmog-20261122221720"
+            "Botmog-20261122221720",
+            "Holdener-20261128204111",
+            "Holdener-20261128211417"
           ],
           "unlockedLevels": [
             {
@@ -12073,14 +12154,13 @@
             "subLevel": 2,
             "threshold": 50
           },
-          "progress": 0.68
+          "progress": 0.72
         },
         {
           "id": "victories-loup",
           "currentValue": 7,
-          "recentValue": 2,
+          "recentValue": 1,
           "recentGameIds": [
-            "Botmog-20261108212957",
             "Botmog-20261122215948"
           ],
           "unlockedLevels": [
@@ -12160,9 +12240,11 @@
         },
         {
           "id": "wolf-survived-hunter-shot",
-          "currentValue": 4,
-          "recentValue": 0,
-          "recentGameIds": [],
+          "currentValue": 5,
+          "recentValue": 1,
+          "recentGameIds": [
+            "Holdener-20261128231017"
+          ],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -12182,13 +12264,15 @@
             "subLevel": 1,
             "threshold": 8
           },
-          "progress": 0.5
+          "progress": 0.625
         },
         {
           "id": "wolf-loss-harvest-no-kills",
-          "currentValue": 1,
-          "recentValue": 0,
-          "recentGameIds": [],
+          "currentValue": 2,
+          "recentValue": 1,
+          "recentGameIds": [
+            "Holdener-20261128231017"
+          ],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -12202,14 +12286,15 @@
             "subLevel": 1,
             "threshold": 4
           },
-          "progress": 0.25
+          "progress": 0.5
         },
         {
           "id": "speed-run",
-          "currentValue": 3,
-          "recentValue": 1,
+          "currentValue": 4,
+          "recentValue": 2,
           "recentGameIds": [
-            "Botmog-20261122221720"
+            "Botmog-20261122221720",
+            "Holdener-20261128204111"
           ],
           "unlockedLevels": [
             {
@@ -12224,16 +12309,15 @@
             "subLevel": 2,
             "threshold": 5
           },
-          "progress": 0.6
+          "progress": 0.8
         },
         {
           "id": "wolf-sabotages",
-          "currentValue": 91,
-          "recentValue": 9,
+          "currentValue": 92,
+          "recentValue": 4,
           "recentGameIds": [
-            "Botmog-20261108212957",
-            "Botmog-20261108223559",
-            "Botmog-20261122215948"
+            "Botmog-20261122215948",
+            "Holdener-20261128231017"
           ],
           "unlockedLevels": [
             {
@@ -12276,25 +12360,25 @@
               "tier": "or",
               "subLevel": 1,
               "threshold": 30,
-              "unlockedAtGame": "Botmog-20261122215948"
+              "unlockedAtGame": "Holdener-20261128231017"
             },
             {
               "tier": "or",
               "subLevel": 2,
               "threshold": 40,
-              "unlockedAtGame": "Botmog-20261122215948"
+              "unlockedAtGame": "Holdener-20261128231017"
             },
             {
               "tier": "or",
               "subLevel": 3,
               "threshold": 50,
-              "unlockedAtGame": "Botmog-20261122215948"
+              "unlockedAtGame": "Holdener-20261128231017"
             },
             {
               "tier": "lycans",
               "subLevel": 1,
               "threshold": 75,
-              "unlockedAtGame": "Botmog-20261122215948"
+              "unlockedAtGame": "Holdener-20261128231017"
             }
           ],
           "nextLevel": null,
@@ -12303,11 +12387,8 @@
         {
           "id": "alakazam",
           "currentValue": 5,
-          "recentValue": 2,
-          "recentGameIds": [
-            "Botmog-20261108203601",
-            "Botmog-20261108214801"
-          ],
+          "recentValue": 0,
+          "recentGameIds": [],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -12337,9 +12418,11 @@
         },
         {
           "id": "death-turn1",
-          "currentValue": 6,
-          "recentValue": 0,
-          "recentGameIds": [],
+          "currentValue": 7,
+          "recentValue": 1,
+          "recentGameIds": [
+            "Holdener-20261128204111"
+          ],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -12359,15 +12442,13 @@
             "subLevel": 3,
             "threshold": 10
           },
-          "progress": 0.6
+          "progress": 0.7
         },
         {
           "id": "voted-as-villager",
           "currentValue": 1,
-          "recentValue": 1,
-          "recentGameIds": [
-            "Botmog-20261108203601"
-          ],
+          "recentValue": 0,
+          "recentGameIds": [],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -12406,10 +12487,8 @@
         {
           "id": "avenger-death",
           "currentValue": 4,
-          "recentValue": 1,
-          "recentGameIds": [
-            "Botmog-20261108223559"
-          ],
+          "recentValue": 0,
+          "recentGameIds": [],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -12433,16 +12512,22 @@
         },
         {
           "id": "deaths-all-zones",
-          "currentValue": 1,
-          "recentValue": 0,
-          "recentGameIds": [],
+          "currentValue": 2,
+          "recentValue": 1,
+          "recentGameIds": [
+            "Botmog-20261122201235",
+            "Holdener-20261128222457",
+            "Botmog-20261122204455",
+            "Holdener-20261128215130",
+            "Holdener-20261128205256"
+          ],
           "unlockedLevels": [],
           "nextLevel": {
             "tier": "bronze",
             "subLevel": 1,
             "threshold": 3
           },
-          "progress": 0.3333333333333333
+          "progress": 0.6666666666666666
         },
         {
           "id": "idiot-killed-by-hunter",
@@ -12467,10 +12552,8 @@
         {
           "id": "wolf-kills",
           "currentValue": 45,
-          "recentValue": 2,
-          "recentGameIds": [
-            "Botmog-20261108212957"
-          ],
+          "recentValue": 0,
+          "recentGameIds": [],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -12606,10 +12689,8 @@
         {
           "id": "loup-devin-ultimate",
           "currentValue": 2,
-          "recentValue": 1,
-          "recentGameIds": [
-            "Botmog-20261108212957"
-          ],
+          "recentValue": 0,
+          "recentGameIds": [],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -12653,13 +12734,13 @@
         },
         {
           "id": "villageois-top-loot",
-          "currentValue": 7,
+          "currentValue": 8,
           "recentValue": 4,
           "recentGameIds": [
-            "Botmog-20261108222105",
             "Botmog-20261122204455",
             "Botmog-20261122221720",
-            "Botmog-20261122222929"
+            "Botmog-20261122222929",
+            "Holdener-20261128211417"
           ],
           "unlockedLevels": [
             {
@@ -12674,7 +12755,7 @@
             "subLevel": 1,
             "threshold": 10
           },
-          "progress": 0.7
+          "progress": 0.8
         },
         {
           "id": "max-loot-single-game",
@@ -12727,11 +12808,8 @@
         {
           "id": "spider-man-pointing",
           "currentValue": 16,
-          "recentValue": 4,
+          "recentValue": 1,
           "recentGameIds": [
-            "Botmog-20261108214801",
-            "Botmog-20261108220157",
-            "Botmog-20261108222105",
             "Botmog-20261122221720"
           ],
           "unlockedLevels": [
@@ -12762,12 +12840,32 @@
           "progress": 0.8
         },
         {
-          "id": "false-guilty",
+          "id": "bavard",
           "currentValue": 1,
           "recentValue": 1,
           "recentGameIds": [
-            "Botmog-20261108203601"
+            "Holdener-20261128231017"
           ],
+          "unlockedLevels": [
+            {
+              "tier": "bronze",
+              "subLevel": 1,
+              "threshold": 1,
+              "unlockedAtGame": "Holdener-20261128231017"
+            }
+          ],
+          "nextLevel": {
+            "tier": "argent",
+            "subLevel": 1,
+            "threshold": 3
+          },
+          "progress": 0.3333333333333333
+        },
+        {
+          "id": "false-guilty",
+          "currentValue": 1,
+          "recentValue": 0,
+          "recentGameIds": [],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -12876,7 +12974,7 @@
           "currentValue": 12,
           "recentValue": 1,
           "recentGameIds": [
-            "Botmog-20261108203601"
+            "Botmog-20261122201235"
           ],
           "unlockedLevels": [
             {
@@ -12945,11 +13043,9 @@
         },
         {
           "id": "winning-months",
-          "currentValue": 2,
-          "recentValue": 1,
-          "recentGameIds": [
-            "Botmog-20261122222929"
-          ],
+          "currentValue": 1,
+          "recentValue": 0,
+          "recentGameIds": [],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -12963,7 +13059,7 @@
             "subLevel": 1,
             "threshold": 3
           },
-          "progress": 0.6666666666666666
+          "progress": 0.3333333333333333
         },
         {
           "id": "resurrected",
@@ -12987,9 +13083,11 @@
         },
         {
           "id": "collectionneur",
-          "currentValue": 3,
-          "recentValue": 0,
-          "recentGameIds": [],
+          "currentValue": 4,
+          "recentValue": 1,
+          "recentGameIds": [
+            "Holdener-20261128222457"
+          ],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -13009,7 +13107,7 @@
             "subLevel": 1,
             "threshold": 8
           },
-          "progress": 0.375
+          "progress": 0.5
         }
       ]
     },
@@ -13448,19 +13546,20 @@
     "76561198272864922": {
       "playerId": "76561198272864922",
       "playerName": "Adrasse",
-      "totalUnlocked": 63,
+      "totalUnlocked": 66,
       "achievements": [
         {
           "id": "victories-villageois",
-          "currentValue": 30,
-          "recentValue": 6,
+          "currentValue": 34,
+          "recentValue": 7,
           "recentGameIds": [
-            "Holdener-20260924214011",
-            "Rigner-20261107204251",
-            "Rigner-20261107212502",
             "Rigner-20261107214733",
             "Botmog-20261108222105",
-            "Botmog-20261108225528"
+            "Botmog-20261108225528",
+            "Holdener-20261128205256",
+            "Holdener-20261128211417",
+            "Holdener-20261128231017",
+            "Holdener-20261128232557"
           ],
           "unlockedLevels": [
             {
@@ -13493,7 +13592,7 @@
             "subLevel": 2,
             "threshold": 50
           },
-          "progress": 0.6
+          "progress": 0.68
         },
         {
           "id": "victories-loup",
@@ -13560,10 +13659,11 @@
         },
         {
           "id": "wolf-survived-hunter-shot",
-          "currentValue": 2,
-          "recentValue": 1,
+          "currentValue": 3,
+          "recentValue": 2,
           "recentGameIds": [
-            "Botmog-20261108223559"
+            "Botmog-20261108223559",
+            "Holdener-20261128204111"
           ],
           "unlockedLevels": [
             {
@@ -13578,7 +13678,7 @@
             "subLevel": 1,
             "threshold": 4
           },
-          "progress": 0.5
+          "progress": 0.75
         },
         {
           "id": "wolf-loss-harvest-no-kills",
@@ -13813,13 +13913,14 @@
         },
         {
           "id": "wolf-kills",
-          "currentValue": 47,
-          "recentValue": 9,
+          "currentValue": 51,
+          "recentValue": 13,
           "recentGameIds": [
             "Rigner-20261107224113",
             "Rigner-20261107231501",
             "Botmog-20261108214801",
-            "Botmog-20261108223559"
+            "Botmog-20261108223559",
+            "Holdener-20261128204111"
           ],
           "unlockedLevels": [
             {
@@ -13844,15 +13945,21 @@
               "tier": "argent",
               "subLevel": 1,
               "threshold": 30,
-              "unlockedAtGame": "Botmog-20261108223559"
+              "unlockedAtGame": "Holdener-20261128204111"
+            },
+            {
+              "tier": "argent",
+              "subLevel": 2,
+              "threshold": 50,
+              "unlockedAtGame": "Holdener-20261128204111"
             }
           ],
           "nextLevel": {
             "tier": "argent",
-            "subLevel": 2,
-            "threshold": 50
+            "subLevel": 3,
+            "threshold": 70
           },
-          "progress": 0.94
+          "progress": 0.7285714285714285
         },
         {
           "id": "consecutive-same-victim-kill",
@@ -13926,9 +14033,8 @@
         {
           "id": "same-color-kills",
           "currentValue": 14,
-          "recentValue": 4,
+          "recentValue": 3,
           "recentGameIds": [
-            "Rigner-20261107201204",
             "Rigner-20261107224113",
             "Rigner-20261107230127",
             "Botmog-20261108223559"
@@ -14106,10 +14212,8 @@
         {
           "id": "villageois-top-loot",
           "currentValue": 13,
-          "recentValue": 1,
-          "recentGameIds": [
-            "Rigner-20261107204251"
-          ],
+          "recentValue": 0,
+          "recentGameIds": [],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -14134,9 +14238,9 @@
         {
           "id": "max-loot-single-game",
           "currentValue": 920,
-          "recentValue": 505,
+          "recentValue": 375,
           "recentGameIds": [
-            "Rigner-20261107204251"
+            "Holdener-20261128211417"
           ],
           "unlockedLevels": [
             {
@@ -14181,10 +14285,8 @@
         {
           "id": "spider-man-pointing",
           "currentValue": 8,
-          "recentValue": 1,
-          "recentGameIds": [
-            "Rigner-20261107205858"
-          ],
+          "recentValue": 0,
+          "recentGameIds": [],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -14247,12 +14349,13 @@
         },
         {
           "id": "meneur",
-          "currentValue": 14,
-          "recentValue": 4,
+          "currentValue": 15,
+          "recentValue": 5,
           "recentGameIds": [
             "Rigner-20261107231501",
             "Botmog-20261108222105",
-            "Botmog-20261108225528"
+            "Botmog-20261108225528",
+            "Holdener-20261128211417"
           ],
           "unlockedLevels": [
             {
@@ -14278,14 +14381,20 @@
               "subLevel": 1,
               "threshold": 10,
               "unlockedAtGame": "Holdener-20260924203301"
+            },
+            {
+              "tier": "argent",
+              "subLevel": 2,
+              "threshold": 15,
+              "unlockedAtGame": "Holdener-20261128211417"
             }
           ],
           "nextLevel": {
             "tier": "argent",
-            "subLevel": 2,
-            "threshold": 15
+            "subLevel": 3,
+            "threshold": 20
           },
-          "progress": 0.9333333333333333
+          "progress": 0.75
         },
         {
           "id": "democrat",
@@ -14301,11 +14410,33 @@
           "progress": 0.6666666666666666
         },
         {
+          "id": "stubborn",
+          "currentValue": 1,
+          "recentValue": 1,
+          "recentGameIds": [
+            "Holdener-20261128211417"
+          ],
+          "unlockedLevels": [
+            {
+              "tier": "bronze",
+              "subLevel": 1,
+              "threshold": 1,
+              "unlockedAtGame": "Holdener-20261128211417"
+            }
+          ],
+          "nextLevel": {
+            "tier": "argent",
+            "subLevel": 1,
+            "threshold": 3
+          },
+          "progress": 0.3333333333333333
+        },
+        {
           "id": "colors-of-lycans",
           "currentValue": 2,
           "recentValue": 1,
           "recentGameIds": [
-            "Holdener-20260924214011"
+            "Rigner-20261107214733"
           ],
           "unlockedLevels": [
             {
@@ -14331,10 +14462,9 @@
         {
           "id": "winning-months",
           "currentValue": 2,
-          "recentValue": 2,
+          "recentValue": 1,
           "recentGameIds": [
-            "Holdener-20260924214011",
-            "Botmog-20261108225528"
+            "Holdener-20261128232557"
           ],
           "unlockedLevels": [
             {
@@ -14379,11 +14509,11 @@
         },
         {
           "id": "juste-un-dernier-verre",
-          "currentValue": 5,
+          "currentValue": 6,
           "recentValue": 2,
           "recentGameIds": [
-            "Rigner-20261107201204",
-            "Rigner-20261107214733"
+            "Rigner-20261107214733",
+            "Holdener-20261128211417"
           ],
           "unlockedLevels": [
             {
@@ -14404,13 +14534,15 @@
             "subLevel": 1,
             "threshold": 8
           },
-          "progress": 0.625
+          "progress": 0.75
         },
         {
           "id": "collectionneur",
-          "currentValue": 8,
-          "recentValue": 0,
-          "recentGameIds": [],
+          "currentValue": 9,
+          "recentValue": 1,
+          "recentGameIds": [
+            "Holdener-20261128211417"
+          ],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -14436,7 +14568,7 @@
             "subLevel": 1,
             "threshold": 15
           },
-          "progress": 0.5333333333333333
+          "progress": 0.6
         }
       ]
     },
@@ -18156,18 +18288,20 @@
     "76561199800913768": {
       "playerId": "76561199800913768",
       "playerName": "Irockad",
-      "totalUnlocked": 59,
+      "totalUnlocked": 64,
       "achievements": [
         {
           "id": "victories-villageois",
-          "currentValue": 38,
-          "recentValue": 5,
+          "currentValue": 42,
+          "recentValue": 7,
           "recentGameIds": [
-            "Botmog-20261108225528",
-            "Botmog-20261114202556",
             "Botmog-20261114222658",
             "Botmog-20261115203517",
-            "Botmog-20261115214003"
+            "Botmog-20261115214003",
+            "Holdener-20261128204111",
+            "Holdener-20261128211417",
+            "Holdener-20261128231017",
+            "Holdener-20261128232557"
           ],
           "unlockedLevels": [
             {
@@ -18200,7 +18334,7 @@
             "subLevel": 2,
             "threshold": 50
           },
-          "progress": 0.76
+          "progress": 0.84
         },
         {
           "id": "victories-loup",
@@ -18336,10 +18470,11 @@
         },
         {
           "id": "speed-run",
-          "currentValue": 11,
-          "recentValue": 1,
+          "currentValue": 12,
+          "recentValue": 2,
           "recentGameIds": [
-            "Botmog-20261114222658"
+            "Botmog-20261114222658",
+            "Holdener-20261128204111"
           ],
           "unlockedLevels": [
             {
@@ -18366,7 +18501,7 @@
             "subLevel": 1,
             "threshold": 15
           },
-          "progress": 0.7333333333333333
+          "progress": 0.8
         },
         {
           "id": "wolf-sabotages",
@@ -18421,9 +18556,11 @@
         },
         {
           "id": "alakazam",
-          "currentValue": 7,
-          "recentValue": 0,
-          "recentGameIds": [],
+          "currentValue": 8,
+          "recentValue": 1,
+          "recentGameIds": [
+            "Holdener-20261128222457"
+          ],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -18449,7 +18586,7 @@
             "subLevel": 1,
             "threshold": 10
           },
-          "progress": 0.7
+          "progress": 0.8
         },
         {
           "id": "starvation",
@@ -18473,11 +18610,12 @@
         },
         {
           "id": "death-turn1",
-          "currentValue": 7,
-          "recentValue": 2,
+          "currentValue": 8,
+          "recentValue": 3,
           "recentGameIds": [
             "Botmog-20261115210700",
-            "Botmog-20261115214003"
+            "Botmog-20261115214003",
+            "Holdener-20261128204111"
           ],
           "unlockedLevels": [
             {
@@ -18498,7 +18636,7 @@
             "subLevel": 3,
             "threshold": 10
           },
-          "progress": 0.7
+          "progress": 0.8
         },
         {
           "id": "crushed",
@@ -18522,9 +18660,11 @@
         },
         {
           "id": "avenger-death",
-          "currentValue": 4,
-          "recentValue": 0,
-          "recentGameIds": [],
+          "currentValue": 5,
+          "recentValue": 1,
+          "recentGameIds": [
+            "Holdener-20261128205256"
+          ],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -18537,27 +18677,40 @@
               "subLevel": 2,
               "threshold": 3,
               "unlockedAtGame": "Karnarok-20261018194739"
+            },
+            {
+              "tier": "bronze",
+              "subLevel": 3,
+              "threshold": 5,
+              "unlockedAtGame": "Holdener-20261128205256"
             }
           ],
           "nextLevel": {
-            "tier": "bronze",
-            "subLevel": 3,
-            "threshold": 5
+            "tier": "argent",
+            "subLevel": 1,
+            "threshold": 8
           },
-          "progress": 0.8
+          "progress": 0.625
         },
         {
           "id": "deaths-all-zones",
-          "currentValue": 2,
+          "currentValue": 3,
           "recentValue": 0,
           "recentGameIds": [],
-          "unlockedLevels": [],
+          "unlockedLevels": [
+            {
+              "tier": "bronze",
+              "subLevel": 1,
+              "threshold": 3,
+              "unlockedAtGame": "Holdener-20260905193537"
+            }
+          ],
           "nextLevel": {
-            "tier": "bronze",
+            "tier": "argent",
             "subLevel": 1,
-            "threshold": 3
+            "threshold": 5
           },
-          "progress": 0.6666666666666666
+          "progress": 0.6
         },
         {
           "id": "zombie-kills",
@@ -18581,13 +18734,11 @@
         },
         {
           "id": "wolf-kills",
-          "currentValue": 32,
-          "recentValue": 7,
+          "currentValue": 34,
+          "recentValue": 3,
           "recentGameIds": [
-            "Botmog-20261114210146",
-            "Botmog-20261114211942",
-            "Botmog-20261114220746",
-            "Botmog-20261115212338"
+            "Botmog-20261115212338",
+            "Holdener-20261128205256"
           ],
           "unlockedLevels": [
             {
@@ -18612,7 +18763,7 @@
               "tier": "argent",
               "subLevel": 1,
               "threshold": 30,
-              "unlockedAtGame": "Botmog-20261115212338"
+              "unlockedAtGame": "Holdener-20261128205256"
             }
           ],
           "nextLevel": {
@@ -18620,7 +18771,22 @@
             "subLevel": 2,
             "threshold": 50
           },
-          "progress": 0.64
+          "progress": 0.68
+        },
+        {
+          "id": "hunter-kill-enemy",
+          "currentValue": 1,
+          "recentValue": 1,
+          "recentGameIds": [
+            "Holdener-20261128231017"
+          ],
+          "unlockedLevels": [],
+          "nextLevel": {
+            "tier": "bronze",
+            "subLevel": 1,
+            "threshold": 5
+          },
+          "progress": 0.2
         },
         {
           "id": "hunter-kill-villager",
@@ -18633,6 +18799,28 @@
               "subLevel": 1,
               "threshold": 1,
               "unlockedAtGame": "Botmog-20261108210745"
+            }
+          ],
+          "nextLevel": {
+            "tier": "argent",
+            "subLevel": 1,
+            "threshold": 3
+          },
+          "progress": 0.3333333333333333
+        },
+        {
+          "id": "hunter-kills-last-wolf",
+          "currentValue": 1,
+          "recentValue": 1,
+          "recentGameIds": [
+            "Holdener-20261128231017"
+          ],
+          "unlockedLevels": [
+            {
+              "tier": "bronze",
+              "subLevel": 1,
+              "threshold": 1,
+              "unlockedAtGame": "Holdener-20261128231017"
             }
           ],
           "nextLevel": {
@@ -18775,11 +18963,26 @@
           "progress": 0.6666666666666666
         },
         {
+          "id": "villageois-top-loot",
+          "currentValue": 1,
+          "recentValue": 1,
+          "recentGameIds": [
+            "Holdener-20261128232557"
+          ],
+          "unlockedLevels": [],
+          "nextLevel": {
+            "tier": "bronze",
+            "subLevel": 1,
+            "threshold": 5
+          },
+          "progress": 0.2
+        },
+        {
           "id": "max-loot-single-game",
           "currentValue": 545,
-          "recentValue": 545,
+          "recentValue": 315,
           "recentGameIds": [
-            "Botmog-20261114214348"
+            "Holdener-20261128211417"
           ],
           "unlockedLevels": [
             {
@@ -18811,9 +19014,11 @@
         },
         {
           "id": "spider-man-pointing",
-          "currentValue": 21,
-          "recentValue": 0,
-          "recentGameIds": [],
+          "currentValue": 22,
+          "recentValue": 1,
+          "recentGameIds": [
+            "Holdener-20261128204111"
+          ],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -18845,7 +19050,7 @@
             "subLevel": 2,
             "threshold": 30
           },
-          "progress": 0.7
+          "progress": 0.7333333333333333
         },
         {
           "id": "lone-non-voter",
@@ -18870,10 +19075,8 @@
         {
           "id": "meneur",
           "currentValue": 6,
-          "recentValue": 1,
-          "recentGameIds": [
-            "Botmog-20261114214348"
-          ],
+          "recentValue": 0,
+          "recentGameIds": [],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -18903,25 +19106,54 @@
         },
         {
           "id": "democrat",
-          "currentValue": 2,
+          "currentValue": 3,
           "recentValue": 1,
           "recentGameIds": [
-            "Botmog-20261114214348"
+            "Holdener-20261128211417"
           ],
-          "unlockedLevels": [],
+          "unlockedLevels": [
+            {
+              "tier": "bronze",
+              "subLevel": 1,
+              "threshold": 3,
+              "unlockedAtGame": "Holdener-20261128211417"
+            }
+          ],
           "nextLevel": {
-            "tier": "bronze",
+            "tier": "argent",
+            "subLevel": 1,
+            "threshold": 8
+          },
+          "progress": 0.375
+        },
+        {
+          "id": "stubborn",
+          "currentValue": 1,
+          "recentValue": 1,
+          "recentGameIds": [
+            "Holdener-20261128211417"
+          ],
+          "unlockedLevels": [
+            {
+              "tier": "bronze",
+              "subLevel": 1,
+              "threshold": 1,
+              "unlockedAtGame": "Holdener-20261128211417"
+            }
+          ],
+          "nextLevel": {
+            "tier": "argent",
             "subLevel": 1,
             "threshold": 3
           },
-          "progress": 0.6666666666666666
+          "progress": 0.3333333333333333
         },
         {
           "id": "colors-of-lycans",
           "currentValue": 5,
           "recentValue": 1,
           "recentGameIds": [
-            "Botmog-20261108225528"
+            "Botmog-20261114222658"
           ],
           "unlockedLevels": [
             {
@@ -19030,9 +19262,12 @@
         },
         {
           "id": "collectionneur",
-          "currentValue": 10,
-          "recentValue": 0,
-          "recentGameIds": [],
+          "currentValue": 12,
+          "recentValue": 2,
+          "recentGameIds": [
+            "Holdener-20261128211417",
+            "Holdener-20261128224151"
+          ],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -19058,7 +19293,7 @@
             "subLevel": 1,
             "threshold": 15
           },
-          "progress": 0.6666666666666666
+          "progress": 0.8
         }
       ]
     },
@@ -19319,18 +19554,18 @@
     "76561198043171943": {
       "playerId": "76561198043171943",
       "playerName": "Zuliniel",
-      "totalUnlocked": 39,
+      "totalUnlocked": 40,
       "achievements": [
         {
           "id": "victories-villageois",
-          "currentValue": 19,
+          "currentValue": 21,
           "recentValue": 5,
           "recentGameIds": [
-            "Botmog-20261114200443",
-            "Botmog-20261114211942",
             "Botmog-20261114222658",
             "Botmog-20261122201235",
-            "Botmog-20261122221720"
+            "Botmog-20261122221720",
+            "Holdener-20261128205256",
+            "Holdener-20261128232557"
           ],
           "unlockedLevels": [
             {
@@ -19357,7 +19592,7 @@
             "subLevel": 1,
             "threshold": 30
           },
-          "progress": 0.6333333333333333
+          "progress": 0.7
         },
         {
           "id": "victories-loup",
@@ -19421,10 +19656,10 @@
         },
         {
           "id": "wolf-loss-harvest-no-kills",
-          "currentValue": 2,
+          "currentValue": 3,
           "recentValue": 1,
           "recentGameIds": [
-            "Botmog-20261114202556"
+            "Holdener-20261128231017"
           ],
           "unlockedLevels": [
             {
@@ -19439,7 +19674,7 @@
             "subLevel": 1,
             "threshold": 4
           },
-          "progress": 0.5
+          "progress": 0.75
         },
         {
           "id": "speed-run",
@@ -19479,9 +19714,11 @@
         },
         {
           "id": "alakazam",
-          "currentValue": 4,
-          "recentValue": 0,
-          "recentGameIds": [],
+          "currentValue": 5,
+          "recentValue": 1,
+          "recentGameIds": [
+            "Holdener-20261128232557"
+          ],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -19494,21 +19731,27 @@
               "subLevel": 1,
               "threshold": 3,
               "unlockedAtGame": "Rigner-20260910200548"
+            },
+            {
+              "tier": "or",
+              "subLevel": 1,
+              "threshold": 5,
+              "unlockedAtGame": "Holdener-20261128232557"
             }
           ],
           "nextLevel": {
-            "tier": "or",
+            "tier": "lycans",
             "subLevel": 1,
-            "threshold": 5
+            "threshold": 10
           },
-          "progress": 0.8
+          "progress": 0.5
         },
         {
           "id": "death-turn1",
-          "currentValue": 6,
+          "currentValue": 7,
           "recentValue": 1,
           "recentGameIds": [
-            "Botmog-20261114214348"
+            "Holdener-20261128215130"
           ],
           "unlockedLevels": [
             {
@@ -19529,7 +19772,7 @@
             "subLevel": 3,
             "threshold": 10
           },
-          "progress": 0.6
+          "progress": 0.7
         },
         {
           "id": "voted-as-villager",
@@ -19559,9 +19802,11 @@
         },
         {
           "id": "crushed",
-          "currentValue": 1,
-          "recentValue": 0,
-          "recentGameIds": [],
+          "currentValue": 2,
+          "recentValue": 1,
+          "recentGameIds": [
+            "Holdener-20261128224151"
+          ],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -19575,15 +19820,13 @@
             "subLevel": 1,
             "threshold": 3
           },
-          "progress": 0.3333333333333333
+          "progress": 0.6666666666666666
         },
         {
           "id": "avenger-death",
           "currentValue": 1,
-          "recentValue": 1,
-          "recentGameIds": [
-            "Botmog-20261114214348"
-          ],
+          "recentValue": 0,
+          "recentGameIds": [],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -19622,9 +19865,8 @@
         {
           "id": "wolf-kills",
           "currentValue": 6,
-          "recentValue": 3,
+          "recentValue": 2,
           "recentGameIds": [
-            "Botmog-20261114220746",
             "Botmog-20261122211637"
           ],
           "unlockedLevels": [
@@ -19827,11 +20069,11 @@
         },
         {
           "id": "spider-man-pointing",
-          "currentValue": 7,
+          "currentValue": 8,
           "recentValue": 2,
           "recentGameIds": [
-            "Botmog-20261114200443",
-            "Botmog-20261122222929"
+            "Botmog-20261122222929",
+            "Holdener-20261128215130"
           ],
           "unlockedLevels": [
             {
@@ -19852,7 +20094,7 @@
             "subLevel": 3,
             "threshold": 10
           },
-          "progress": 0.7
+          "progress": 0.8
         },
         {
           "id": "misunderstood",
@@ -19930,9 +20172,8 @@
         {
           "id": "meneur",
           "currentValue": 2,
-          "recentValue": 2,
+          "recentValue": 1,
           "recentGameIds": [
-            "Botmog-20261114200443",
             "Botmog-20261122221720"
           ],
           "unlockedLevels": [
@@ -19988,7 +20229,7 @@
           "currentValue": 1,
           "recentValue": 1,
           "recentGameIds": [
-            "Botmog-20261114200443"
+            "Botmog-20261114222658"
           ],
           "unlockedLevels": [
             {
@@ -22415,8 +22656,8 @@
     },
     "76561199583477898": {
       "playerId": "76561199583477898",
-      "playerName": "LUNAX",
-      "totalUnlocked": 14,
+      "playerName": "lunax",
+      "totalUnlocked": 16,
       "achievements": [
         {
           "id": "victories-villageois",
@@ -22562,15 +22803,46 @@
         },
         {
           "id": "death-turn1",
+          "currentValue": 3,
+          "recentValue": 3,
+          "recentGameIds": [
+            "Karnarok-20261022203726",
+            "Holdener-20261128204111",
+            "Holdener-20261128211417"
+          ],
+          "unlockedLevels": [
+            {
+              "tier": "bronze",
+              "subLevel": 1,
+              "threshold": 3,
+              "unlockedAtGame": "Holdener-20261128211417"
+            }
+          ],
+          "nextLevel": {
+            "tier": "bronze",
+            "subLevel": 2,
+            "threshold": 5
+          },
+          "progress": 0.6
+        },
+        {
+          "id": "avenger-death",
           "currentValue": 1,
           "recentValue": 1,
           "recentGameIds": [
-            "Karnarok-20261022203726"
+            "Holdener-20261128205256"
           ],
-          "unlockedLevels": [],
+          "unlockedLevels": [
+            {
+              "tier": "bronze",
+              "subLevel": 1,
+              "threshold": 1,
+              "unlockedAtGame": "Holdener-20261128205256"
+            }
+          ],
           "nextLevel": {
             "tier": "bronze",
-            "subLevel": 1,
+            "subLevel": 2,
             "threshold": 3
           },
           "progress": 0.3333333333333333
@@ -22599,10 +22871,11 @@
         },
         {
           "id": "wolf-kills",
-          "currentValue": 2,
-          "recentValue": 2,
+          "currentValue": 3,
+          "recentValue": 3,
           "recentGameIds": [
-            "Karnarok-20261018200053"
+            "Karnarok-20261018200053",
+            "Holdener-20261128205256"
           ],
           "unlockedLevels": [
             {
@@ -22617,7 +22890,7 @@
             "subLevel": 2,
             "threshold": 5
           },
-          "progress": 0.4
+          "progress": 0.6
         },
         {
           "id": "hunter-kill-villager",
@@ -22681,6 +22954,21 @@
           ],
           "nextLevel": {
             "tier": "argent",
+            "subLevel": 1,
+            "threshold": 3
+          },
+          "progress": 0.3333333333333333
+        },
+        {
+          "id": "revenge-kill",
+          "currentValue": 1,
+          "recentValue": 1,
+          "recentGameIds": [
+            "Holdener-20261128205256"
+          ],
+          "unlockedLevels": [],
+          "nextLevel": {
+            "tier": "bronze",
             "subLevel": 1,
             "threshold": 3
           },
@@ -23015,20 +23303,20 @@
     "76561198880871177": {
       "playerId": "76561198880871177",
       "playerName": "Leyte",
-      "totalUnlocked": 19,
+      "totalUnlocked": 25,
       "achievements": [
         {
           "id": "victories-villageois",
-          "currentValue": 7,
+          "currentValue": 10,
           "recentValue": 7,
           "recentGameIds": [
-            "Karnarok-20261018191037",
-            "Karnarok-20261018194739",
-            "Karnarok-20261018202306",
             "Karnarok-20261018204932",
             "Botmog-20261114200443",
             "Botmog-20261114202556",
-            "Botmog-20261114222658"
+            "Botmog-20261114222658",
+            "Holdener-20261128204111",
+            "Holdener-20261128205256",
+            "Holdener-20261128224151"
           ],
           "unlockedLevels": [
             {
@@ -23042,14 +23330,20 @@
               "subLevel": 2,
               "threshold": 5,
               "unlockedAtGame": "Botmog-20261114200443"
+            },
+            {
+              "tier": "bronze",
+              "subLevel": 3,
+              "threshold": 10,
+              "unlockedAtGame": "Holdener-20261128224151"
             }
           ],
           "nextLevel": {
-            "tier": "bronze",
-            "subLevel": 3,
-            "threshold": 10
+            "tier": "argent",
+            "subLevel": 1,
+            "threshold": 30
           },
-          "progress": 0.7
+          "progress": 0.3333333333333333
         },
         {
           "id": "victories-loup",
@@ -23075,19 +23369,26 @@
         },
         {
           "id": "speed-run",
-          "currentValue": 2,
+          "currentValue": 3,
           "recentValue": 2,
           "recentGameIds": [
-            "Karnarok-20261018191037",
-            "Botmog-20261114222658"
+            "Botmog-20261114222658",
+            "Holdener-20261128204111"
           ],
-          "unlockedLevels": [],
+          "unlockedLevels": [
+            {
+              "tier": "bronze",
+              "subLevel": 1,
+              "threshold": 3,
+              "unlockedAtGame": "Holdener-20261128204111"
+            }
+          ],
           "nextLevel": {
             "tier": "bronze",
-            "subLevel": 1,
-            "threshold": 3
+            "subLevel": 2,
+            "threshold": 5
           },
-          "progress": 0.6666666666666666
+          "progress": 0.6
         },
         {
           "id": "wolf-sabotages",
@@ -23135,10 +23436,8 @@
         {
           "id": "voted-as-villager",
           "currentValue": 1,
-          "recentValue": 1,
-          "recentGameIds": [
-            "Karnarok-20261018194739"
-          ],
+          "recentValue": 0,
+          "recentGameIds": [],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -23153,6 +23452,28 @@
             "threshold": 3
           },
           "progress": 0.3333333333333333
+        },
+        {
+          "id": "exploded",
+          "currentValue": 1,
+          "recentValue": 1,
+          "recentGameIds": [
+            "Holdener-20261128204111"
+          ],
+          "unlockedLevels": [
+            {
+              "tier": "bronze",
+              "subLevel": 1,
+              "threshold": 1,
+              "unlockedAtGame": "Holdener-20261128204111"
+            }
+          ],
+          "nextLevel": {
+            "tier": "argent",
+            "subLevel": 1,
+            "threshold": 2
+          },
+          "progress": 0.5
         },
         {
           "id": "crushed",
@@ -23179,10 +23500,8 @@
         {
           "id": "avenger-death",
           "currentValue": 1,
-          "recentValue": 1,
-          "recentGameIds": [
-            "Karnarok-20261018191037"
-          ],
+          "recentValue": 0,
+          "recentGameIds": [],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -23199,11 +23518,51 @@
           "progress": 0.3333333333333333
         },
         {
+          "id": "deaths-all-zones",
+          "currentValue": 1,
+          "recentValue": 1,
+          "recentGameIds": [
+            "Botmog-20261114210146",
+            "Botmog-20261114214348",
+            "Holdener-20261128204111",
+            "Karnarok-20261018204932",
+            "Botmog-20261114200443"
+          ],
+          "unlockedLevels": [],
+          "nextLevel": {
+            "tier": "bronze",
+            "subLevel": 1,
+            "threshold": 3
+          },
+          "progress": 0.3333333333333333
+        },
+        {
+          "id": "idiot-survived-with-votes",
+          "currentValue": 1,
+          "recentValue": 1,
+          "recentGameIds": [
+            "Holdener-20261128215130"
+          ],
+          "unlockedLevels": [
+            {
+              "tier": "bronze",
+              "subLevel": 1,
+              "threshold": 1,
+              "unlockedAtGame": "Holdener-20261128215130"
+            }
+          ],
+          "nextLevel": {
+            "tier": "argent",
+            "subLevel": 1,
+            "threshold": 3
+          },
+          "progress": 0.3333333333333333
+        },
+        {
           "id": "wolf-kills",
           "currentValue": 6,
-          "recentValue": 6,
+          "recentValue": 5,
           "recentGameIds": [
-            "Karnarok-20261018191622",
             "Botmog-20261114204636"
           ],
           "unlockedLevels": [
@@ -23230,13 +23589,8 @@
         {
           "id": "hunter-kill-villager",
           "currentValue": 4,
-          "recentValue": 4,
-          "recentGameIds": [
-            "Karnarok-20261018191037",
-            "Karnarok-20261018191037",
-            "Karnarok-20261018191037",
-            "Karnarok-20261018191037"
-          ],
+          "recentValue": 0,
+          "recentGameIds": [],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -23261,10 +23615,8 @@
         {
           "id": "villageois-double-ally-kill",
           "currentValue": 1,
-          "recentValue": 1,
-          "recentGameIds": [
-            "Karnarok-20261018191037"
-          ],
+          "recentValue": 0,
+          "recentGameIds": [],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -23282,17 +23634,17 @@
         },
         {
           "id": "max-loot-single-game",
-          "currentValue": 420,
-          "recentValue": 420,
+          "currentValue": 540,
+          "recentValue": 540,
           "recentGameIds": [
-            "Botmog-20261114214348"
+            "Holdener-20261128205256"
           ],
           "unlockedLevels": [
             {
               "tier": "bronze",
               "subLevel": 1,
               "threshold": 400,
-              "unlockedAtGame": "Botmog-20261114214348"
+              "unlockedAtGame": "Holdener-20261128205256"
             }
           ],
           "nextLevel": {
@@ -23300,14 +23652,15 @@
             "subLevel": 1,
             "threshold": 600
           },
-          "progress": 0.7
+          "progress": 0.9
         },
         {
           "id": "spider-man-pointing",
-          "currentValue": 1,
-          "recentValue": 1,
+          "currentValue": 3,
+          "recentValue": 2,
           "recentGameIds": [
-            "Karnarok-20261018191037"
+            "Holdener-20261128204111",
+            "Holdener-20261128205256"
           ],
           "unlockedLevels": [
             {
@@ -23322,7 +23675,29 @@
             "subLevel": 2,
             "threshold": 5
           },
-          "progress": 0.2
+          "progress": 0.6
+        },
+        {
+          "id": "lone-non-voter",
+          "currentValue": 1,
+          "recentValue": 1,
+          "recentGameIds": [
+            "Holdener-20261128211417"
+          ],
+          "unlockedLevels": [
+            {
+              "tier": "bronze",
+              "subLevel": 1,
+              "threshold": 1,
+              "unlockedAtGame": "Holdener-20261128211417"
+            }
+          ],
+          "nextLevel": {
+            "tier": "argent",
+            "subLevel": 1,
+            "threshold": 3
+          },
+          "progress": 0.3333333333333333
         },
         {
           "id": "meneur",
@@ -23348,11 +23723,12 @@
         },
         {
           "id": "colors-of-lycans",
-          "currentValue": 2,
-          "recentValue": 2,
+          "currentValue": 3,
+          "recentValue": 3,
           "recentGameIds": [
-            "Karnarok-20261018191037",
-            "Botmog-20261114200443"
+            "Karnarok-20261018204932",
+            "Botmog-20261114200443",
+            "Holdener-20261128204111"
           ],
           "unlockedLevels": [
             {
@@ -23366,14 +23742,20 @@
               "subLevel": 2,
               "threshold": 2,
               "unlockedAtGame": "Botmog-20261114200443"
+            },
+            {
+              "tier": "bronze",
+              "subLevel": 3,
+              "threshold": 3,
+              "unlockedAtGame": "Holdener-20261128204111"
             }
           ],
           "nextLevel": {
-            "tier": "bronze",
-            "subLevel": 3,
-            "threshold": 3
+            "tier": "argent",
+            "subLevel": 1,
+            "threshold": 4
           },
-          "progress": 0.6666666666666666
+          "progress": 0.75
         },
         {
           "id": "winning-months",
@@ -23893,20 +24275,20 @@
     "76561199196130001": {
       "playerId": "76561199196130001",
       "playerName": "PsYkoo bebouh",
-      "totalUnlocked": 29,
+      "totalUnlocked": 35,
       "achievements": [
         {
           "id": "victories-villageois",
-          "currentValue": 20,
+          "currentValue": 23,
           "recentValue": 7,
           "recentGameIds": [
-            "Botmog-20261114200443",
-            "Botmog-20261114202556",
-            "Botmog-20261114211942",
             "Botmog-20261115205431",
             "Botmog-20261115212338",
             "Botmog-20261122213826",
-            "Botmog-20261122221720"
+            "Botmog-20261122221720",
+            "Holdener-20261128204111",
+            "Holdener-20261128205256",
+            "Holdener-20261128211417"
           ],
           "unlockedLevels": [
             {
@@ -23933,27 +24315,35 @@
             "subLevel": 1,
             "threshold": 30
           },
-          "progress": 0.6666666666666666
+          "progress": 0.7666666666666667
         },
         {
           "id": "victories-loup",
-          "currentValue": 4,
-          "recentValue": 0,
-          "recentGameIds": [],
+          "currentValue": 5,
+          "recentValue": 1,
+          "recentGameIds": [
+            "Holdener-20261128222457"
+          ],
           "unlockedLevels": [
             {
               "tier": "bronze",
               "subLevel": 1,
               "threshold": 1,
               "unlockedAtGame": "Karnarok-20261022194425"
+            },
+            {
+              "tier": "bronze",
+              "subLevel": 2,
+              "threshold": 5,
+              "unlockedAtGame": "Holdener-20261128222457"
             }
           ],
           "nextLevel": {
             "tier": "bronze",
-            "subLevel": 2,
-            "threshold": 5
+            "subLevel": 3,
+            "threshold": 10
           },
-          "progress": 0.8
+          "progress": 0.5
         },
         {
           "id": "victories-solo",
@@ -23997,10 +24387,11 @@
         },
         {
           "id": "speed-run",
-          "currentValue": 3,
-          "recentValue": 1,
+          "currentValue": 4,
+          "recentValue": 2,
           "recentGameIds": [
-            "Botmog-20261122221720"
+            "Botmog-20261122221720",
+            "Holdener-20261128204111"
           ],
           "unlockedLevels": [
             {
@@ -24015,14 +24406,14 @@
             "subLevel": 2,
             "threshold": 5
           },
-          "progress": 0.6
+          "progress": 0.8
         },
         {
           "id": "wolf-sabotages",
-          "currentValue": 11,
+          "currentValue": 13,
           "recentValue": 2,
           "recentGameIds": [
-            "Botmog-20261114210146"
+            "Holdener-20261128222457"
           ],
           "unlockedLevels": [
             {
@@ -24047,7 +24438,7 @@
               "tier": "argent",
               "subLevel": 1,
               "threshold": 10,
-              "unlockedAtGame": "Botmog-20261114210146"
+              "unlockedAtGame": "Holdener-20261128222457"
             }
           ],
           "nextLevel": {
@@ -24055,14 +24446,14 @@
             "subLevel": 2,
             "threshold": 15
           },
-          "progress": 0.7333333333333333
+          "progress": 0.8666666666666667
         },
         {
           "id": "alakazam",
-          "currentValue": 1,
+          "currentValue": 2,
           "recentValue": 1,
           "recentGameIds": [
-            "Botmog-20261108212957"
+            "Holdener-20261128222457"
           ],
           "unlockedLevels": [
             {
@@ -24070,6 +24461,28 @@
               "subLevel": 1,
               "threshold": 1,
               "unlockedAtGame": "Botmog-20261108212957"
+            }
+          ],
+          "nextLevel": {
+            "tier": "argent",
+            "subLevel": 1,
+            "threshold": 3
+          },
+          "progress": 0.6666666666666666
+        },
+        {
+          "id": "starvation",
+          "currentValue": 1,
+          "recentValue": 1,
+          "recentGameIds": [
+            "Holdener-20261128204111"
+          ],
+          "unlockedLevels": [
+            {
+              "tier": "bronze",
+              "subLevel": 1,
+              "threshold": 1,
+              "unlockedAtGame": "Holdener-20261128204111"
             }
           ],
           "nextLevel": {
@@ -24108,11 +24521,25 @@
           "progress": 0.3333333333333333
         },
         {
+          "id": "deaths-all-zones",
+          "currentValue": 1,
+          "recentValue": 0,
+          "recentGameIds": [],
+          "unlockedLevels": [],
+          "nextLevel": {
+            "tier": "bronze",
+            "subLevel": 1,
+            "threshold": 3
+          },
+          "progress": 0.3333333333333333
+        },
+        {
           "id": "wolf-kills",
-          "currentValue": 23,
-          "recentValue": 3,
+          "currentValue": 30,
+          "recentValue": 7,
           "recentGameIds": [
-            "Botmog-20261114210146"
+            "Holdener-20261128222457",
+            "Holdener-20261128224151"
           ],
           "unlockedLevels": [
             {
@@ -24131,15 +24558,38 @@
               "tier": "bronze",
               "subLevel": 3,
               "threshold": 15,
-              "unlockedAtGame": "Botmog-20261114210146"
+              "unlockedAtGame": "Holdener-20261128224151"
+            },
+            {
+              "tier": "argent",
+              "subLevel": 1,
+              "threshold": 30,
+              "unlockedAtGame": "Holdener-20261128224151"
             }
           ],
           "nextLevel": {
             "tier": "argent",
-            "subLevel": 1,
-            "threshold": 30
+            "subLevel": 2,
+            "threshold": 50
           },
-          "progress": 0.7666666666666667
+          "progress": 0.6
+        },
+        {
+          "id": "consecutive-same-victim-kill",
+          "currentValue": 3,
+          "recentValue": 3,
+          "recentGameIds": [
+            "Holdener-20261128224151",
+            "Holdener-20261128224151",
+            "Holdener-20261128224151"
+          ],
+          "unlockedLevels": [],
+          "nextLevel": {
+            "tier": "bronze",
+            "subLevel": 1,
+            "threshold": 5
+          },
+          "progress": 0.6
         },
         {
           "id": "assassin-potion-kill-enemy",
@@ -24276,12 +24726,14 @@
         },
         {
           "id": "villageois-top-loot",
-          "currentValue": 9,
-          "recentValue": 3,
+          "currentValue": 11,
+          "recentValue": 5,
           "recentGameIds": [
             "Botmog-20261115205431",
             "Botmog-20261115210700",
-            "Botmog-20261122213826"
+            "Botmog-20261122213826",
+            "Holdener-20261128205256",
+            "Holdener-20261128215130"
           ],
           "unlockedLevels": [
             {
@@ -24289,43 +24741,54 @@
               "subLevel": 1,
               "threshold": 5,
               "unlockedAtGame": "Rigner-20261107214733"
+            },
+            {
+              "tier": "argent",
+              "subLevel": 1,
+              "threshold": 10,
+              "unlockedAtGame": "Holdener-20261128205256"
             }
           ],
           "nextLevel": {
-            "tier": "argent",
+            "tier": "or",
             "subLevel": 1,
-            "threshold": 10
+            "threshold": 15
           },
-          "progress": 0.9
+          "progress": 0.7333333333333333
         },
         {
           "id": "max-loot-single-game",
-          "currentValue": 575,
-          "recentValue": 575,
+          "currentValue": 610,
+          "recentValue": 610,
           "recentGameIds": [
-            "Botmog-20261115205431"
+            "Holdener-20261128205256"
           ],
           "unlockedLevels": [
             {
               "tier": "bronze",
               "subLevel": 1,
               "threshold": 400,
-              "unlockedAtGame": "Rigner-20261107214733"
+              "unlockedAtGame": "Holdener-20261128205256"
+            },
+            {
+              "tier": "argent",
+              "subLevel": 1,
+              "threshold": 600,
+              "unlockedAtGame": "Holdener-20261128205256"
             }
           ],
           "nextLevel": {
-            "tier": "argent",
+            "tier": "or",
             "subLevel": 1,
-            "threshold": 600
+            "threshold": 850
           },
-          "progress": 0.9583333333333334
+          "progress": 0.7176470588235294
         },
         {
           "id": "spider-man-pointing",
           "currentValue": 3,
-          "recentValue": 2,
+          "recentValue": 1,
           "recentGameIds": [
-            "Botmog-20261108212957",
             "Botmog-20261122213826"
           ],
           "unlockedLevels": [
@@ -24346,10 +24809,8 @@
         {
           "id": "meneur",
           "currentValue": 2,
-          "recentValue": 1,
-          "recentGameIds": [
-            "Botmog-20261114211942"
-          ],
+          "recentValue": 0,
+          "recentGameIds": [],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -24383,7 +24844,7 @@
           "currentValue": 1,
           "recentValue": 1,
           "recentGameIds": [
-            "Botmog-20261114200443"
+            "Botmog-20261115205431"
           ],
           "unlockedLevels": [
             {
@@ -24403,8 +24864,10 @@
         {
           "id": "winning-months",
           "currentValue": 1,
-          "recentValue": 0,
-          "recentGameIds": [],
+          "recentValue": 1,
+          "recentGameIds": [
+            "Holdener-20261128224151"
+          ],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -24442,23 +24905,31 @@
         },
         {
           "id": "collectionneur",
-          "currentValue": 2,
-          "recentValue": 0,
-          "recentGameIds": [],
+          "currentValue": 3,
+          "recentValue": 1,
+          "recentGameIds": [
+            "Holdener-20261128211417"
+          ],
           "unlockedLevels": [
             {
               "tier": "bronze",
               "subLevel": 1,
               "threshold": 1,
               "unlockedAtGame": "Karnarok-20261022191646"
+            },
+            {
+              "tier": "argent",
+              "subLevel": 1,
+              "threshold": 3,
+              "unlockedAtGame": "Holdener-20261128211417"
             }
           ],
           "nextLevel": {
-            "tier": "argent",
+            "tier": "or",
             "subLevel": 1,
-            "threshold": 3
+            "threshold": 8
           },
-          "progress": 0.6666666666666666
+          "progress": 0.375
         }
       ]
     },
@@ -25406,19 +25877,17 @@
     "76561199096351831": {
       "playerId": "76561199096351831",
       "playerName": "Redfoxx",
-      "totalUnlocked": 28,
+      "totalUnlocked": 29,
       "achievements": [
         {
           "id": "victories-villageois",
-          "currentValue": 20,
-          "recentValue": 6,
+          "currentValue": 22,
+          "recentValue": 4,
           "recentGameIds": [
-            "Botmog-20261114220746",
-            "Botmog-20261114222658",
-            "Botmog-20261115203517",
-            "Botmog-20261115205431",
             "Botmog-20261122213826",
-            "Botmog-20261122221720"
+            "Botmog-20261122221720",
+            "Holdener-20261128224151",
+            "Holdener-20261128231017"
           ],
           "unlockedLevels": [
             {
@@ -25445,14 +25914,15 @@
             "subLevel": 1,
             "threshold": 30
           },
-          "progress": 0.6666666666666666
+          "progress": 0.7333333333333333
         },
         {
           "id": "victories-loup",
-          "currentValue": 2,
-          "recentValue": 1,
+          "currentValue": 3,
+          "recentValue": 2,
           "recentGameIds": [
-            "Botmog-20261122204455"
+            "Botmog-20261122204455",
+            "Holdener-20261128222457"
           ],
           "unlockedLevels": [
             {
@@ -25467,7 +25937,7 @@
             "subLevel": 2,
             "threshold": 5
           },
-          "progress": 0.4
+          "progress": 0.6
         },
         {
           "id": "vegan-wolf",
@@ -25492,9 +25962,8 @@
         {
           "id": "speed-run",
           "currentValue": 4,
-          "recentValue": 2,
+          "recentValue": 1,
           "recentGameIds": [
-            "Botmog-20261114222658",
             "Botmog-20261122221720"
           ],
           "unlockedLevels": [
@@ -25577,12 +26046,13 @@
         },
         {
           "id": "death-turn1",
-          "currentValue": 3,
-          "recentValue": 3,
+          "currentValue": 4,
+          "recentValue": 4,
           "recentGameIds": [
             "Botmog-20261115212338",
             "Botmog-20261122215948",
-            "Botmog-20261122222929"
+            "Botmog-20261122222929",
+            "Holdener-20261128215130"
           ],
           "unlockedLevels": [
             {
@@ -25597,7 +26067,7 @@
             "subLevel": 2,
             "threshold": 5
           },
-          "progress": 0.6
+          "progress": 0.8
         },
         {
           "id": "deaths-all-zones",
@@ -25636,13 +26106,14 @@
         },
         {
           "id": "wolf-kills",
-          "currentValue": 13,
-          "recentValue": 13,
+          "currentValue": 15,
+          "recentValue": 15,
           "recentGameIds": [
             "Botmog-20261115214003",
             "Botmog-20261122201235",
             "Botmog-20261122204455",
-            "Botmog-20261122211637"
+            "Botmog-20261122211637",
+            "Holdener-20261128222457"
           ],
           "unlockedLevels": [
             {
@@ -25655,15 +26126,21 @@
               "tier": "bronze",
               "subLevel": 2,
               "threshold": 5,
-              "unlockedAtGame": "Botmog-20261122211637"
+              "unlockedAtGame": "Holdener-20261128222457"
+            },
+            {
+              "tier": "bronze",
+              "subLevel": 3,
+              "threshold": 15,
+              "unlockedAtGame": "Holdener-20261128222457"
             }
           ],
           "nextLevel": {
-            "tier": "bronze",
-            "subLevel": 3,
-            "threshold": 15
+            "tier": "argent",
+            "subLevel": 1,
+            "threshold": 30
           },
-          "progress": 0.8666666666666667
+          "progress": 0.5
         },
         {
           "id": "consecutive-same-victim-kill",
@@ -25684,16 +26161,18 @@
         },
         {
           "id": "hunter-killed-by-wolf",
-          "currentValue": 2,
-          "recentValue": 0,
-          "recentGameIds": [],
+          "currentValue": 3,
+          "recentValue": 1,
+          "recentGameIds": [
+            "Holdener-20261128215130"
+          ],
           "unlockedLevels": [],
           "nextLevel": {
             "tier": "bronze",
             "subLevel": 1,
             "threshold": 5
           },
-          "progress": 0.4
+          "progress": 0.6
         },
         {
           "id": "same-color-kills",
@@ -25712,10 +26191,11 @@
         },
         {
           "id": "revenge-kill",
-          "currentValue": 1,
-          "recentValue": 1,
+          "currentValue": 2,
+          "recentValue": 2,
           "recentGameIds": [
-            "Botmog-20261115214003"
+            "Botmog-20261115214003",
+            "Holdener-20261128222457"
           ],
           "unlockedLevels": [],
           "nextLevel": {
@@ -25723,16 +26203,13 @@
             "subLevel": 1,
             "threshold": 3
           },
-          "progress": 0.3333333333333333
+          "progress": 0.6666666666666666
         },
         {
           "id": "villageois-top-loot",
           "currentValue": 8,
-          "recentValue": 2,
-          "recentGameIds": [
-            "Botmog-20261114220746",
-            "Botmog-20261115201533"
-          ],
+          "recentValue": 0,
+          "recentGameIds": [],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -25751,9 +26228,9 @@
         {
           "id": "max-loot-single-game",
           "currentValue": 710,
-          "recentValue": 710,
+          "recentValue": 395,
           "recentGameIds": [
-            "Botmog-20261114220746"
+            "Botmog-20261115210700"
           ],
           "unlockedLevels": [
             {
@@ -25779,9 +26256,8 @@
         {
           "id": "spider-man-pointing",
           "currentValue": 12,
-          "recentValue": 2,
+          "recentValue": 1,
           "recentGameIds": [
-            "Botmog-20261115205431",
             "Botmog-20261115210700"
           ],
           "unlockedLevels": [
@@ -25867,9 +26343,8 @@
         {
           "id": "colors-of-lycans",
           "currentValue": 2,
-          "recentValue": 2,
+          "recentValue": 1,
           "recentGameIds": [
-            "Botmog-20261114220746",
             "Botmog-20261122204455"
           ],
           "unlockedLevels": [
