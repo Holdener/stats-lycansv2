@@ -1,5 +1,5 @@
 {
-  "TotalRecords": 11,
+  "TotalRecords": 12,
   "Players": [
     {
       "Joueur": "Arkän Moody",
@@ -23,7 +23,7 @@
       "Image": null,
       "Twitch": null,
       "Youtube": null,
-      "Couleur": "Vert pomme"
+      "Couleur": "Violet"
     },
     {
       "Joueur": "Holdener",
@@ -32,6 +32,14 @@
       "Twitch": null,
       "Youtube": null,
       "Couleur": "Orange"
+    },
+    {
+      "Joueur": "Joy",
+      "SteamID": "76561198111374489",
+      "Image": null,
+      "Twitch": null,
+      "Youtube": null,
+      "Couleur": "Rouge"
     },
     {
       "Joueur": "Karnarok",
