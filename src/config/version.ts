@@ -15,6 +15,11 @@ export interface ChangelogEntry {
 
 export const CHANGELOG: ChangelogEntry[] = [
   {
+    version: 'v1.11.0',
+    date: '04/12/2026',
+    description: 'Ajout des stats pour la communauté Fleurs MultiGaming !',
+  },
+  {
     version: 'v1.10.0',
     date: '26/10/2026',
     description: 'Merge de fonctionnalités branche Dev et correctif pour la page des classements joueurs en fonction de la source de données'

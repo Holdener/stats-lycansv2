@@ -1,0 +1,94 @@
+{
+  "TotalRecords": 11,
+  "Players": [
+    {
+      "Joueur": "Arkän Moody",
+      "SteamID": "76561198072633122",
+      "Image": null,
+      "Twitch": null,
+      "Youtube": null,
+      "Couleur": "Orange"
+    },
+    {
+      "Joueur": "Bakotaku",
+      "SteamID": "76561198093251320",
+      "Image": null,
+      "Twitch": null,
+      "Youtube": null,
+      "Couleur": "Jaune"
+    },
+    {
+      "Joueur": "Ewennfleuri",
+      "SteamID": "76561198866958119",
+      "Image": null,
+      "Twitch": null,
+      "Youtube": null,
+      "Couleur": "Vert pomme"
+    },
+    {
+      "Joueur": "Holdener",
+      "SteamID": "76561198064367175",
+      "Image": null,
+      "Twitch": null,
+      "Youtube": null,
+      "Couleur": "Orange"
+    },
+    {
+      "Joueur": "Karnarok",
+      "SteamID": "76561198277339785",
+      "Image": null,
+      "Twitch": null,
+      "Youtube": null,
+      "Couleur": "Bleu foncé"
+    },
+    {
+      "Joueur": "Le Fofo",
+      "SteamID": "76561198045075683",
+      "Image": null,
+      "Twitch": null,
+      "Youtube": null,
+      "Couleur": "Orange"
+    },
+    {
+      "Joueur": "Lilith",
+      "SteamID": "76561198067038553",
+      "Image": null,
+      "Twitch": null,
+      "Youtube": null,
+      "Couleur": "Violet"
+    },
+    {
+      "Joueur": "Looking4HotBoyfriend",
+      "SteamID": "76561198352283959",
+      "Image": null,
+      "Twitch": null,
+      "Youtube": null,
+      "Couleur": "Rouge"
+    },
+    {
+      "Joueur": "MioMeph",
+      "SteamID": "76561199001967591",
+      "Image": null,
+      "Twitch": null,
+      "Youtube": null,
+      "Couleur": "Violet"
+    },
+    {
+      "Joueur": "Rritchie",
+      "SteamID": "76561198194518481",
+      "Image": null,
+      "Twitch": null,
+      "Youtube": null,
+      "Couleur": "Vert foncé"
+    },
+    {
+      "Joueur": "Saelune",
+      "SteamID": "76561199084091418",
+      "Image": null,
+      "Twitch": null,
+      "Youtube": null,
+      "Couleur": "Turquoise"
+    }
+  ],
+  "description": "Player data extracted from game logs. Social media links not available."
+}

@@ -16,6 +16,7 @@ on:
           - main
           - discord
           - anaeecorp
+          - fleursmultigaming
       force_recalculation:
         description: 'Force full recalculation (ignore cache)'
         required: false
@@ -167,6 +168,51 @@ jobs:
           else
             echo "⚠️  anaeecorp Team data not found, skipping..."
           fi
+
+     # ========================================
+      # fleursmultigaming TEAM - Rankings, Titles & Achievements
+      # ========================================
+      - name: Generate Rankings (fleursmultigaming Team)
+        if: ${{ inputs.team == 'all' || inputs.team == 'fleursmultigaming' || inputs.team == '' }}
+        run: |
+          echo "🏆 Generating Rankings for fleursmultigaming Team..."
+          # Check if fleursmultigaming data exists
+          if [ -f "data/fleursmultigaming/gameLog.json" ]; then
+            if [ "${{ inputs.force_recalculation }}" == "true" ]; then
+              echo "🔄 Mode: FULL RECALCULATION (forced)"
+              node scripts/data-sync/generate-rankings.js fleursmultigaming --force-full
+            else
+              echo "🔄 Mode: INCREMENTAL"
+              node scripts/data-sync/generate-rankings.js fleursmultigaming
+            fi
+            echo "✅ fleursmultigaming Team Rankings generated"
+          else
+            echo "⚠️  fleursmultigaming Team data not found, skipping..."
+          fi
+
+      - name: Generate titles (fleursmultigaming Team)
+        if: ${{ inputs.team == 'all' || inputs.team == 'fleursmultigaming' || inputs.team == '' }}
+        run: |
+          echo "🏷️  Generating titles for fleursmultigaming Team..."
+          # Check if fleursmultigaming data exists
+          if [ -f "data/fleursmultigaming/gameLog.json" ]; then
+            node scripts/data-sync/generate-titles.js fleursmultigaming
+            echo "✅ fleursmultigaming Team titles generated"
+          else
+            echo "⚠️  fleursmultigaming Team data not found, skipping..."
+          fi
+
+      - name: Generate achievements (fleursmultigaming Team)
+        if: ${{ inputs.team == 'all' || inputs.team == 'fleursmultigaming' || inputs.team == '' }}
+        run: |
+          echo "🏅 Generating achievements for fleursmultigaming Team..."
+          # Check if fleursmultigaming data exists
+          if [ -f "data/fleursmultigaming/gameLog.json" ]; then
+            node scripts/data-sync/generate-achievements.js fleursmultigaming
+            echo "✅ fleursmultigaming Team achievements generated"
+          else
+            echo "⚠️  fleursmultigaming Team data not found, skipping..."
+          fi
       # ========================================
       # VALIDATION
       # ========================================
@@ -224,7 +270,9 @@ jobs:
               echo "⚠️  Main Team: Cache file has unexpected structure"
             fi
           fi
-          
+
+          # ========================================
+
           # Validate Discord Team Rankings (optional)
           if [ -f "data/discord/playerRankings.json" ]; then
             if jq empty "data/discord/playerRankings.json" 2>/dev/null; then
@@ -266,6 +314,10 @@ jobs:
             echo "ℹ️  Discord Team: No achievements file (data may not exist)"
           fi
 
+
+          # ========================================
+
+
           # Validate anaeecorp Team Rankings (optional)
           if [ -f "data/anaeecorp/playerRankings.json" ]; then
             if jq empty "data/anaeecorp/playerRankings.json" 2>/dev/null; then
@@ -292,7 +344,6 @@ jobs:
             echo "ℹ️  anaeecorp Team: No titles file (data may not exist)"
           fi
           
-         
           
           # Validate anaeecorp Team achievements (optional)
           if [ -f "data/anaeecorp/playerAchievements.json" ]; then
@@ -307,6 +358,52 @@ jobs:
             echo "ℹ️  anaeecorp Team: No achievements file (data may not exist)"
           fi
           echo "✅ All files validated successfully"
+
+
+          # ========================================
+
+          # Validate fleursmultigaming Team Rankings (optional)
+          if [ -f "data/fleursmultigaming/playerRankings.json" ]; then
+            if jq empty "data/fleursmultigaming/playerRankings.json" 2>/dev/null; then
+              PLAYER_COUNT=$(jq '.totalPlayers' data/fleursmultigaming/playerRankings.json)
+              echo "✅ fleursmultigaming Team: playerRankings.json valid ($PLAYER_COUNT players)"
+            else
+              echo "❌ fleursmultigaming Team: Invalid JSON in playerRankings.json"
+              exit 1
+            fi
+          else
+            echo "ℹ️  fleursmultigaming Team: No Rankings file (data may not exist)"
+          fi
+          
+          # Validate fleursmultigaming Team titles (optional)
+          if [ -f "data/fleursmultigaming/playerTitles.json" ]; then
+            if jq empty "data/fleursmultigaming/playerTitles.json" 2>/dev/null; then
+              PLAYER_COUNT=$(jq '.totalPlayers' data/fleursmultigaming/playerTitles.json)
+              echo "✅ fleursmultigaming Team: playerTitles.json valid ($PLAYER_COUNT players)"
+            else
+              echo "❌ fleursmultigaming Team: Invalid JSON in playerTitles.json"
+              exit 1
+            fi
+          else
+            echo "ℹ️  fleursmultigaming Team: No titles file (data may not exist)"
+          fi
+          
+         
+          
+          # Validate fleursmultigaming Team achievements (optional)
+          if [ -f "data/fleursmultigaming/playerAchievements.json" ]; then
+            if jq empty "data/fleursmultigaming/playerAchievements.json" 2>/dev/null; then
+              PLAYER_COUNT=$(jq '.totalPlayers' data/fleursmultigaming/playerAchievements.json)
+              echo "✅ fleursmultigaming Team: playerAchievements.json valid ($PLAYER_COUNT players)"
+            else
+              echo "❌ fleursmultigaming Team: Invalid JSON in playerAchievements.json"
+              exit 1
+            fi
+          else
+            echo "ℹ️  fleursmultigaming Team: No achievements file (data may not exist)"
+          fi
+          echo "✅ All files validated successfully"
+      
 
       # ========================================
       # COPY TO DOCS & COMMIT
@@ -340,6 +437,16 @@ jobs:
             echo "✅ Copied anaeecorp Team files to docs/data/anaeecorp/"
           fi
 
+           # Copy fleursmultigaming Team files if exists
+          if [ -d "data/fleursmultigaming" ]; then
+            mkdir -p docs/data/fleursmultigaming
+            cp data/fleursmultigaming/playerRankings.json docs/data/fleursmultigaming/playerRankings.json 2>/dev/null || true
+            cp data/fleursmultigaming/playerTitles.json docs/data/fleursmultigaming/playerTitles.json 2>/dev/null || true
+            cp data/fleursmultigaming/playerStatsCache.json docs/data/fleursmultigaming/playerStatsCache.json 2>/dev/null || true
+            cp data/fleursmultigaming/playerAchievements.json docs/data/fleursmultigaming/playerAchievements.json 2>/dev/null || true
+            echo "✅ Copied fleursmultigaming Team files to docs/data/fleursmultigaming/"
+          fi
+
       - name: Commit and push if changes
         run: |
           git config --global user.name "github-actions[bot]"
@@ -358,7 +465,11 @@ jobs:
           git add data/anaeecorp/playerTitles.json docs/data/anaeecorp/playerTitles.json 2>/dev/null || true
           git add data/anaeecorp/playerAchievements.json docs/data/anaeecorp/playerAchievements.json 2>/dev/null || true
           git add data/anaeecorp/playerStatsCache.json docs/data/anaeecorp/playerStatsCache.json 2>/dev/null || true
-          
+          git add data/fleursmultigaming/playerRankings.json docs/data/fleursmultigaming/playerRankings.json 2>/dev/null || true
+          git add data/fleursmultigaming/playerTitles.json docs/data/fleursmultigaming/playerTitles.json 2>/dev/null || true
+          git add data/fleursmultigaming/playerAchievements.json docs/data/fleursmultigaming/playerAchievements.json 2>/dev/null || true
+          git add data/fleursmultigaming/playerStatsCache.json docs/data/fleursmultigaming/playerStatsCache.json 2>/dev/null || true 
+
           if ! git diff --cached --quiet; then
             git commit -m "chore: update rankings, titles and achievements $(date '+%Y-%m-%d %H:%M:%S')"
             git push
@@ -425,9 +536,26 @@ jobs:
               echo "   - Achievements: $ACH_PLAYERS players"
             fi
           fi
+
+           # Show fleursmultigaming Team summary
+          if [ -f "data/fleursmultigaming/playerRankings.json" ]; then
+            echo ""
+            echo "📊 fleursmultigaming Team:"
+            Rankings_PLAYERS=$(jq '.totalPlayers' data/fleursmultigaming/playerRankings.json)
+            echo "   - Rankings: $Rankings_PLAYERS players"
+            if [ -f "data/fleursmultigaming/playerTitles.json" ]; then
+              TITLES_PLAYERS=$(jq '.totalPlayers' data/fleursmultigaming/playerTitles.json)
+              echo "   - Titles: $TITLES_PLAYERS players"
+            fi
+            if [ -f "data/fleursmultigaming/playerAchievements.json" ]; then
+              ACH_PLAYERS=$(jq '.totalPlayers' data/fleursmultigaming/playerAchievements.json)
+              echo "   - Achievements: $ACH_PLAYERS players"
+            fi
+          fi
           
           echo ""
           echo "📁 Files updated:"
           ls -la data/playerRankings.json data/playerTitles.json data/playerAchievements.json 2>/dev/null || echo "  No Main Team files"
           ls -la data/discord/playerRankings.json data/discord/playerTitles.json data/discord/playerAchievements.json 2>/dev/null || echo "  No Discord Team files"
           ls -la data/anaeecorp/playerRankings.json data/anaeecorp/playerTitles.json data/anaeecorp/playerAchievements.json 2>/dev/null || echo "  No anaeecorp Team files"
+          ls -la data/fleursmultigaming/playerRankings.json data/fleursmultigaming/playerTitles.json data/fleursmultigaming/playerAchievements.json 2>/dev/null || echo "  No fleursmultigaming Team files"

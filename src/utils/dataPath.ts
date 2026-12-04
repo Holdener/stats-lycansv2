@@ -2,7 +2,7 @@
  * Centralized utility for managing data file paths based on data source
  */
 
-export type DataSource = 'main' | 'discord' | 'anaeecorp';
+export type DataSource = 'main' | 'discord' | 'anaeecorp'| 'fleursmultigaming'; // ◄ AJOUTEZ VOTRE NOUVELLE SOURCE ICI !
 
 /**
  * Get the base data directory path for the given data source
@@ -15,6 +15,8 @@ export function getDataPath(dataSource: DataSource): string {
       return 'data/discord/';
     case 'anaeecorp':               // ◄ AJOUTEZ VOTRE NOUVELLE SOURCE ICI !
       return 'data/anaeecorp/';     // pointera vers /data/anaeecorp/
+    case 'fleursmultigaming':               // ◄ AJOUTEZ VOTRE NOUVELLE SOURCE ICI !
+    return 'data/fleursmultigaming/';     // pointera vers /data/anaeecorp/
     case 'main':
       return 'data/'
     default:

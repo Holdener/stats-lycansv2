@@ -396,7 +396,7 @@ export function SettingsPanel() {
         </div>
       </div>
 
-{/* Data Source Selection Section : not active for now*/}
+      {/* Data Source Selection Section */}
 
       <div className="settings-section">
         <div className="settings-section-header">
@@ -404,8 +404,9 @@ export function SettingsPanel() {
         </div>
         <div className="settings-group">
           <p className="settings-explanation">
-            Sélectionnez la source de données à afficher :  équipe de la Tchiim (Anaee), équipe du mardi (Ponce), équipe discord (Nales).
+            Sélectionnez la source de données à afficher :  équipe de la Tchiim (Anaee),équipe des Fleurs MultiGaming, équipe du mardi (Ponce), équipe discord (Nales).
           </p>
+
           <div className="settings-radio-group-inline" style={{ marginTop: '1rem' }}>
             <label className="settings-radio-inline">
               <input
@@ -416,6 +417,17 @@ export function SettingsPanel() {
                 onChange={() => handleDataSourceChange('anaeecorp')}
               />
               <span>Équipe de la Tchiim (Anaee)</span>
+            </label>
+
+            <label className="settings-radio-inline">
+              <input
+                type="radio"
+                name="dataSource"
+                value="fleursmultigaming"
+                checked={settings.dataSource === 'fleursmultigaming'}
+                onChange={() => handleDataSourceChange('fleursmultigaming')}
+              />
+              <span>Équipe des Fleurs MultiGaming</span>
             </label>
           
             <label className="settings-radio-inline">
@@ -445,6 +457,12 @@ export function SettingsPanel() {
           { settings.dataSource === 'anaeecorp' && (
             <p className="settings-info-text" style={{ marginTop: '0.5rem' }}>
               ℹ️ Affichage des données de l'équipe de la Tchim.
+            </p>
+          )}
+
+           { settings.dataSource === 'fleursmultigaming' && (
+            <p className="settings-info-text" style={{ marginTop: '0.5rem' }}>
+              ℹ️ Affichage des données de l'équipe des Fleurs MultiGaming.
             </p>
           )}
 

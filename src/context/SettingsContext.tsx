@@ -41,7 +41,7 @@ export interface SettingsState {
   independentFilters: IndependentFilters;
   
   // Data source selection (main team vs Discord team)
-  dataSource: 'main' | 'discord'| 'anaeecorp';
+  dataSource: 'main' | 'discord'| 'anaeecorp'| 'fleursmultigaming';
   
   // Tab navigation (for URL persistence)
   tab: string | null;

@@ -1,0 +1,700 @@
+{
+  "ModVersion": "Fleurs MultiGaming - Multiple AWS Versions",
+  "TotalRecords": 1,
+  "Sources": {
+    "Legacy": 0,
+    "AWS": 1,
+    "Merged": 0
+  },
+  "LastSync": "2026-12-04T20:08:16.124Z",
+  "GameStats": [
+    {
+      "Id": "Saelune-20261203194148",
+      "StartDate": "2026-12-03T19:41:48.0376883Z",
+      "EndDate": "2026-12-03T19:51:18.6871509Z",
+      "MapName": "Village",
+      "HarvestGoal": 2400,
+      "HarvestDone": 890,
+      "EndTiming": "M2",
+      "IsBattleRoyale": false,
+      "PlayerStats": [
+        {
+          "ID": "76561199001967591",
+          "Username": "MioMeph",
+          "Color": "Violet",
+          "Hat": "m_LaurelWreath01",
+          "SkinIndex": 4,
+          "SkinColorIndex": 1,
+          "MainRoleInitial": "Villageois",
+          "MainRoleChanges": [],
+          "Power": "Exorciste",
+          "SecondaryRole": null,
+          "DeathDateIrl": "2026-12-03T19:50:56.2933783Z",
+          "DeathTiming": "N2",
+          "DeathPosition": {
+            "x": 214.703125,
+            "y": 30.2978668,
+            "z": 179.027954
+          },
+          "DeathType": "BY_WOLF",
+          "KillerName": "Lilith",
+          "Victorious": false,
+          "Votes": [
+            {
+              "Target": "Passé",
+              "Date": "2026-12-03T19:47:41.7453755Z",
+              "Day": 1
+            }
+          ],
+          "SecondsTalkedOutsideMeeting": 70,
+          "SecondsTalkedDuringMeeting": 11,
+          "SecondsSpentImmobileStanding": 119,
+          "SecondsSpentImmobileCrouched": 81,
+          "SecondsSpentWalkingStanding": 149,
+          "SecondsSpentWalkingCrouched": 5,
+          "SecondsSpentRunning": 30,
+          "TotalCollectedLoot": 250,
+          "Actions": []
+        },
+        {
+          "ID": "76561198194518481",
+          "Username": "Rritchie",
+          "Color": "Vert foncé",
+          "Hat": "m_SantaHat01",
+          "SkinIndex": 3,
+          "SkinColorIndex": 0,
+          "MainRoleInitial": "Villageois",
+          "MainRoleChanges": [],
+          "Power": "Éclaireur",
+          "SecondaryRole": null,
+          "DeathDateIrl": "2026-12-03T19:44:06.6069635Z",
+          "DeathTiming": "N1",
+          "DeathPosition": {
+            "x": 119.928452,
+            "y": 22.171236,
+            "z": 217.864365
+          },
+          "DeathType": "BY_WOLF",
+          "KillerName": "Lilith",
+          "Victorious": false,
+          "Votes": [],
+          "SecondsTalkedOutsideMeeting": 21,
+          "SecondsTalkedDuringMeeting": 0,
+          "SecondsSpentImmobileStanding": 19,
+          "SecondsSpentImmobileCrouched": 4,
+          "SecondsSpentWalkingStanding": 75,
+          "SecondsSpentWalkingCrouched": 7,
+          "SecondsSpentRunning": 26,
+          "TotalCollectedLoot": 50,
+          "Actions": []
+        },
+        {
+          "ID": "76561198045075683",
+          "Username": "Le Fofo",
+          "Color": "Orange",
+          "Hat": "RedPandaBonnet(Clone)(Clone)",
+          "SkinIndex": 2,
+          "SkinColorIndex": 2,
+          "MainRoleInitial": "Kidnappeur",
+          "MainRoleChanges": [],
+          "Power": null,
+          "SecondaryRole": null,
+          "DeathDateIrl": "2026-12-03T19:44:24.2132017Z",
+          "DeathTiming": "N1",
+          "DeathPosition": {
+            "x": 106.326454,
+            "y": 22.2811089,
+            "z": 203.602554
+          },
+          "DeathType": "BY_WOLF",
+          "KillerName": "Lilith",
+          "Victorious": false,
+          "Votes": [],
+          "SecondsTalkedOutsideMeeting": 41,
+          "SecondsTalkedDuringMeeting": 0,
+          "SecondsSpentImmobileStanding": 27,
+          "SecondsSpentImmobileCrouched": 31,
+          "SecondsSpentWalkingStanding": 43,
+          "SecondsSpentWalkingCrouched": 10,
+          "SecondsSpentRunning": 38,
+          "TotalCollectedLoot": 30,
+          "Actions": []
+        },
+        {
+          "ID": "76561198352283959",
+          "Username": "Looking4HotBoyfriend",
+          "Color": "Rouge",
+          "Hat": "m_DevilHorns01",
+          "SkinIndex": 5,
+          "SkinColorIndex": 1,
+          "MainRoleInitial": "Villageois",
+          "MainRoleChanges": [],
+          "Power": "Ermite",
+          "SecondaryRole": null,
+          "DeathDateIrl": null,
+          "DeathTiming": null,
+          "DeathPosition": null,
+          "DeathType": null,
+          "KillerName": null,
+          "Victorious": false,
+          "Votes": [
+            {
+              "Target": "Passé",
+              "Date": "2026-12-03T19:47:40.9467541Z",
+              "Day": 1
+            }
+          ],
+          "SecondsTalkedOutsideMeeting": 81,
+          "SecondsTalkedDuringMeeting": 14,
+          "SecondsSpentImmobileStanding": 86,
+          "SecondsSpentImmobileCrouched": 52,
+          "SecondsSpentWalkingStanding": 185,
+          "SecondsSpentWalkingCrouched": 34,
+          "SecondsSpentRunning": 42,
+          "TotalCollectedLoot": 145,
+          "Actions": [
+            {
+              "Date": "2026-12-03T19:47:50.3902317Z",
+              "Timing": "J2",
+              "Position": {
+                "x": 165.610718,
+                "y": 22.0796776,
+                "z": 130.493225
+              },
+              "ActionType": "TakeAccessory",
+              "ActionName": "Livre de sorts",
+              "ActionTarget": null
+            }
+          ]
+        },
+        {
+          "ID": "76561198064367175",
+          "Username": "Holdener",
+          "Color": "Orange",
+          "Hat": "m_PirateHat01",
+          "SkinIndex": 3,
+          "SkinColorIndex": 2,
+          "MainRoleInitial": "Loup",
+          "MainRoleChanges": [],
+          "Power": "Dupeur",
+          "SecondaryRole": null,
+          "DeathDateIrl": null,
+          "DeathTiming": null,
+          "DeathPosition": null,
+          "DeathType": null,
+          "KillerName": null,
+          "Victorious": true,
+          "Votes": [
+            {
+              "Target": "Ewennfleuri",
+              "Date": "2026-12-03T19:47:41.3726957Z",
+              "Day": 1
+            }
+          ],
+          "SecondsTalkedOutsideMeeting": 79,
+          "SecondsTalkedDuringMeeting": 34,
+          "SecondsSpentImmobileStanding": 92,
+          "SecondsSpentImmobileCrouched": 19,
+          "SecondsSpentWalkingStanding": 183,
+          "SecondsSpentWalkingCrouched": 16,
+          "SecondsSpentRunning": 89,
+          "TotalCollectedLoot": 115,
+          "Actions": [
+            {
+              "Date": "2026-12-03T19:42:11.8418194Z",
+              "Timing": "J1",
+              "Position": {
+                "x": 160.861755,
+                "y": 22.0796776,
+                "z": 112.858208
+              },
+              "ActionType": "TakeAccessory",
+              "ActionName": "Livre de sorts",
+              "ActionTarget": null
+            },
+            {
+              "Date": "2026-12-03T19:42:17.1522032Z",
+              "Timing": "J1",
+              "Position": {
+                "x": 156.968018,
+                "y": 22.0796776,
+                "z": 109.469788
+              },
+              "ActionType": "UseGadget",
+              "ActionName": "Livre de sorts",
+              "ActionTarget": "Saelune"
+            },
+            {
+              "Date": "2026-12-03T19:42:48.2798170Z",
+              "Timing": "J1",
+              "Position": {
+                "x": 135.272461,
+                "y": 22.0796776,
+                "z": 132.481812
+              },
+              "ActionType": "UseGadget",
+              "ActionName": "Livre de sorts",
+              "ActionTarget": "Arkän Moody"
+            },
+            {
+              "Date": "2026-12-03T19:43:18.8733148Z",
+              "Timing": "J1",
+              "Position": {
+                "x": 111.9775,
+                "y": 22.2811069,
+                "z": 181.152176
+              },
+              "ActionType": "UseGadget",
+              "ActionName": "Livre de sorts",
+              "ActionTarget": "Karnarok"
+            },
+            {
+              "Date": "2026-12-03T19:43:54.3835797Z",
+              "Timing": "N1",
+              "Position": {
+                "x": 96.80744,
+                "y": 22.2811069,
+                "z": 188.406021
+              },
+              "ActionType": "UseGadget",
+              "ActionName": "Livre de sorts",
+              "ActionTarget": "Bakotaku"
+            },
+            {
+              "Date": "2026-12-03T19:44:07.5112180Z",
+              "Timing": "N1",
+              "Position": {
+                "x": 89.36279,
+                "y": 21.9305916,
+                "z": 194.303589
+              },
+              "ActionType": "Sabotage",
+              "ActionName": "Portail",
+              "ActionTarget": null
+            },
+            {
+              "Date": "2026-12-03T19:47:57.0246215Z",
+              "Timing": "J2",
+              "Position": {
+                "x": 211.976074,
+                "y": 30.2293339,
+                "z": 181.856934
+              },
+              "ActionType": "UseGadget",
+              "ActionName": "Livre de sorts",
+              "ActionTarget": "MioMeph"
+            },
+            {
+              "Date": "2026-12-03T19:48:14.7254795Z",
+              "Timing": "J2",
+              "Position": {
+                "x": 196.624939,
+                "y": 29.5660954,
+                "z": 181.102753
+              },
+              "ActionType": "DrinkPotion",
+              "ActionName": "Hanté",
+              "ActionTarget": null
+            },
+            {
+              "Date": "2026-12-03T19:49:00.6946685Z",
+              "Timing": "J2",
+              "Position": {
+                "x": 171.01651,
+                "y": 27.32465,
+                "z": 172.431549
+              },
+              "ActionType": "UseGadget",
+              "ActionName": "Livre de sorts",
+              "ActionTarget": "MioMeph"
+            },
+            {
+              "Date": "2026-12-03T19:49:24.2442692Z",
+              "Timing": "J2",
+              "Position": {
+                "x": 224.4584,
+                "y": 30.6065922,
+                "z": 188.047958
+              },
+              "ActionType": "Sabotage",
+              "ActionName": "Portail",
+              "ActionTarget": null
+            },
+            {
+              "Date": "2026-12-03T19:49:31.9934148Z",
+              "Timing": "N2",
+              "Position": {
+                "x": 223.509644,
+                "y": 30.58939,
+                "z": 189.775665
+              },
+              "ActionType": "Transform",
+              "ActionName": null,
+              "ActionTarget": null
+            },
+            {
+              "Date": "2026-12-03T19:51:01.8309417Z",
+              "Timing": "N2",
+              "Position": {
+                "x": 227.923889,
+                "y": 30.6669655,
+                "z": 185.32341
+              },
+              "ActionType": "Untransform",
+              "ActionName": null,
+              "ActionTarget": null
+            }
+          ]
+        },
+        {
+          "ID": "76561198067038553",
+          "Username": "Lilith",
+          "Color": "Violet",
+          "Hat": "PlagueDoctorMask(Clone)(Clone)",
+          "SkinIndex": 2,
+          "SkinColorIndex": 0,
+          "MainRoleInitial": "Loup",
+          "MainRoleChanges": [],
+          "Power": null,
+          "SecondaryRole": null,
+          "DeathDateIrl": null,
+          "DeathTiming": null,
+          "DeathPosition": null,
+          "DeathType": null,
+          "KillerName": null,
+          "Victorious": true,
+          "Votes": [],
+          "SecondsTalkedOutsideMeeting": 150,
+          "SecondsTalkedDuringMeeting": 38,
+          "SecondsSpentImmobileStanding": 100,
+          "SecondsSpentImmobileCrouched": 1,
+          "SecondsSpentWalkingStanding": 205,
+          "SecondsSpentWalkingCrouched": 2,
+          "SecondsSpentRunning": 91,
+          "TotalCollectedLoot": 135,
+          "Actions": [
+            {
+              "Date": "2026-12-03T19:43:36.0482054Z",
+              "Timing": "N1",
+              "Position": {
+                "x": 164.260666,
+                "y": 21.9967041,
+                "z": 105.327629
+              },
+              "ActionType": "Transform",
+              "ActionName": null,
+              "ActionTarget": null
+            },
+            {
+              "Date": "2026-12-03T19:49:43.0521302Z",
+              "Timing": "N2",
+              "Position": {
+                "x": 136.25705,
+                "y": 22.0796776,
+                "z": 112.649239
+              },
+              "ActionType": "Transform",
+              "ActionName": null,
+              "ActionTarget": null
+            }
+          ]
+        },
+        {
+          "ID": "76561198072633122",
+          "Username": "Arkän Moody",
+          "Color": "Orange",
+          "Hat": "m_FrenchHat01",
+          "SkinIndex": 5,
+          "SkinColorIndex": 1,
+          "MainRoleInitial": "Villageois",
+          "MainRoleChanges": [],
+          "Power": "Éclaireur",
+          "SecondaryRole": null,
+          "DeathDateIrl": "2026-12-03T19:44:50.6447487Z",
+          "DeathTiming": "N1",
+          "DeathPosition": {
+            "x": 120.084129,
+            "y": 22.2811089,
+            "z": 177.552
+          },
+          "DeathType": "BY_WOLF",
+          "KillerName": "Lilith",
+          "Victorious": false,
+          "Votes": [],
+          "SecondsTalkedOutsideMeeting": 13,
+          "SecondsTalkedDuringMeeting": 0,
+          "SecondsSpentImmobileStanding": 17,
+          "SecondsSpentImmobileCrouched": 36,
+          "SecondsSpentWalkingStanding": 89,
+          "SecondsSpentWalkingCrouched": 16,
+          "SecondsSpentRunning": 17,
+          "TotalCollectedLoot": 15,
+          "Actions": []
+        },
+        {
+          "ID": "76561198093251320",
+          "Username": "Bakotaku",
+          "Color": "Jaune",
+          "Hat": "m_AntlerHat01",
+          "SkinIndex": 4,
+          "SkinColorIndex": 2,
+          "MainRoleInitial": "Villageois",
+          "MainRoleChanges": [],
+          "Power": "Détective",
+          "SecondaryRole": null,
+          "DeathDateIrl": "2026-12-03T19:49:49.5559784Z",
+          "DeathTiming": "N2",
+          "DeathPosition": {
+            "x": 142.389587,
+            "y": 22.2995167,
+            "z": 105.1274
+          },
+          "DeathType": "BY_WOLF",
+          "KillerName": "Lilith",
+          "Victorious": false,
+          "Votes": [
+            {
+              "Target": "Ewennfleuri",
+              "Date": "2026-12-03T19:47:38.8961352Z",
+              "Day": 1
+            }
+          ],
+          "SecondsTalkedOutsideMeeting": 47,
+          "SecondsTalkedDuringMeeting": 41,
+          "SecondsSpentImmobileStanding": 94,
+          "SecondsSpentImmobileCrouched": 21,
+          "SecondsSpentWalkingStanding": 116,
+          "SecondsSpentWalkingCrouched": 15,
+          "SecondsSpentRunning": 71,
+          "TotalCollectedLoot": 85,
+          "Actions": [
+            {
+              "Date": "2026-12-03T19:43:58.6687456Z",
+              "Timing": "N1",
+              "Position": {
+                "x": 96.15818,
+                "y": 22.2811069,
+                "z": 195.1662
+              },
+              "ActionType": "UseGadget",
+              "ActionName": "Fumigène",
+              "ActionTarget": null
+            },
+            {
+              "Date": "2026-12-03T19:48:05.1303776Z",
+              "Timing": "J2",
+              "Position": {
+                "x": 117.351021,
+                "y": 22.3411255,
+                "z": 170.522247
+              },
+              "ActionType": "TakeAccessory",
+              "ActionName": "Boule de cristal",
+              "ActionTarget": null
+            },
+            {
+              "Date": "2026-12-03T19:49:07.0130903Z",
+              "Timing": "J2",
+              "Position": {
+                "x": 152.858368,
+                "y": 22.0796776,
+                "z": 105.626236
+              },
+              "ActionType": "DrinkPotion",
+              "ActionName": "Hanté",
+              "ActionTarget": null
+            }
+          ]
+        },
+        {
+          "ID": "76561198277339785",
+          "Username": "Karnarok",
+          "Color": "Bleu foncé",
+          "Hat": "m_AstronautHelmet01",
+          "SkinIndex": 0,
+          "SkinColorIndex": 0,
+          "MainRoleInitial": "La Bête",
+          "MainRoleChanges": [],
+          "Power": null,
+          "SecondaryRole": null,
+          "DeathDateIrl": "2026-12-03T19:44:32.6340672Z",
+          "DeathTiming": "N1",
+          "DeathPosition": {
+            "x": 103.635391,
+            "y": 22.2811089,
+            "z": 180.5683
+          },
+          "DeathType": "BY_WOLF",
+          "KillerName": "Lilith",
+          "Victorious": false,
+          "Votes": [],
+          "SecondsTalkedOutsideMeeting": 47,
+          "SecondsTalkedDuringMeeting": 0,
+          "SecondsSpentImmobileStanding": 47,
+          "SecondsSpentImmobileCrouched": 15,
+          "SecondsSpentWalkingStanding": 82,
+          "SecondsSpentWalkingCrouched": 0,
+          "SecondsSpentRunning": 13,
+          "TotalCollectedLoot": 110,
+          "Actions": []
+        },
+        {
+          "ID": "76561198866958119",
+          "Username": "Ewennfleuri",
+          "Color": "Vert pomme",
+          "Hat": "m_AntlerHat01",
+          "SkinIndex": 3,
+          "SkinColorIndex": 2,
+          "MainRoleInitial": "Villageois",
+          "MainRoleChanges": [],
+          "Power": "Survivaliste",
+          "SecondaryRole": null,
+          "DeathDateIrl": "2026-12-03T19:50:48.3804356Z",
+          "DeathTiming": "N2",
+          "DeathPosition": {
+            "x": 108.66716,
+            "y": 22.2811069,
+            "z": 186.294373
+          },
+          "DeathType": "SURVIVALIST_NOT_SAVED",
+          "KillerName": "Holdener",
+          "Victorious": false,
+          "Votes": [],
+          "SecondsTalkedOutsideMeeting": 98,
+          "SecondsTalkedDuringMeeting": 32,
+          "SecondsSpentImmobileStanding": 141,
+          "SecondsSpentImmobileCrouched": 45,
+          "SecondsSpentWalkingStanding": 154,
+          "SecondsSpentWalkingCrouched": 13,
+          "SecondsSpentRunning": 23,
+          "TotalCollectedLoot": 115,
+          "Actions": [
+            {
+              "Date": "2026-12-03T19:49:58.4260149Z",
+              "Timing": "N2",
+              "Position": {
+                "x": 108.66716,
+                "y": 22.2811069,
+                "z": 186.294373
+              },
+              "ActionType": "UseGadget",
+              "ActionName": "Diamant",
+              "ActionTarget": null
+            }
+          ]
+        },
+        {
+          "ID": "76561199084091418",
+          "Username": "Saelune",
+          "Color": "Turquoise",
+          "Hat": "m_FlowerCrown01",
+          "SkinIndex": 2,
+          "SkinColorIndex": 1,
+          "MainRoleInitial": "Villageois Élite",
+          "MainRoleChanges": [],
+          "Power": "Guetteur",
+          "SecondaryRole": null,
+          "DeathDateIrl": null,
+          "DeathTiming": null,
+          "DeathPosition": null,
+          "DeathType": null,
+          "KillerName": null,
+          "Victorious": false,
+          "Votes": [],
+          "SecondsTalkedOutsideMeeting": 237,
+          "SecondsTalkedDuringMeeting": 54,
+          "SecondsSpentImmobileStanding": 156,
+          "SecondsSpentImmobileCrouched": 39,
+          "SecondsSpentWalkingStanding": 95,
+          "SecondsSpentWalkingCrouched": 5,
+          "SecondsSpentRunning": 104,
+          "TotalCollectedLoot": 230,
+          "Actions": [
+            {
+              "Date": "2026-12-03T19:48:27.5282180Z",
+              "Timing": "J2",
+              "Position": {
+                "x": 162.893555,
+                "y": 22.6125355,
+                "z": 225.665985
+              },
+              "ActionType": "DrinkPotion",
+              "ActionName": "Rassasié",
+              "ActionTarget": null
+            },
+            {
+              "Date": "2026-12-03T19:49:06.2321644Z",
+              "Timing": "J2",
+              "Position": {
+                "x": 208.403122,
+                "y": 29.3949947,
+                "z": 193.724731
+              },
+              "ActionType": "UseGadget",
+              "ActionName": "Radar",
+              "ActionTarget": null
+            },
+            {
+              "Date": "2026-12-03T19:50:58.3446371Z",
+              "Timing": "N2",
+              "Position": {
+                "x": 171.209732,
+                "y": 22.2811069,
+                "z": 250.931473
+              },
+              "ActionType": "DrinkPotion",
+              "ActionName": "Rassasié",
+              "ActionTarget": null
+            }
+          ]
+        }
+      ],
+      "GameEvents": [
+        {
+          "Date": "2026-12-03T19:41:48.4164572Z",
+          "Timing": "J1",
+          "Type": "NewPhase",
+          "Name": "J1"
+        },
+        {
+          "Date": "2026-12-03T19:43:34.9462094Z",
+          "Timing": "N1",
+          "Type": "NewPhase",
+          "Name": "N1"
+        },
+        {
+          "Date": "2026-12-03T19:45:21.9174112Z",
+          "Timing": "M1",
+          "Type": "NewPhase",
+          "Name": "M1"
+        },
+        {
+          "Date": "2026-12-03T19:45:21.9189148Z",
+          "Timing": "M1",
+          "Type": "NewMayor",
+          "Name": "Bakotaku"
+        },
+        {
+          "Date": "2026-12-03T19:47:44.7744431Z",
+          "Timing": "J2",
+          "Type": "NewPhase",
+          "Name": "J2"
+        },
+        {
+          "Date": "2026-12-03T19:49:31.7160264Z",
+          "Timing": "N2",
+          "Type": "NewPhase",
+          "Name": "N2"
+        },
+        {
+          "Date": "2026-12-03T19:49:31.7210126Z",
+          "Timing": "N2",
+          "Type": "SabotageActive",
+          "Name": "Portals"
+        }
+      ],
+      "Version": "0.378",
+      "Modded": true
+    }
+  ]
+}

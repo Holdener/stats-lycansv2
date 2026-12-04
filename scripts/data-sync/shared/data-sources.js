@@ -29,5 +29,13 @@ export const DATA_SOURCES = {
     generateJoueurs: true, // Generate from game log
     modVersionLabel: 'Anaee Corp - Multiple AWS Versions',
     indexDescription: 'Game logs from AWS S3 bucket for Anaee Corp.'
+  },
+  fleursmultigaming: {
+    name: 'Fleurs MultiGaming',
+    outputDir: 'data/fleursmultigaming',
+    gameFilter: (gameId) => gameId.startsWith('Saelune-'), // Only Saelune- games
+    generateJoueurs: true, // Generate from game log
+    modVersionLabel: 'Fleurs MultiGaming - Multiple AWS Versions',
+    indexDescription: 'Game logs from AWS S3 bucket for Fleurs MultiGaming.'
   }
 };
