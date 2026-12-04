@@ -1,0 +1,197 @@
+{
+  "totalPlayers": 11,
+  "totalGames": 1,
+  "totalModdedGames": 1,
+  "Rankings": {
+    "76561199001967591": {
+      "playerId": "76561199001967591",
+      "playerName": "MioMeph",
+      "allGamesRankings": [],
+      "moddedOnlyRankings": []
+    },
+    "76561198194518481": {
+      "playerId": "76561198194518481",
+      "playerName": "Rritchie",
+      "allGamesRankings": [],
+      "moddedOnlyRankings": []
+    },
+    "76561198045075683": {
+      "playerId": "76561198045075683",
+      "playerName": "Le Fofo",
+      "allGamesRankings": [],
+      "moddedOnlyRankings": []
+    },
+    "76561198352283959": {
+      "playerId": "76561198352283959",
+      "playerName": "Looking4HotBoyfriend",
+      "allGamesRankings": [],
+      "moddedOnlyRankings": []
+    },
+    "76561198064367175": {
+      "playerId": "76561198064367175",
+      "playerName": "Holdener",
+      "allGamesRankings": [
+        {
+          "id": "top-max-kills-game-all",
+          "title": "🏆 Top 2 Record Kills/Partie",
+          "description": "2ème record de kills en une partie: 1 éliminations (atteint 1 fois)",
+          "type": "good",
+          "category": "kills",
+          "rank": 2,
+          "value": 1,
+          "totalRanked": 2,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "deathStats",
+            "chartSection": "max-kills-per-game"
+          }
+        },
+        {
+          "id": "top-max-kills-phase-all",
+          "title": "⚡ Top 2 Record Kills/Phase",
+          "description": "2ème record de kills en une phase: 1 éliminations (atteint 1 fois)",
+          "type": "good",
+          "category": "kills",
+          "rank": 2,
+          "value": 1,
+          "totalRanked": 2,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "deathStats",
+            "chartSection": "max-kills-per-phase"
+          }
+        }
+      ],
+      "moddedOnlyRankings": [
+        {
+          "id": "top-max-kills-game-modded",
+          "title": "🏆 Top 2 Record Kills/Partie (Parties Moddées)",
+          "description": "2ème record de kills en une partie: 1 éliminations (atteint 1 fois)",
+          "type": "good",
+          "category": "kills",
+          "rank": 2,
+          "value": 1,
+          "totalRanked": 2,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "deathStats",
+            "chartSection": "max-kills-per-game"
+          }
+        },
+        {
+          "id": "top-max-kills-phase-modded",
+          "title": "⚡ Top 2 Record Kills/Phase (Parties Moddées)",
+          "description": "2ème record de kills en une phase: 1 éliminations (atteint 1 fois)",
+          "type": "good",
+          "category": "kills",
+          "rank": 2,
+          "value": 1,
+          "totalRanked": 2,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "deathStats",
+            "chartSection": "max-kills-per-phase"
+          }
+        }
+      ]
+    },
+    "76561198067038553": {
+      "playerId": "76561198067038553",
+      "playerName": "Lilith",
+      "allGamesRankings": [
+        {
+          "id": "top-max-kills-game-all",
+          "title": "🏆 Top 1 Record Kills/Partie",
+          "description": "1er record de kills en une partie: 6 éliminations (atteint 1 fois)",
+          "type": "good",
+          "category": "kills",
+          "rank": 1,
+          "value": 6,
+          "totalRanked": 2,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "deathStats",
+            "chartSection": "max-kills-per-game"
+          }
+        },
+        {
+          "id": "top-max-kills-phase-all",
+          "title": "⚡ Top 1 Record Kills/Phase",
+          "description": "1er record de kills en une phase: 4 éliminations (atteint 1 fois)",
+          "type": "good",
+          "category": "kills",
+          "rank": 1,
+          "value": 4,
+          "totalRanked": 2,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "deathStats",
+            "chartSection": "max-kills-per-phase"
+          }
+        }
+      ],
+      "moddedOnlyRankings": [
+        {
+          "id": "top-max-kills-game-modded",
+          "title": "🏆 Top 1 Record Kills/Partie (Parties Moddées)",
+          "description": "1er record de kills en une partie: 6 éliminations (atteint 1 fois)",
+          "type": "good",
+          "category": "kills",
+          "rank": 1,
+          "value": 6,
+          "totalRanked": 2,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "deathStats",
+            "chartSection": "max-kills-per-game"
+          }
+        },
+        {
+          "id": "top-max-kills-phase-modded",
+          "title": "⚡ Top 1 Record Kills/Phase (Parties Moddées)",
+          "description": "1er record de kills en une phase: 4 éliminations (atteint 1 fois)",
+          "type": "good",
+          "category": "kills",
+          "rank": 1,
+          "value": 4,
+          "totalRanked": 2,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "deathStats",
+            "chartSection": "max-kills-per-phase"
+          }
+        }
+      ]
+    },
+    "76561198072633122": {
+      "playerId": "76561198072633122",
+      "playerName": "Arkän Moody",
+      "allGamesRankings": [],
+      "moddedOnlyRankings": []
+    },
+    "76561198093251320": {
+      "playerId": "76561198093251320",
+      "playerName": "Bakotaku",
+      "allGamesRankings": [],
+      "moddedOnlyRankings": []
+    },
+    "76561198277339785": {
+      "playerId": "76561198277339785",
+      "playerName": "Karnarok",
+      "allGamesRankings": [],
+      "moddedOnlyRankings": []
+    },
+    "76561198866958119": {
+      "playerId": "76561198866958119",
+      "playerName": "Ewennfleuri",
+      "allGamesRankings": [],
+      "moddedOnlyRankings": []
+    },
+    "76561199084091418": {
+      "playerId": "76561199084091418",
+      "playerName": "Saelune",
+      "allGamesRankings": [],
+      "moddedOnlyRankings": []
+    }
+  }
+}

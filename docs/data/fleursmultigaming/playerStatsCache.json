@@ -1,0 +1,3475 @@
+{
+  "version": "2.0.0",
+  "lastUpdated": "2026-12-04T20:50:43.504Z",
+  "lastProcessedGameId": null,
+  "allGames": {
+    "totalGames": 1,
+    "playerStats": {
+      "76561199001967591": {
+        "playerName": "MioMeph",
+        "playerId": "76561199001967591",
+        "gamesPlayed": 1,
+        "wins": 0,
+        "camps": {
+          "villageois": {
+            "played": 1,
+            "won": 0
+          },
+          "loups": {
+            "played": 0,
+            "won": 0
+          },
+          "solo": {
+            "played": 0,
+            "won": 0
+          }
+        },
+        "player": "76561199001967591",
+        "gamesPlayedPercent": "100.0",
+        "winPercent": "0.0"
+      },
+      "76561198194518481": {
+        "playerName": "Rritchie",
+        "playerId": "76561198194518481",
+        "gamesPlayed": 1,
+        "wins": 0,
+        "camps": {
+          "villageois": {
+            "played": 1,
+            "won": 0
+          },
+          "loups": {
+            "played": 0,
+            "won": 0
+          },
+          "solo": {
+            "played": 0,
+            "won": 0
+          }
+        },
+        "player": "76561198194518481",
+        "gamesPlayedPercent": "100.0",
+        "winPercent": "0.0"
+      },
+      "76561198045075683": {
+        "playerName": "Le Fofo",
+        "playerId": "76561198045075683",
+        "gamesPlayed": 1,
+        "wins": 0,
+        "camps": {
+          "villageois": {
+            "played": 0,
+            "won": 0
+          },
+          "loups": {
+            "played": 0,
+            "won": 0
+          },
+          "solo": {
+            "played": 1,
+            "won": 0
+          }
+        },
+        "player": "76561198045075683",
+        "gamesPlayedPercent": "100.0",
+        "winPercent": "0.0"
+      },
+      "76561198352283959": {
+        "playerName": "Looking4HotBoyfriend",
+        "playerId": "76561198352283959",
+        "gamesPlayed": 1,
+        "wins": 0,
+        "camps": {
+          "villageois": {
+            "played": 1,
+            "won": 0
+          },
+          "loups": {
+            "played": 0,
+            "won": 0
+          },
+          "solo": {
+            "played": 0,
+            "won": 0
+          }
+        },
+        "player": "76561198352283959",
+        "gamesPlayedPercent": "100.0",
+        "winPercent": "0.0"
+      },
+      "76561198064367175": {
+        "playerName": "Holdener",
+        "playerId": "76561198064367175",
+        "gamesPlayed": 1,
+        "wins": 1,
+        "camps": {
+          "villageois": {
+            "played": 0,
+            "won": 0
+          },
+          "loups": {
+            "played": 1,
+            "won": 1
+          },
+          "solo": {
+            "played": 0,
+            "won": 0
+          }
+        },
+        "player": "76561198064367175",
+        "gamesPlayedPercent": "100.0",
+        "winPercent": "100.0"
+      },
+      "76561198067038553": {
+        "playerName": "Lilith",
+        "playerId": "76561198067038553",
+        "gamesPlayed": 1,
+        "wins": 1,
+        "camps": {
+          "villageois": {
+            "played": 0,
+            "won": 0
+          },
+          "loups": {
+            "played": 1,
+            "won": 1
+          },
+          "solo": {
+            "played": 0,
+            "won": 0
+          }
+        },
+        "player": "76561198067038553",
+        "gamesPlayedPercent": "100.0",
+        "winPercent": "100.0"
+      },
+      "76561198072633122": {
+        "playerName": "Arkän Moody",
+        "playerId": "76561198072633122",
+        "gamesPlayed": 1,
+        "wins": 0,
+        "camps": {
+          "villageois": {
+            "played": 1,
+            "won": 0
+          },
+          "loups": {
+            "played": 0,
+            "won": 0
+          },
+          "solo": {
+            "played": 0,
+            "won": 0
+          }
+        },
+        "player": "76561198072633122",
+        "gamesPlayedPercent": "100.0",
+        "winPercent": "0.0"
+      },
+      "76561198093251320": {
+        "playerName": "Bakotaku",
+        "playerId": "76561198093251320",
+        "gamesPlayed": 1,
+        "wins": 0,
+        "camps": {
+          "villageois": {
+            "played": 1,
+            "won": 0
+          },
+          "loups": {
+            "played": 0,
+            "won": 0
+          },
+          "solo": {
+            "played": 0,
+            "won": 0
+          }
+        },
+        "player": "76561198093251320",
+        "gamesPlayedPercent": "100.0",
+        "winPercent": "0.0"
+      },
+      "76561198277339785": {
+        "playerName": "Karnarok",
+        "playerId": "76561198277339785",
+        "gamesPlayed": 1,
+        "wins": 0,
+        "camps": {
+          "villageois": {
+            "played": 0,
+            "won": 0
+          },
+          "loups": {
+            "played": 0,
+            "won": 0
+          },
+          "solo": {
+            "played": 1,
+            "won": 0
+          }
+        },
+        "player": "76561198277339785",
+        "gamesPlayedPercent": "100.0",
+        "winPercent": "0.0"
+      },
+      "76561198866958119": {
+        "playerName": "Ewennfleuri",
+        "playerId": "76561198866958119",
+        "gamesPlayed": 1,
+        "wins": 0,
+        "camps": {
+          "villageois": {
+            "played": 1,
+            "won": 0
+          },
+          "loups": {
+            "played": 0,
+            "won": 0
+          },
+          "solo": {
+            "played": 0,
+            "won": 0
+          }
+        },
+        "player": "76561198866958119",
+        "gamesPlayedPercent": "100.0",
+        "winPercent": "0.0"
+      },
+      "76561199084091418": {
+        "playerName": "Saelune",
+        "playerId": "76561199084091418",
+        "gamesPlayed": 1,
+        "wins": 0,
+        "camps": {
+          "villageois": {
+            "played": 1,
+            "won": 0
+          },
+          "loups": {
+            "played": 0,
+            "won": 0
+          },
+          "solo": {
+            "played": 0,
+            "won": 0
+          }
+        },
+        "player": "76561199084091418",
+        "gamesPlayedPercent": "100.0",
+        "winPercent": "0.0"
+      }
+    },
+    "seriesState": {},
+    "mapStats": [
+      {
+        "player": "76561199001967591",
+        "playerName": "MioMeph",
+        "playerId": "76561199001967591",
+        "villageWinRate": 0,
+        "villageGames": 1,
+        "chateauWinRate": 0,
+        "chateauGames": 0
+      },
+      {
+        "player": "76561198194518481",
+        "playerName": "Rritchie",
+        "playerId": "76561198194518481",
+        "villageWinRate": 0,
+        "villageGames": 1,
+        "chateauWinRate": 0,
+        "chateauGames": 0
+      },
+      {
+        "player": "76561198045075683",
+        "playerName": "Le Fofo",
+        "playerId": "76561198045075683",
+        "villageWinRate": 0,
+        "villageGames": 1,
+        "chateauWinRate": 0,
+        "chateauGames": 0
+      },
+      {
+        "player": "76561198352283959",
+        "playerName": "Looking4HotBoyfriend",
+        "playerId": "76561198352283959",
+        "villageWinRate": 0,
+        "villageGames": 1,
+        "chateauWinRate": 0,
+        "chateauGames": 0
+      },
+      {
+        "player": "76561198064367175",
+        "playerName": "Holdener",
+        "playerId": "76561198064367175",
+        "villageWinRate": 100,
+        "villageGames": 1,
+        "chateauWinRate": 0,
+        "chateauGames": 0
+      },
+      {
+        "player": "76561198067038553",
+        "playerName": "Lilith",
+        "playerId": "76561198067038553",
+        "villageWinRate": 100,
+        "villageGames": 1,
+        "chateauWinRate": 0,
+        "chateauGames": 0
+      },
+      {
+        "player": "76561198072633122",
+        "playerName": "Arkän Moody",
+        "playerId": "76561198072633122",
+        "villageWinRate": 0,
+        "villageGames": 1,
+        "chateauWinRate": 0,
+        "chateauGames": 0
+      },
+      {
+        "player": "76561198093251320",
+        "playerName": "Bakotaku",
+        "playerId": "76561198093251320",
+        "villageWinRate": 0,
+        "villageGames": 1,
+        "chateauWinRate": 0,
+        "chateauGames": 0
+      },
+      {
+        "player": "76561198277339785",
+        "playerName": "Karnarok",
+        "playerId": "76561198277339785",
+        "villageWinRate": 0,
+        "villageGames": 1,
+        "chateauWinRate": 0,
+        "chateauGames": 0
+      },
+      {
+        "player": "76561198866958119",
+        "playerName": "Ewennfleuri",
+        "playerId": "76561198866958119",
+        "villageWinRate": 0,
+        "villageGames": 1,
+        "chateauWinRate": 0,
+        "chateauGames": 0
+      },
+      {
+        "player": "76561199084091418",
+        "playerName": "Saelune",
+        "playerId": "76561199084091418",
+        "villageWinRate": 0,
+        "villageGames": 1,
+        "chateauWinRate": 0,
+        "chateauGames": 0
+      }
+    ],
+    "deathStats": {
+      "totalDeaths": 7,
+      "totalGames": 1,
+      "averageDeathsPerGame": 7,
+      "killerStats": [
+        {
+          "killerId": "76561198067038553",
+          "killerName": "Lilith",
+          "kills": 6,
+          "percentage": 85.71428571428571,
+          "gamesPlayed": 1,
+          "averageKillsPerGame": 6,
+          "killsByDeathType": {
+            "BY_WOLF": 6
+          }
+        },
+        {
+          "killerId": "76561198064367175",
+          "killerName": "Holdener",
+          "kills": 1,
+          "percentage": 14.285714285714285,
+          "gamesPlayed": 1,
+          "averageKillsPerGame": 1,
+          "killsByDeathType": {
+            "SURVIVALIST_NOT_SAVED": 1
+          }
+        }
+      ],
+      "playerDeathStats": [
+        {
+          "player": "76561199001967591",
+          "playerName": "MioMeph",
+          "totalDeaths": 1,
+          "day1Deaths": 0,
+          "survivalDay1Rate": 100,
+          "deathsByType": {
+            "BY_WOLF": 1
+          },
+          "killedBy": {
+            "Lilith": 1
+          },
+          "gamesPlayed": 1,
+          "deathRate": 1
+        },
+        {
+          "player": "76561198194518481",
+          "playerName": "Rritchie",
+          "totalDeaths": 1,
+          "day1Deaths": 1,
+          "survivalDay1Rate": 0,
+          "deathsByType": {
+            "BY_WOLF": 1
+          },
+          "killedBy": {
+            "Lilith": 1
+          },
+          "gamesPlayed": 1,
+          "deathRate": 1
+        },
+        {
+          "player": "76561198045075683",
+          "playerName": "Le Fofo",
+          "totalDeaths": 1,
+          "day1Deaths": 1,
+          "survivalDay1Rate": 0,
+          "deathsByType": {
+            "BY_WOLF": 1
+          },
+          "killedBy": {
+            "Lilith": 1
+          },
+          "gamesPlayed": 1,
+          "deathRate": 1
+        },
+        {
+          "player": "76561198072633122",
+          "playerName": "Arkän Moody",
+          "totalDeaths": 1,
+          "day1Deaths": 1,
+          "survivalDay1Rate": 0,
+          "deathsByType": {
+            "BY_WOLF": 1
+          },
+          "killedBy": {
+            "Lilith": 1
+          },
+          "gamesPlayed": 1,
+          "deathRate": 1
+        },
+        {
+          "player": "76561198093251320",
+          "playerName": "Bakotaku",
+          "totalDeaths": 1,
+          "day1Deaths": 0,
+          "survivalDay1Rate": 100,
+          "deathsByType": {
+            "BY_WOLF": 1
+          },
+          "killedBy": {
+            "Lilith": 1
+          },
+          "gamesPlayed": 1,
+          "deathRate": 1
+        },
+        {
+          "player": "76561198277339785",
+          "playerName": "Karnarok",
+          "totalDeaths": 1,
+          "day1Deaths": 1,
+          "survivalDay1Rate": 0,
+          "deathsByType": {
+            "BY_WOLF": 1
+          },
+          "killedBy": {
+            "Lilith": 1
+          },
+          "gamesPlayed": 1,
+          "deathRate": 1
+        },
+        {
+          "player": "76561198866958119",
+          "playerName": "Ewennfleuri",
+          "totalDeaths": 1,
+          "day1Deaths": 0,
+          "survivalDay1Rate": 100,
+          "deathsByType": {
+            "SURVIVALIST_NOT_SAVED": 1
+          },
+          "killedBy": {
+            "Holdener": 1
+          },
+          "gamesPlayed": 1,
+          "deathRate": 1
+        }
+      ],
+      "campKillRates": [
+        {
+          "player": "76561199001967591",
+          "killRateVillageois": null,
+          "killRateLoup": null,
+          "killRateSolo": null,
+          "survivalRateVillageois": null,
+          "survivalRateLoup": null,
+          "survivalRateSolo": null,
+          "survivalDay1RateVillageois": null,
+          "survivalDay1RateLoup": null,
+          "survivalDay1RateSolo": null
+        },
+        {
+          "player": "76561198194518481",
+          "killRateVillageois": null,
+          "killRateLoup": null,
+          "killRateSolo": null,
+          "survivalRateVillageois": null,
+          "survivalRateLoup": null,
+          "survivalRateSolo": null,
+          "survivalDay1RateVillageois": null,
+          "survivalDay1RateLoup": null,
+          "survivalDay1RateSolo": null
+        },
+        {
+          "player": "76561198045075683",
+          "killRateVillageois": null,
+          "killRateLoup": null,
+          "killRateSolo": null,
+          "survivalRateVillageois": null,
+          "survivalRateLoup": null,
+          "survivalRateSolo": null,
+          "survivalDay1RateVillageois": null,
+          "survivalDay1RateLoup": null,
+          "survivalDay1RateSolo": null
+        },
+        {
+          "player": "76561198352283959",
+          "killRateVillageois": null,
+          "killRateLoup": null,
+          "killRateSolo": null,
+          "survivalRateVillageois": null,
+          "survivalRateLoup": null,
+          "survivalRateSolo": null,
+          "survivalDay1RateVillageois": null,
+          "survivalDay1RateLoup": null,
+          "survivalDay1RateSolo": null
+        },
+        {
+          "player": "76561198064367175",
+          "killRateVillageois": null,
+          "killRateLoup": null,
+          "killRateSolo": null,
+          "survivalRateVillageois": null,
+          "survivalRateLoup": null,
+          "survivalRateSolo": null,
+          "survivalDay1RateVillageois": null,
+          "survivalDay1RateLoup": null,
+          "survivalDay1RateSolo": null
+        },
+        {
+          "player": "76561198067038553",
+          "killRateVillageois": null,
+          "killRateLoup": null,
+          "killRateSolo": null,
+          "survivalRateVillageois": null,
+          "survivalRateLoup": null,
+          "survivalRateSolo": null,
+          "survivalDay1RateVillageois": null,
+          "survivalDay1RateLoup": null,
+          "survivalDay1RateSolo": null
+        },
+        {
+          "player": "76561198072633122",
+          "killRateVillageois": null,
+          "killRateLoup": null,
+          "killRateSolo": null,
+          "survivalRateVillageois": null,
+          "survivalRateLoup": null,
+          "survivalRateSolo": null,
+          "survivalDay1RateVillageois": null,
+          "survivalDay1RateLoup": null,
+          "survivalDay1RateSolo": null
+        },
+        {
+          "player": "76561198093251320",
+          "killRateVillageois": null,
+          "killRateLoup": null,
+          "killRateSolo": null,
+          "survivalRateVillageois": null,
+          "survivalRateLoup": null,
+          "survivalRateSolo": null,
+          "survivalDay1RateVillageois": null,
+          "survivalDay1RateLoup": null,
+          "survivalDay1RateSolo": null
+        },
+        {
+          "player": "76561198277339785",
+          "killRateVillageois": null,
+          "killRateLoup": null,
+          "killRateSolo": null,
+          "survivalRateVillageois": null,
+          "survivalRateLoup": null,
+          "survivalRateSolo": null,
+          "survivalDay1RateVillageois": null,
+          "survivalDay1RateLoup": null,
+          "survivalDay1RateSolo": null
+        },
+        {
+          "player": "76561198866958119",
+          "killRateVillageois": null,
+          "killRateLoup": null,
+          "killRateSolo": null,
+          "survivalRateVillageois": null,
+          "survivalRateLoup": null,
+          "survivalRateSolo": null,
+          "survivalDay1RateVillageois": null,
+          "survivalDay1RateLoup": null,
+          "survivalDay1RateSolo": null
+        },
+        {
+          "player": "76561199084091418",
+          "killRateVillageois": null,
+          "killRateLoup": null,
+          "killRateSolo": null,
+          "survivalRateVillageois": null,
+          "survivalRateLoup": null,
+          "survivalRateSolo": null,
+          "survivalDay1RateVillageois": null,
+          "survivalDay1RateLoup": null,
+          "survivalDay1RateSolo": null
+        }
+      ],
+      "mostDeadlyKiller": "Lilith"
+    },
+    "hunterStats": {
+      "totalHunters": 0,
+      "totalGames": 1,
+      "hunterStats": [],
+      "bestHunter": null,
+      "bestAverageHunter": null
+    },
+    "campStats": [],
+    "votingStats": {
+      "playerBehaviorStats": [
+        {
+          "player": "76561199001967591",
+          "playerName": "MioMeph",
+          "totalMeetings": 1,
+          "totalVotes": 0,
+          "totalSkips": 1,
+          "totalAbstentions": 0,
+          "votingRate": 0,
+          "skippingRate": 100,
+          "abstentionRate": 0,
+          "aggressivenessScore": -50,
+          "aggressivenessVillageois": -50,
+          "aggressivenessLoup": null,
+          "aggressivenessSolo": null,
+          "meetingsVillageois": 1,
+          "meetingsLoup": 0,
+          "meetingsSolo": 0
+        },
+        {
+          "player": "76561198194518481",
+          "playerName": "Rritchie",
+          "totalMeetings": 0,
+          "totalVotes": 0,
+          "totalSkips": 0,
+          "totalAbstentions": 0,
+          "votingRate": 0,
+          "skippingRate": 0,
+          "abstentionRate": 0,
+          "aggressivenessScore": 0,
+          "aggressivenessVillageois": null,
+          "aggressivenessLoup": null,
+          "aggressivenessSolo": null,
+          "meetingsVillageois": 0,
+          "meetingsLoup": 0,
+          "meetingsSolo": 0
+        },
+        {
+          "player": "76561198045075683",
+          "playerName": "Le Fofo",
+          "totalMeetings": 0,
+          "totalVotes": 0,
+          "totalSkips": 0,
+          "totalAbstentions": 0,
+          "votingRate": 0,
+          "skippingRate": 0,
+          "abstentionRate": 0,
+          "aggressivenessScore": 0,
+          "aggressivenessVillageois": null,
+          "aggressivenessLoup": null,
+          "aggressivenessSolo": null,
+          "meetingsVillageois": 0,
+          "meetingsLoup": 0,
+          "meetingsSolo": 0
+        },
+        {
+          "player": "76561198352283959",
+          "playerName": "Looking4HotBoyfriend",
+          "totalMeetings": 1,
+          "totalVotes": 0,
+          "totalSkips": 1,
+          "totalAbstentions": 0,
+          "votingRate": 0,
+          "skippingRate": 100,
+          "abstentionRate": 0,
+          "aggressivenessScore": -50,
+          "aggressivenessVillageois": -50,
+          "aggressivenessLoup": null,
+          "aggressivenessSolo": null,
+          "meetingsVillageois": 1,
+          "meetingsLoup": 0,
+          "meetingsSolo": 0
+        },
+        {
+          "player": "76561198064367175",
+          "playerName": "Holdener",
+          "totalMeetings": 1,
+          "totalVotes": 1,
+          "totalSkips": 0,
+          "totalAbstentions": 0,
+          "votingRate": 100,
+          "skippingRate": 0,
+          "abstentionRate": 0,
+          "aggressivenessScore": 100,
+          "aggressivenessVillageois": null,
+          "aggressivenessLoup": 100,
+          "aggressivenessSolo": null,
+          "meetingsVillageois": 0,
+          "meetingsLoup": 1,
+          "meetingsSolo": 0
+        },
+        {
+          "player": "76561198067038553",
+          "playerName": "Lilith",
+          "totalMeetings": 1,
+          "totalVotes": 0,
+          "totalSkips": 0,
+          "totalAbstentions": 1,
+          "votingRate": 0,
+          "skippingRate": 0,
+          "abstentionRate": 100,
+          "aggressivenessScore": -70,
+          "aggressivenessVillageois": null,
+          "aggressivenessLoup": -70,
+          "aggressivenessSolo": null,
+          "meetingsVillageois": 0,
+          "meetingsLoup": 1,
+          "meetingsSolo": 0
+        },
+        {
+          "player": "76561198072633122",
+          "playerName": "Arkän Moody",
+          "totalMeetings": 0,
+          "totalVotes": 0,
+          "totalSkips": 0,
+          "totalAbstentions": 0,
+          "votingRate": 0,
+          "skippingRate": 0,
+          "abstentionRate": 0,
+          "aggressivenessScore": 0,
+          "aggressivenessVillageois": null,
+          "aggressivenessLoup": null,
+          "aggressivenessSolo": null,
+          "meetingsVillageois": 0,
+          "meetingsLoup": 0,
+          "meetingsSolo": 0
+        },
+        {
+          "player": "76561198093251320",
+          "playerName": "Bakotaku",
+          "totalMeetings": 1,
+          "totalVotes": 1,
+          "totalSkips": 0,
+          "totalAbstentions": 0,
+          "votingRate": 100,
+          "skippingRate": 0,
+          "abstentionRate": 0,
+          "aggressivenessScore": 100,
+          "aggressivenessVillageois": 100,
+          "aggressivenessLoup": null,
+          "aggressivenessSolo": null,
+          "meetingsVillageois": 1,
+          "meetingsLoup": 0,
+          "meetingsSolo": 0
+        },
+        {
+          "player": "76561198277339785",
+          "playerName": "Karnarok",
+          "totalMeetings": 0,
+          "totalVotes": 0,
+          "totalSkips": 0,
+          "totalAbstentions": 0,
+          "votingRate": 0,
+          "skippingRate": 0,
+          "abstentionRate": 0,
+          "aggressivenessScore": 0,
+          "aggressivenessVillageois": null,
+          "aggressivenessLoup": null,
+          "aggressivenessSolo": null,
+          "meetingsVillageois": 0,
+          "meetingsLoup": 0,
+          "meetingsSolo": 0
+        },
+        {
+          "player": "76561198866958119",
+          "playerName": "Ewennfleuri",
+          "totalMeetings": 1,
+          "totalVotes": 0,
+          "totalSkips": 0,
+          "totalAbstentions": 1,
+          "votingRate": 0,
+          "skippingRate": 0,
+          "abstentionRate": 100,
+          "aggressivenessScore": -70,
+          "aggressivenessVillageois": -70,
+          "aggressivenessLoup": null,
+          "aggressivenessSolo": null,
+          "meetingsVillageois": 1,
+          "meetingsLoup": 0,
+          "meetingsSolo": 0
+        },
+        {
+          "player": "76561199084091418",
+          "playerName": "Saelune",
+          "totalMeetings": 1,
+          "totalVotes": 0,
+          "totalSkips": 0,
+          "totalAbstentions": 1,
+          "votingRate": 0,
+          "skippingRate": 0,
+          "abstentionRate": 100,
+          "aggressivenessScore": -70,
+          "aggressivenessVillageois": -70,
+          "aggressivenessLoup": null,
+          "aggressivenessSolo": null,
+          "meetingsVillageois": 1,
+          "meetingsLoup": 0,
+          "meetingsSolo": 0
+        }
+      ],
+      "playerAccuracyStats": [
+        {
+          "player": "76561199001967591",
+          "playerName": "MioMeph",
+          "totalMeetings": 1,
+          "totalVotes": 0,
+          "votesForEnemyCamp": 0,
+          "votesForOwnCamp": 0,
+          "accuracyRate": 0,
+          "friendlyFireRate": 0,
+          "accuracyVillageois": null,
+          "accuracyLoup": null,
+          "accuracySolo": null,
+          "votesVillageois": 0,
+          "votesLoup": 0,
+          "votesSolo": 0
+        },
+        {
+          "player": "76561198194518481",
+          "playerName": "Rritchie",
+          "totalMeetings": 0,
+          "totalVotes": 0,
+          "votesForEnemyCamp": 0,
+          "votesForOwnCamp": 0,
+          "accuracyRate": 0,
+          "friendlyFireRate": 0,
+          "accuracyVillageois": null,
+          "accuracyLoup": null,
+          "accuracySolo": null,
+          "votesVillageois": 0,
+          "votesLoup": 0,
+          "votesSolo": 0
+        },
+        {
+          "player": "76561198045075683",
+          "playerName": "Le Fofo",
+          "totalMeetings": 0,
+          "totalVotes": 0,
+          "votesForEnemyCamp": 0,
+          "votesForOwnCamp": 0,
+          "accuracyRate": 0,
+          "friendlyFireRate": 0,
+          "accuracyVillageois": null,
+          "accuracyLoup": null,
+          "accuracySolo": null,
+          "votesVillageois": 0,
+          "votesLoup": 0,
+          "votesSolo": 0
+        },
+        {
+          "player": "76561198352283959",
+          "playerName": "Looking4HotBoyfriend",
+          "totalMeetings": 1,
+          "totalVotes": 0,
+          "votesForEnemyCamp": 0,
+          "votesForOwnCamp": 0,
+          "accuracyRate": 0,
+          "friendlyFireRate": 0,
+          "accuracyVillageois": null,
+          "accuracyLoup": null,
+          "accuracySolo": null,
+          "votesVillageois": 0,
+          "votesLoup": 0,
+          "votesSolo": 0
+        },
+        {
+          "player": "76561198064367175",
+          "playerName": "Holdener",
+          "totalMeetings": 1,
+          "totalVotes": 1,
+          "votesForEnemyCamp": 1,
+          "votesForOwnCamp": 0,
+          "accuracyRate": 100,
+          "friendlyFireRate": 0,
+          "accuracyVillageois": null,
+          "accuracyLoup": 100,
+          "accuracySolo": null,
+          "votesVillageois": 0,
+          "votesLoup": 1,
+          "votesSolo": 0
+        },
+        {
+          "player": "76561198067038553",
+          "playerName": "Lilith",
+          "totalMeetings": 1,
+          "totalVotes": 0,
+          "votesForEnemyCamp": 0,
+          "votesForOwnCamp": 0,
+          "accuracyRate": 0,
+          "friendlyFireRate": 0,
+          "accuracyVillageois": null,
+          "accuracyLoup": null,
+          "accuracySolo": null,
+          "votesVillageois": 0,
+          "votesLoup": 0,
+          "votesSolo": 0
+        },
+        {
+          "player": "76561198072633122",
+          "playerName": "Arkän Moody",
+          "totalMeetings": 0,
+          "totalVotes": 0,
+          "votesForEnemyCamp": 0,
+          "votesForOwnCamp": 0,
+          "accuracyRate": 0,
+          "friendlyFireRate": 0,
+          "accuracyVillageois": null,
+          "accuracyLoup": null,
+          "accuracySolo": null,
+          "votesVillageois": 0,
+          "votesLoup": 0,
+          "votesSolo": 0
+        },
+        {
+          "player": "76561198093251320",
+          "playerName": "Bakotaku",
+          "totalMeetings": 1,
+          "totalVotes": 1,
+          "votesForEnemyCamp": 0,
+          "votesForOwnCamp": 1,
+          "accuracyRate": 0,
+          "friendlyFireRate": 100,
+          "accuracyVillageois": 0,
+          "accuracyLoup": null,
+          "accuracySolo": null,
+          "votesVillageois": 1,
+          "votesLoup": 0,
+          "votesSolo": 0
+        },
+        {
+          "player": "76561198277339785",
+          "playerName": "Karnarok",
+          "totalMeetings": 0,
+          "totalVotes": 0,
+          "votesForEnemyCamp": 0,
+          "votesForOwnCamp": 0,
+          "accuracyRate": 0,
+          "friendlyFireRate": 0,
+          "accuracyVillageois": null,
+          "accuracyLoup": null,
+          "accuracySolo": null,
+          "votesVillageois": 0,
+          "votesLoup": 0,
+          "votesSolo": 0
+        },
+        {
+          "player": "76561198866958119",
+          "playerName": "Ewennfleuri",
+          "totalMeetings": 1,
+          "totalVotes": 0,
+          "votesForEnemyCamp": 0,
+          "votesForOwnCamp": 0,
+          "accuracyRate": 0,
+          "friendlyFireRate": 0,
+          "accuracyVillageois": null,
+          "accuracyLoup": null,
+          "accuracySolo": null,
+          "votesVillageois": 0,
+          "votesLoup": 0,
+          "votesSolo": 0
+        },
+        {
+          "player": "76561199084091418",
+          "playerName": "Saelune",
+          "totalMeetings": 1,
+          "totalVotes": 0,
+          "votesForEnemyCamp": 0,
+          "votesForOwnCamp": 0,
+          "accuracyRate": 0,
+          "friendlyFireRate": 0,
+          "accuracyVillageois": null,
+          "accuracyLoup": null,
+          "accuracySolo": null,
+          "votesVillageois": 0,
+          "votesLoup": 0,
+          "votesSolo": 0
+        }
+      ],
+      "playerTargetStats": [
+        {
+          "player": "76561199001967591",
+          "playerName": "MioMeph",
+          "totalTimesTargeted": 0,
+          "timesTargetedByEnemyCamp": 0,
+          "timesTargetedByOwnCamp": 0,
+          "timesTargetedAsVillager": 0,
+          "timesTargetedAsWolf": 0,
+          "timesTargetedAsSpecial": 0,
+          "eliminationsByVote": 0,
+          "survivalRate": 100
+        },
+        {
+          "player": "76561198194518481",
+          "playerName": "Rritchie",
+          "totalTimesTargeted": 0,
+          "timesTargetedByEnemyCamp": 0,
+          "timesTargetedByOwnCamp": 0,
+          "timesTargetedAsVillager": 0,
+          "timesTargetedAsWolf": 0,
+          "timesTargetedAsSpecial": 0,
+          "eliminationsByVote": 0,
+          "survivalRate": 100
+        },
+        {
+          "player": "76561198045075683",
+          "playerName": "Le Fofo",
+          "totalTimesTargeted": 0,
+          "timesTargetedByEnemyCamp": 0,
+          "timesTargetedByOwnCamp": 0,
+          "timesTargetedAsVillager": 0,
+          "timesTargetedAsWolf": 0,
+          "timesTargetedAsSpecial": 0,
+          "eliminationsByVote": 0,
+          "survivalRate": 100
+        },
+        {
+          "player": "76561198352283959",
+          "playerName": "Looking4HotBoyfriend",
+          "totalTimesTargeted": 0,
+          "timesTargetedByEnemyCamp": 0,
+          "timesTargetedByOwnCamp": 0,
+          "timesTargetedAsVillager": 0,
+          "timesTargetedAsWolf": 0,
+          "timesTargetedAsSpecial": 0,
+          "eliminationsByVote": 0,
+          "survivalRate": 100
+        },
+        {
+          "player": "76561198064367175",
+          "playerName": "Holdener",
+          "totalTimesTargeted": 0,
+          "timesTargetedByEnemyCamp": 0,
+          "timesTargetedByOwnCamp": 0,
+          "timesTargetedAsVillager": 0,
+          "timesTargetedAsWolf": 0,
+          "timesTargetedAsSpecial": 0,
+          "eliminationsByVote": 0,
+          "survivalRate": 100
+        },
+        {
+          "player": "76561198067038553",
+          "playerName": "Lilith",
+          "totalTimesTargeted": 0,
+          "timesTargetedByEnemyCamp": 0,
+          "timesTargetedByOwnCamp": 0,
+          "timesTargetedAsVillager": 0,
+          "timesTargetedAsWolf": 0,
+          "timesTargetedAsSpecial": 0,
+          "eliminationsByVote": 0,
+          "survivalRate": 100
+        },
+        {
+          "player": "76561198072633122",
+          "playerName": "Arkän Moody",
+          "totalTimesTargeted": 0,
+          "timesTargetedByEnemyCamp": 0,
+          "timesTargetedByOwnCamp": 0,
+          "timesTargetedAsVillager": 0,
+          "timesTargetedAsWolf": 0,
+          "timesTargetedAsSpecial": 0,
+          "eliminationsByVote": 0,
+          "survivalRate": 100
+        },
+        {
+          "player": "76561198093251320",
+          "playerName": "Bakotaku",
+          "totalTimesTargeted": 0,
+          "timesTargetedByEnemyCamp": 0,
+          "timesTargetedByOwnCamp": 0,
+          "timesTargetedAsVillager": 0,
+          "timesTargetedAsWolf": 0,
+          "timesTargetedAsSpecial": 0,
+          "eliminationsByVote": 0,
+          "survivalRate": 100
+        },
+        {
+          "player": "76561198277339785",
+          "playerName": "Karnarok",
+          "totalTimesTargeted": 0,
+          "timesTargetedByEnemyCamp": 0,
+          "timesTargetedByOwnCamp": 0,
+          "timesTargetedAsVillager": 0,
+          "timesTargetedAsWolf": 0,
+          "timesTargetedAsSpecial": 0,
+          "eliminationsByVote": 0,
+          "survivalRate": 100
+        },
+        {
+          "player": "76561198866958119",
+          "playerName": "Ewennfleuri",
+          "totalTimesTargeted": 2,
+          "timesTargetedByEnemyCamp": 1,
+          "timesTargetedByOwnCamp": 1,
+          "timesTargetedAsVillager": 2,
+          "timesTargetedAsWolf": 0,
+          "timesTargetedAsSpecial": 0,
+          "eliminationsByVote": 0,
+          "survivalRate": 100
+        },
+        {
+          "player": "76561199084091418",
+          "playerName": "Saelune",
+          "totalTimesTargeted": 0,
+          "timesTargetedByEnemyCamp": 0,
+          "timesTargetedByOwnCamp": 0,
+          "timesTargetedAsVillager": 0,
+          "timesTargetedAsWolf": 0,
+          "timesTargetedAsSpecial": 0,
+          "eliminationsByVote": 0,
+          "survivalRate": 100
+        }
+      ],
+      "playerFirstVoteStats": [
+        {
+          "player": "76561199001967591",
+          "playerName": "MioMeph",
+          "totalMeetingsWithVotes": 0,
+          "timesFirstToVote": 0,
+          "timesEarlyVote": 0,
+          "firstVoteRate": 0,
+          "earlyVoteRate": 0,
+          "earlyVoteRateVillageois": null,
+          "earlyVoteRateLoup": null,
+          "earlyVoteRateSolo": null,
+          "meetingsWithVotesVillageois": 0,
+          "meetingsWithVotesLoup": 0,
+          "meetingsWithVotesSolo": 0
+        },
+        {
+          "player": "76561198194518481",
+          "playerName": "Rritchie",
+          "totalMeetingsWithVotes": 0,
+          "timesFirstToVote": 0,
+          "timesEarlyVote": 0,
+          "firstVoteRate": 0,
+          "earlyVoteRate": 0,
+          "earlyVoteRateVillageois": null,
+          "earlyVoteRateLoup": null,
+          "earlyVoteRateSolo": null,
+          "meetingsWithVotesVillageois": 0,
+          "meetingsWithVotesLoup": 0,
+          "meetingsWithVotesSolo": 0
+        },
+        {
+          "player": "76561198045075683",
+          "playerName": "Le Fofo",
+          "totalMeetingsWithVotes": 0,
+          "timesFirstToVote": 0,
+          "timesEarlyVote": 0,
+          "firstVoteRate": 0,
+          "earlyVoteRate": 0,
+          "earlyVoteRateVillageois": null,
+          "earlyVoteRateLoup": null,
+          "earlyVoteRateSolo": null,
+          "meetingsWithVotesVillageois": 0,
+          "meetingsWithVotesLoup": 0,
+          "meetingsWithVotesSolo": 0
+        },
+        {
+          "player": "76561198352283959",
+          "playerName": "Looking4HotBoyfriend",
+          "totalMeetingsWithVotes": 0,
+          "timesFirstToVote": 0,
+          "timesEarlyVote": 0,
+          "firstVoteRate": 0,
+          "earlyVoteRate": 0,
+          "earlyVoteRateVillageois": null,
+          "earlyVoteRateLoup": null,
+          "earlyVoteRateSolo": null,
+          "meetingsWithVotesVillageois": 0,
+          "meetingsWithVotesLoup": 0,
+          "meetingsWithVotesSolo": 0
+        },
+        {
+          "player": "76561198064367175",
+          "playerName": "Holdener",
+          "totalMeetingsWithVotes": 1,
+          "timesFirstToVote": 0,
+          "timesEarlyVote": 0,
+          "firstVoteRate": 0,
+          "earlyVoteRate": 0,
+          "earlyVoteRateVillageois": null,
+          "earlyVoteRateLoup": 0,
+          "earlyVoteRateSolo": null,
+          "meetingsWithVotesVillageois": 0,
+          "meetingsWithVotesLoup": 1,
+          "meetingsWithVotesSolo": 0
+        },
+        {
+          "player": "76561198067038553",
+          "playerName": "Lilith",
+          "totalMeetingsWithVotes": 0,
+          "timesFirstToVote": 0,
+          "timesEarlyVote": 0,
+          "firstVoteRate": 0,
+          "earlyVoteRate": 0,
+          "earlyVoteRateVillageois": null,
+          "earlyVoteRateLoup": null,
+          "earlyVoteRateSolo": null,
+          "meetingsWithVotesVillageois": 0,
+          "meetingsWithVotesLoup": 0,
+          "meetingsWithVotesSolo": 0
+        },
+        {
+          "player": "76561198072633122",
+          "playerName": "Arkän Moody",
+          "totalMeetingsWithVotes": 0,
+          "timesFirstToVote": 0,
+          "timesEarlyVote": 0,
+          "firstVoteRate": 0,
+          "earlyVoteRate": 0,
+          "earlyVoteRateVillageois": null,
+          "earlyVoteRateLoup": null,
+          "earlyVoteRateSolo": null,
+          "meetingsWithVotesVillageois": 0,
+          "meetingsWithVotesLoup": 0,
+          "meetingsWithVotesSolo": 0
+        },
+        {
+          "player": "76561198093251320",
+          "playerName": "Bakotaku",
+          "totalMeetingsWithVotes": 1,
+          "timesFirstToVote": 1,
+          "timesEarlyVote": 1,
+          "firstVoteRate": 100,
+          "earlyVoteRate": 100,
+          "earlyVoteRateVillageois": 100,
+          "earlyVoteRateLoup": null,
+          "earlyVoteRateSolo": null,
+          "meetingsWithVotesVillageois": 1,
+          "meetingsWithVotesLoup": 0,
+          "meetingsWithVotesSolo": 0
+        },
+        {
+          "player": "76561198277339785",
+          "playerName": "Karnarok",
+          "totalMeetingsWithVotes": 0,
+          "timesFirstToVote": 0,
+          "timesEarlyVote": 0,
+          "firstVoteRate": 0,
+          "earlyVoteRate": 0,
+          "earlyVoteRateVillageois": null,
+          "earlyVoteRateLoup": null,
+          "earlyVoteRateSolo": null,
+          "meetingsWithVotesVillageois": 0,
+          "meetingsWithVotesLoup": 0,
+          "meetingsWithVotesSolo": 0
+        },
+        {
+          "player": "76561198866958119",
+          "playerName": "Ewennfleuri",
+          "totalMeetingsWithVotes": 0,
+          "timesFirstToVote": 0,
+          "timesEarlyVote": 0,
+          "firstVoteRate": 0,
+          "earlyVoteRate": 0,
+          "earlyVoteRateVillageois": null,
+          "earlyVoteRateLoup": null,
+          "earlyVoteRateSolo": null,
+          "meetingsWithVotesVillageois": 0,
+          "meetingsWithVotesLoup": 0,
+          "meetingsWithVotesSolo": 0
+        },
+        {
+          "player": "76561199084091418",
+          "playerName": "Saelune",
+          "totalMeetingsWithVotes": 0,
+          "timesFirstToVote": 0,
+          "timesEarlyVote": 0,
+          "firstVoteRate": 0,
+          "earlyVoteRate": 0,
+          "earlyVoteRateVillageois": null,
+          "earlyVoteRateLoup": null,
+          "earlyVoteRateSolo": null,
+          "meetingsWithVotesVillageois": 0,
+          "meetingsWithVotesLoup": 0,
+          "meetingsWithVotesSolo": 0
+        }
+      ],
+      "playerMeetingSurvivalStats": [
+        {
+          "player": "76561199001967591",
+          "playerName": "MioMeph",
+          "villageoisMeetings": 1,
+          "villageoisDeathsAtMeetings": 0,
+          "survivalAtMeetingVillageois": 100,
+          "loupMeetings": 0,
+          "loupDeathsAtMeetings": 0,
+          "survivalAtMeetingLoup": null,
+          "soloMeetings": 0,
+          "soloDeathsAtMeetings": 0,
+          "survivalAtMeetingSolo": null
+        },
+        {
+          "player": "76561198194518481",
+          "playerName": "Rritchie",
+          "villageoisMeetings": 0,
+          "villageoisDeathsAtMeetings": 0,
+          "survivalAtMeetingVillageois": null,
+          "loupMeetings": 0,
+          "loupDeathsAtMeetings": 0,
+          "survivalAtMeetingLoup": null,
+          "soloMeetings": 0,
+          "soloDeathsAtMeetings": 0,
+          "survivalAtMeetingSolo": null
+        },
+        {
+          "player": "76561198045075683",
+          "playerName": "Le Fofo",
+          "villageoisMeetings": 0,
+          "villageoisDeathsAtMeetings": 0,
+          "survivalAtMeetingVillageois": null,
+          "loupMeetings": 0,
+          "loupDeathsAtMeetings": 0,
+          "survivalAtMeetingLoup": null,
+          "soloMeetings": 0,
+          "soloDeathsAtMeetings": 0,
+          "survivalAtMeetingSolo": null
+        },
+        {
+          "player": "76561198352283959",
+          "playerName": "Looking4HotBoyfriend",
+          "villageoisMeetings": 1,
+          "villageoisDeathsAtMeetings": 0,
+          "survivalAtMeetingVillageois": 100,
+          "loupMeetings": 0,
+          "loupDeathsAtMeetings": 0,
+          "survivalAtMeetingLoup": null,
+          "soloMeetings": 0,
+          "soloDeathsAtMeetings": 0,
+          "survivalAtMeetingSolo": null
+        },
+        {
+          "player": "76561198064367175",
+          "playerName": "Holdener",
+          "villageoisMeetings": 0,
+          "villageoisDeathsAtMeetings": 0,
+          "survivalAtMeetingVillageois": null,
+          "loupMeetings": 1,
+          "loupDeathsAtMeetings": 0,
+          "survivalAtMeetingLoup": 100,
+          "soloMeetings": 0,
+          "soloDeathsAtMeetings": 0,
+          "survivalAtMeetingSolo": null
+        },
+        {
+          "player": "76561198067038553",
+          "playerName": "Lilith",
+          "villageoisMeetings": 0,
+          "villageoisDeathsAtMeetings": 0,
+          "survivalAtMeetingVillageois": null,
+          "loupMeetings": 1,
+          "loupDeathsAtMeetings": 0,
+          "survivalAtMeetingLoup": 100,
+          "soloMeetings": 0,
+          "soloDeathsAtMeetings": 0,
+          "survivalAtMeetingSolo": null
+        },
+        {
+          "player": "76561198072633122",
+          "playerName": "Arkän Moody",
+          "villageoisMeetings": 0,
+          "villageoisDeathsAtMeetings": 0,
+          "survivalAtMeetingVillageois": null,
+          "loupMeetings": 0,
+          "loupDeathsAtMeetings": 0,
+          "survivalAtMeetingLoup": null,
+          "soloMeetings": 0,
+          "soloDeathsAtMeetings": 0,
+          "survivalAtMeetingSolo": null
+        },
+        {
+          "player": "76561198093251320",
+          "playerName": "Bakotaku",
+          "villageoisMeetings": 1,
+          "villageoisDeathsAtMeetings": 0,
+          "survivalAtMeetingVillageois": 100,
+          "loupMeetings": 0,
+          "loupDeathsAtMeetings": 0,
+          "survivalAtMeetingLoup": null,
+          "soloMeetings": 0,
+          "soloDeathsAtMeetings": 0,
+          "survivalAtMeetingSolo": null
+        },
+        {
+          "player": "76561198277339785",
+          "playerName": "Karnarok",
+          "villageoisMeetings": 0,
+          "villageoisDeathsAtMeetings": 0,
+          "survivalAtMeetingVillageois": null,
+          "loupMeetings": 0,
+          "loupDeathsAtMeetings": 0,
+          "survivalAtMeetingLoup": null,
+          "soloMeetings": 0,
+          "soloDeathsAtMeetings": 0,
+          "survivalAtMeetingSolo": null
+        },
+        {
+          "player": "76561198866958119",
+          "playerName": "Ewennfleuri",
+          "villageoisMeetings": 1,
+          "villageoisDeathsAtMeetings": 0,
+          "survivalAtMeetingVillageois": 100,
+          "loupMeetings": 0,
+          "loupDeathsAtMeetings": 0,
+          "survivalAtMeetingLoup": null,
+          "soloMeetings": 0,
+          "soloDeathsAtMeetings": 0,
+          "survivalAtMeetingSolo": null
+        },
+        {
+          "player": "76561199084091418",
+          "playerName": "Saelune",
+          "villageoisMeetings": 1,
+          "villageoisDeathsAtMeetings": 0,
+          "survivalAtMeetingVillageois": 100,
+          "loupMeetings": 0,
+          "loupDeathsAtMeetings": 0,
+          "survivalAtMeetingLoup": null,
+          "soloMeetings": 0,
+          "soloDeathsAtMeetings": 0,
+          "survivalAtMeetingSolo": null
+        }
+      ]
+    },
+    "talkingStats": {
+      "playerStats": [
+        {
+          "playerId": "76561199001967591",
+          "player": "MioMeph",
+          "gamesPlayed": 1,
+          "totalSecondsOutside": 70,
+          "totalSecondsDuring": 11,
+          "totalSecondsAll": 81,
+          "totalGameDurationSeconds": 548.256,
+          "secondsOutsidePer60Min": 459.6392925932411,
+          "secondsDuringPer60Min": 72.2290316932236,
+          "secondsAllPer60Min": 531.8683242864647,
+          "villageoisGames": 1,
+          "secondsOutsideVillageoisPer60Min": 459.6392925932411,
+          "secondsDuringVillageoisPer60Min": 72.2290316932236,
+          "secondsAllVillageoisPer60Min": 531.8683242864647,
+          "loupGames": 0,
+          "secondsOutsideLoupPer60Min": 0,
+          "secondsDuringLoupPer60Min": 0,
+          "secondsAllLoupPer60Min": 0,
+          "soloGames": 0,
+          "secondsOutsideSoloPer60Min": 0,
+          "secondsDuringSoloPer60Min": 0,
+          "secondsAllSoloPer60Min": 0
+        },
+        {
+          "playerId": "76561198194518481",
+          "player": "Rritchie",
+          "gamesPlayed": 1,
+          "totalSecondsOutside": 21,
+          "totalSecondsDuring": 0,
+          "totalSecondsAll": 21,
+          "totalGameDurationSeconds": 138.569,
+          "secondsOutsidePer60Min": 545.5765719605396,
+          "secondsDuringPer60Min": 0,
+          "secondsAllPer60Min": 545.5765719605396,
+          "villageoisGames": 1,
+          "secondsOutsideVillageoisPer60Min": 545.5765719605396,
+          "secondsDuringVillageoisPer60Min": 0,
+          "secondsAllVillageoisPer60Min": 545.5765719605396,
+          "loupGames": 0,
+          "secondsOutsideLoupPer60Min": 0,
+          "secondsDuringLoupPer60Min": 0,
+          "secondsAllLoupPer60Min": 0,
+          "soloGames": 0,
+          "secondsOutsideSoloPer60Min": 0,
+          "secondsDuringSoloPer60Min": 0,
+          "secondsAllSoloPer60Min": 0
+        },
+        {
+          "playerId": "76561198045075683",
+          "player": "Le Fofo",
+          "gamesPlayed": 1,
+          "totalSecondsOutside": 41,
+          "totalSecondsDuring": 0,
+          "totalSecondsAll": 41,
+          "totalGameDurationSeconds": 156.176,
+          "secondsOutsidePer60Min": 945.0875934842743,
+          "secondsDuringPer60Min": 0,
+          "secondsAllPer60Min": 945.0875934842743,
+          "villageoisGames": 0,
+          "secondsOutsideVillageoisPer60Min": 0,
+          "secondsDuringVillageoisPer60Min": 0,
+          "secondsAllVillageoisPer60Min": 0,
+          "loupGames": 0,
+          "secondsOutsideLoupPer60Min": 0,
+          "secondsDuringLoupPer60Min": 0,
+          "secondsAllLoupPer60Min": 0,
+          "soloGames": 1,
+          "secondsOutsideSoloPer60Min": 945.0875934842743,
+          "secondsDuringSoloPer60Min": 0,
+          "secondsAllSoloPer60Min": 945.0875934842743
+        },
+        {
+          "playerId": "76561198352283959",
+          "player": "Looking4HotBoyfriend",
+          "gamesPlayed": 1,
+          "totalSecondsOutside": 81,
+          "totalSecondsDuring": 14,
+          "totalSecondsAll": 95,
+          "totalGameDurationSeconds": 570.65,
+          "secondsOutsidePer60Min": 510.99623236659954,
+          "secondsDuringPer60Min": 88.3203364584246,
+          "secondsAllPer60Min": 599.3165688250241,
+          "villageoisGames": 1,
+          "secondsOutsideVillageoisPer60Min": 510.99623236659954,
+          "secondsDuringVillageoisPer60Min": 88.3203364584246,
+          "secondsAllVillageoisPer60Min": 599.3165688250241,
+          "loupGames": 0,
+          "secondsOutsideLoupPer60Min": 0,
+          "secondsDuringLoupPer60Min": 0,
+          "secondsAllLoupPer60Min": 0,
+          "soloGames": 0,
+          "secondsOutsideSoloPer60Min": 0,
+          "secondsDuringSoloPer60Min": 0,
+          "secondsAllSoloPer60Min": 0
+        },
+        {
+          "playerId": "76561198064367175",
+          "player": "Holdener",
+          "gamesPlayed": 1,
+          "totalSecondsOutside": 79,
+          "totalSecondsDuring": 34,
+          "totalSecondsAll": 113,
+          "totalGameDurationSeconds": 570.65,
+          "secondsOutsidePer60Min": 498.3790414439674,
+          "secondsDuringPer60Min": 214.49224568474548,
+          "secondsAllPer60Min": 712.8712871287129,
+          "villageoisGames": 0,
+          "secondsOutsideVillageoisPer60Min": 0,
+          "secondsDuringVillageoisPer60Min": 0,
+          "secondsAllVillageoisPer60Min": 0,
+          "loupGames": 1,
+          "secondsOutsideLoupPer60Min": 498.3790414439674,
+          "secondsDuringLoupPer60Min": 214.49224568474548,
+          "secondsAllLoupPer60Min": 712.8712871287129,
+          "soloGames": 0,
+          "secondsOutsideSoloPer60Min": 0,
+          "secondsDuringSoloPer60Min": 0,
+          "secondsAllSoloPer60Min": 0
+        },
+        {
+          "playerId": "76561198067038553",
+          "player": "Lilith",
+          "gamesPlayed": 1,
+          "totalSecondsOutside": 150,
+          "totalSecondsDuring": 38,
+          "totalSecondsAll": 188,
+          "totalGameDurationSeconds": 570.65,
+          "secondsOutsidePer60Min": 946.2893191974065,
+          "secondsDuringPer60Min": 239.72662753000967,
+          "secondsAllPer60Min": 1186.0159467274161,
+          "villageoisGames": 0,
+          "secondsOutsideVillageoisPer60Min": 0,
+          "secondsDuringVillageoisPer60Min": 0,
+          "secondsAllVillageoisPer60Min": 0,
+          "loupGames": 1,
+          "secondsOutsideLoupPer60Min": 946.2893191974065,
+          "secondsDuringLoupPer60Min": 239.72662753000967,
+          "secondsAllLoupPer60Min": 1186.0159467274161,
+          "soloGames": 0,
+          "secondsOutsideSoloPer60Min": 0,
+          "secondsDuringSoloPer60Min": 0,
+          "secondsAllSoloPer60Min": 0
+        },
+        {
+          "playerId": "76561198072633122",
+          "player": "Arkän Moody",
+          "gamesPlayed": 1,
+          "totalSecondsOutside": 13,
+          "totalSecondsDuring": 0,
+          "totalSecondsAll": 13,
+          "totalGameDurationSeconds": 182.607,
+          "secondsOutsidePer60Min": 256.28809410373094,
+          "secondsDuringPer60Min": 0,
+          "secondsAllPer60Min": 256.28809410373094,
+          "villageoisGames": 1,
+          "secondsOutsideVillageoisPer60Min": 256.28809410373094,
+          "secondsDuringVillageoisPer60Min": 0,
+          "secondsAllVillageoisPer60Min": 256.28809410373094,
+          "loupGames": 0,
+          "secondsOutsideLoupPer60Min": 0,
+          "secondsDuringLoupPer60Min": 0,
+          "secondsAllLoupPer60Min": 0,
+          "soloGames": 0,
+          "secondsOutsideSoloPer60Min": 0,
+          "secondsDuringSoloPer60Min": 0,
+          "secondsAllSoloPer60Min": 0
+        },
+        {
+          "playerId": "76561198093251320",
+          "player": "Bakotaku",
+          "gamesPlayed": 1,
+          "totalSecondsOutside": 47,
+          "totalSecondsDuring": 41,
+          "totalSecondsAll": 88,
+          "totalGameDurationSeconds": 481.518,
+          "secondsOutsidePer60Min": 351.3887331314717,
+          "secondsDuringPer60Min": 306.5305969870285,
+          "secondsAllPer60Min": 657.9193301185003,
+          "villageoisGames": 1,
+          "secondsOutsideVillageoisPer60Min": 351.3887331314717,
+          "secondsDuringVillageoisPer60Min": 306.5305969870285,
+          "secondsAllVillageoisPer60Min": 657.9193301185003,
+          "loupGames": 0,
+          "secondsOutsideLoupPer60Min": 0,
+          "secondsDuringLoupPer60Min": 0,
+          "secondsAllLoupPer60Min": 0,
+          "soloGames": 0,
+          "secondsOutsideSoloPer60Min": 0,
+          "secondsDuringSoloPer60Min": 0,
+          "secondsAllSoloPer60Min": 0
+        },
+        {
+          "playerId": "76561198277339785",
+          "player": "Karnarok",
+          "gamesPlayed": 1,
+          "totalSecondsOutside": 47,
+          "totalSecondsDuring": 0,
+          "totalSecondsAll": 47,
+          "totalGameDurationSeconds": 164.597,
+          "secondsOutsidePer60Min": 1027.9652727570976,
+          "secondsDuringPer60Min": 0,
+          "secondsAllPer60Min": 1027.9652727570976,
+          "villageoisGames": 0,
+          "secondsOutsideVillageoisPer60Min": 0,
+          "secondsDuringVillageoisPer60Min": 0,
+          "secondsAllVillageoisPer60Min": 0,
+          "loupGames": 0,
+          "secondsOutsideLoupPer60Min": 0,
+          "secondsDuringLoupPer60Min": 0,
+          "secondsAllLoupPer60Min": 0,
+          "soloGames": 1,
+          "secondsOutsideSoloPer60Min": 1027.9652727570976,
+          "secondsDuringSoloPer60Min": 0,
+          "secondsAllSoloPer60Min": 1027.9652727570976
+        },
+        {
+          "playerId": "76561198866958119",
+          "player": "Ewennfleuri",
+          "gamesPlayed": 1,
+          "totalSecondsOutside": 98,
+          "totalSecondsDuring": 32,
+          "totalSecondsAll": 130,
+          "totalGameDurationSeconds": 540.343,
+          "secondsOutsidePer60Min": 652.9186091056977,
+          "secondsDuringPer60Min": 213.19791317737068,
+          "secondsAllPer60Min": 866.1165222830684,
+          "villageoisGames": 1,
+          "secondsOutsideVillageoisPer60Min": 652.9186091056977,
+          "secondsDuringVillageoisPer60Min": 213.19791317737068,
+          "secondsAllVillageoisPer60Min": 866.1165222830684,
+          "loupGames": 0,
+          "secondsOutsideLoupPer60Min": 0,
+          "secondsDuringLoupPer60Min": 0,
+          "secondsAllLoupPer60Min": 0,
+          "soloGames": 0,
+          "secondsOutsideSoloPer60Min": 0,
+          "secondsDuringSoloPer60Min": 0,
+          "secondsAllSoloPer60Min": 0
+        },
+        {
+          "playerId": "76561199084091418",
+          "player": "Saelune",
+          "gamesPlayed": 1,
+          "totalSecondsOutside": 237,
+          "totalSecondsDuring": 54,
+          "totalSecondsAll": 291,
+          "totalGameDurationSeconds": 570.65,
+          "secondsOutsidePer60Min": 1495.1371243319022,
+          "secondsDuringPer60Min": 340.66415491106636,
+          "secondsAllPer60Min": 1835.8012792429686,
+          "villageoisGames": 1,
+          "secondsOutsideVillageoisPer60Min": 1495.1371243319022,
+          "secondsDuringVillageoisPer60Min": 340.66415491106636,
+          "secondsAllVillageoisPer60Min": 1835.8012792429686,
+          "loupGames": 0,
+          "secondsOutsideLoupPer60Min": 0,
+          "secondsDuringLoupPer60Min": 0,
+          "secondsAllLoupPer60Min": 0,
+          "soloGames": 0,
+          "secondsOutsideSoloPer60Min": 0,
+          "secondsDuringSoloPer60Min": 0,
+          "secondsAllSoloPer60Min": 0
+        }
+      ],
+      "totalGames": 1,
+      "gamesWithTalkingData": 1
+    }
+  },
+  "moddedGames": {
+    "totalGames": 1,
+    "playerStats": {
+      "76561199001967591": {
+        "playerName": "MioMeph",
+        "playerId": "76561199001967591",
+        "gamesPlayed": 1,
+        "wins": 0,
+        "camps": {
+          "villageois": {
+            "played": 1,
+            "won": 0
+          },
+          "loups": {
+            "played": 0,
+            "won": 0
+          },
+          "solo": {
+            "played": 0,
+            "won": 0
+          }
+        },
+        "player": "76561199001967591",
+        "gamesPlayedPercent": "100.0",
+        "winPercent": "0.0"
+      },
+      "76561198194518481": {
+        "playerName": "Rritchie",
+        "playerId": "76561198194518481",
+        "gamesPlayed": 1,
+        "wins": 0,
+        "camps": {
+          "villageois": {
+            "played": 1,
+            "won": 0
+          },
+          "loups": {
+            "played": 0,
+            "won": 0
+          },
+          "solo": {
+            "played": 0,
+            "won": 0
+          }
+        },
+        "player": "76561198194518481",
+        "gamesPlayedPercent": "100.0",
+        "winPercent": "0.0"
+      },
+      "76561198045075683": {
+        "playerName": "Le Fofo",
+        "playerId": "76561198045075683",
+        "gamesPlayed": 1,
+        "wins": 0,
+        "camps": {
+          "villageois": {
+            "played": 0,
+            "won": 0
+          },
+          "loups": {
+            "played": 0,
+            "won": 0
+          },
+          "solo": {
+            "played": 1,
+            "won": 0
+          }
+        },
+        "player": "76561198045075683",
+        "gamesPlayedPercent": "100.0",
+        "winPercent": "0.0"
+      },
+      "76561198352283959": {
+        "playerName": "Looking4HotBoyfriend",
+        "playerId": "76561198352283959",
+        "gamesPlayed": 1,
+        "wins": 0,
+        "camps": {
+          "villageois": {
+            "played": 1,
+            "won": 0
+          },
+          "loups": {
+            "played": 0,
+            "won": 0
+          },
+          "solo": {
+            "played": 0,
+            "won": 0
+          }
+        },
+        "player": "76561198352283959",
+        "gamesPlayedPercent": "100.0",
+        "winPercent": "0.0"
+      },
+      "76561198064367175": {
+        "playerName": "Holdener",
+        "playerId": "76561198064367175",
+        "gamesPlayed": 1,
+        "wins": 1,
+        "camps": {
+          "villageois": {
+            "played": 0,
+            "won": 0
+          },
+          "loups": {
+            "played": 1,
+            "won": 1
+          },
+          "solo": {
+            "played": 0,
+            "won": 0
+          }
+        },
+        "player": "76561198064367175",
+        "gamesPlayedPercent": "100.0",
+        "winPercent": "100.0"
+      },
+      "76561198067038553": {
+        "playerName": "Lilith",
+        "playerId": "76561198067038553",
+        "gamesPlayed": 1,
+        "wins": 1,
+        "camps": {
+          "villageois": {
+            "played": 0,
+            "won": 0
+          },
+          "loups": {
+            "played": 1,
+            "won": 1
+          },
+          "solo": {
+            "played": 0,
+            "won": 0
+          }
+        },
+        "player": "76561198067038553",
+        "gamesPlayedPercent": "100.0",
+        "winPercent": "100.0"
+      },
+      "76561198072633122": {
+        "playerName": "Arkän Moody",
+        "playerId": "76561198072633122",
+        "gamesPlayed": 1,
+        "wins": 0,
+        "camps": {
+          "villageois": {
+            "played": 1,
+            "won": 0
+          },
+          "loups": {
+            "played": 0,
+            "won": 0
+          },
+          "solo": {
+            "played": 0,
+            "won": 0
+          }
+        },
+        "player": "76561198072633122",
+        "gamesPlayedPercent": "100.0",
+        "winPercent": "0.0"
+      },
+      "76561198093251320": {
+        "playerName": "Bakotaku",
+        "playerId": "76561198093251320",
+        "gamesPlayed": 1,
+        "wins": 0,
+        "camps": {
+          "villageois": {
+            "played": 1,
+            "won": 0
+          },
+          "loups": {
+            "played": 0,
+            "won": 0
+          },
+          "solo": {
+            "played": 0,
+            "won": 0
+          }
+        },
+        "player": "76561198093251320",
+        "gamesPlayedPercent": "100.0",
+        "winPercent": "0.0"
+      },
+      "76561198277339785": {
+        "playerName": "Karnarok",
+        "playerId": "76561198277339785",
+        "gamesPlayed": 1,
+        "wins": 0,
+        "camps": {
+          "villageois": {
+            "played": 0,
+            "won": 0
+          },
+          "loups": {
+            "played": 0,
+            "won": 0
+          },
+          "solo": {
+            "played": 1,
+            "won": 0
+          }
+        },
+        "player": "76561198277339785",
+        "gamesPlayedPercent": "100.0",
+        "winPercent": "0.0"
+      },
+      "76561198866958119": {
+        "playerName": "Ewennfleuri",
+        "playerId": "76561198866958119",
+        "gamesPlayed": 1,
+        "wins": 0,
+        "camps": {
+          "villageois": {
+            "played": 1,
+            "won": 0
+          },
+          "loups": {
+            "played": 0,
+            "won": 0
+          },
+          "solo": {
+            "played": 0,
+            "won": 0
+          }
+        },
+        "player": "76561198866958119",
+        "gamesPlayedPercent": "100.0",
+        "winPercent": "0.0"
+      },
+      "76561199084091418": {
+        "playerName": "Saelune",
+        "playerId": "76561199084091418",
+        "gamesPlayed": 1,
+        "wins": 0,
+        "camps": {
+          "villageois": {
+            "played": 1,
+            "won": 0
+          },
+          "loups": {
+            "played": 0,
+            "won": 0
+          },
+          "solo": {
+            "played": 0,
+            "won": 0
+          }
+        },
+        "player": "76561199084091418",
+        "gamesPlayedPercent": "100.0",
+        "winPercent": "0.0"
+      }
+    },
+    "seriesState": {},
+    "mapStats": [
+      {
+        "player": "76561199001967591",
+        "playerName": "MioMeph",
+        "playerId": "76561199001967591",
+        "villageWinRate": 0,
+        "villageGames": 1,
+        "chateauWinRate": 0,
+        "chateauGames": 0
+      },
+      {
+        "player": "76561198194518481",
+        "playerName": "Rritchie",
+        "playerId": "76561198194518481",
+        "villageWinRate": 0,
+        "villageGames": 1,
+        "chateauWinRate": 0,
+        "chateauGames": 0
+      },
+      {
+        "player": "76561198045075683",
+        "playerName": "Le Fofo",
+        "playerId": "76561198045075683",
+        "villageWinRate": 0,
+        "villageGames": 1,
+        "chateauWinRate": 0,
+        "chateauGames": 0
+      },
+      {
+        "player": "76561198352283959",
+        "playerName": "Looking4HotBoyfriend",
+        "playerId": "76561198352283959",
+        "villageWinRate": 0,
+        "villageGames": 1,
+        "chateauWinRate": 0,
+        "chateauGames": 0
+      },
+      {
+        "player": "76561198064367175",
+        "playerName": "Holdener",
+        "playerId": "76561198064367175",
+        "villageWinRate": 100,
+        "villageGames": 1,
+        "chateauWinRate": 0,
+        "chateauGames": 0
+      },
+      {
+        "player": "76561198067038553",
+        "playerName": "Lilith",
+        "playerId": "76561198067038553",
+        "villageWinRate": 100,
+        "villageGames": 1,
+        "chateauWinRate": 0,
+        "chateauGames": 0
+      },
+      {
+        "player": "76561198072633122",
+        "playerName": "Arkän Moody",
+        "playerId": "76561198072633122",
+        "villageWinRate": 0,
+        "villageGames": 1,
+        "chateauWinRate": 0,
+        "chateauGames": 0
+      },
+      {
+        "player": "76561198093251320",
+        "playerName": "Bakotaku",
+        "playerId": "76561198093251320",
+        "villageWinRate": 0,
+        "villageGames": 1,
+        "chateauWinRate": 0,
+        "chateauGames": 0
+      },
+      {
+        "player": "76561198277339785",
+        "playerName": "Karnarok",
+        "playerId": "76561198277339785",
+        "villageWinRate": 0,
+        "villageGames": 1,
+        "chateauWinRate": 0,
+        "chateauGames": 0
+      },
+      {
+        "player": "76561198866958119",
+        "playerName": "Ewennfleuri",
+        "playerId": "76561198866958119",
+        "villageWinRate": 0,
+        "villageGames": 1,
+        "chateauWinRate": 0,
+        "chateauGames": 0
+      },
+      {
+        "player": "76561199084091418",
+        "playerName": "Saelune",
+        "playerId": "76561199084091418",
+        "villageWinRate": 0,
+        "villageGames": 1,
+        "chateauWinRate": 0,
+        "chateauGames": 0
+      }
+    ],
+    "deathStats": {
+      "totalDeaths": 7,
+      "totalGames": 1,
+      "averageDeathsPerGame": 7,
+      "killerStats": [
+        {
+          "killerId": "76561198067038553",
+          "killerName": "Lilith",
+          "kills": 6,
+          "percentage": 85.71428571428571,
+          "gamesPlayed": 1,
+          "averageKillsPerGame": 6,
+          "killsByDeathType": {
+            "BY_WOLF": 6
+          }
+        },
+        {
+          "killerId": "76561198064367175",
+          "killerName": "Holdener",
+          "kills": 1,
+          "percentage": 14.285714285714285,
+          "gamesPlayed": 1,
+          "averageKillsPerGame": 1,
+          "killsByDeathType": {
+            "SURVIVALIST_NOT_SAVED": 1
+          }
+        }
+      ],
+      "playerDeathStats": [
+        {
+          "player": "76561199001967591",
+          "playerName": "MioMeph",
+          "totalDeaths": 1,
+          "day1Deaths": 0,
+          "survivalDay1Rate": 100,
+          "deathsByType": {
+            "BY_WOLF": 1
+          },
+          "killedBy": {
+            "Lilith": 1
+          },
+          "gamesPlayed": 1,
+          "deathRate": 1
+        },
+        {
+          "player": "76561198194518481",
+          "playerName": "Rritchie",
+          "totalDeaths": 1,
+          "day1Deaths": 1,
+          "survivalDay1Rate": 0,
+          "deathsByType": {
+            "BY_WOLF": 1
+          },
+          "killedBy": {
+            "Lilith": 1
+          },
+          "gamesPlayed": 1,
+          "deathRate": 1
+        },
+        {
+          "player": "76561198045075683",
+          "playerName": "Le Fofo",
+          "totalDeaths": 1,
+          "day1Deaths": 1,
+          "survivalDay1Rate": 0,
+          "deathsByType": {
+            "BY_WOLF": 1
+          },
+          "killedBy": {
+            "Lilith": 1
+          },
+          "gamesPlayed": 1,
+          "deathRate": 1
+        },
+        {
+          "player": "76561198072633122",
+          "playerName": "Arkän Moody",
+          "totalDeaths": 1,
+          "day1Deaths": 1,
+          "survivalDay1Rate": 0,
+          "deathsByType": {
+            "BY_WOLF": 1
+          },
+          "killedBy": {
+            "Lilith": 1
+          },
+          "gamesPlayed": 1,
+          "deathRate": 1
+        },
+        {
+          "player": "76561198093251320",
+          "playerName": "Bakotaku",
+          "totalDeaths": 1,
+          "day1Deaths": 0,
+          "survivalDay1Rate": 100,
+          "deathsByType": {
+            "BY_WOLF": 1
+          },
+          "killedBy": {
+            "Lilith": 1
+          },
+          "gamesPlayed": 1,
+          "deathRate": 1
+        },
+        {
+          "player": "76561198277339785",
+          "playerName": "Karnarok",
+          "totalDeaths": 1,
+          "day1Deaths": 1,
+          "survivalDay1Rate": 0,
+          "deathsByType": {
+            "BY_WOLF": 1
+          },
+          "killedBy": {
+            "Lilith": 1
+          },
+          "gamesPlayed": 1,
+          "deathRate": 1
+        },
+        {
+          "player": "76561198866958119",
+          "playerName": "Ewennfleuri",
+          "totalDeaths": 1,
+          "day1Deaths": 0,
+          "survivalDay1Rate": 100,
+          "deathsByType": {
+            "SURVIVALIST_NOT_SAVED": 1
+          },
+          "killedBy": {
+            "Holdener": 1
+          },
+          "gamesPlayed": 1,
+          "deathRate": 1
+        }
+      ],
+      "campKillRates": [
+        {
+          "player": "76561199001967591",
+          "killRateVillageois": null,
+          "killRateLoup": null,
+          "killRateSolo": null,
+          "survivalRateVillageois": null,
+          "survivalRateLoup": null,
+          "survivalRateSolo": null,
+          "survivalDay1RateVillageois": null,
+          "survivalDay1RateLoup": null,
+          "survivalDay1RateSolo": null
+        },
+        {
+          "player": "76561198194518481",
+          "killRateVillageois": null,
+          "killRateLoup": null,
+          "killRateSolo": null,
+          "survivalRateVillageois": null,
+          "survivalRateLoup": null,
+          "survivalRateSolo": null,
+          "survivalDay1RateVillageois": null,
+          "survivalDay1RateLoup": null,
+          "survivalDay1RateSolo": null
+        },
+        {
+          "player": "76561198045075683",
+          "killRateVillageois": null,
+          "killRateLoup": null,
+          "killRateSolo": null,
+          "survivalRateVillageois": null,
+          "survivalRateLoup": null,
+          "survivalRateSolo": null,
+          "survivalDay1RateVillageois": null,
+          "survivalDay1RateLoup": null,
+          "survivalDay1RateSolo": null
+        },
+        {
+          "player": "76561198352283959",
+          "killRateVillageois": null,
+          "killRateLoup": null,
+          "killRateSolo": null,
+          "survivalRateVillageois": null,
+          "survivalRateLoup": null,
+          "survivalRateSolo": null,
+          "survivalDay1RateVillageois": null,
+          "survivalDay1RateLoup": null,
+          "survivalDay1RateSolo": null
+        },
+        {
+          "player": "76561198064367175",
+          "killRateVillageois": null,
+          "killRateLoup": null,
+          "killRateSolo": null,
+          "survivalRateVillageois": null,
+          "survivalRateLoup": null,
+          "survivalRateSolo": null,
+          "survivalDay1RateVillageois": null,
+          "survivalDay1RateLoup": null,
+          "survivalDay1RateSolo": null
+        },
+        {
+          "player": "76561198067038553",
+          "killRateVillageois": null,
+          "killRateLoup": null,
+          "killRateSolo": null,
+          "survivalRateVillageois": null,
+          "survivalRateLoup": null,
+          "survivalRateSolo": null,
+          "survivalDay1RateVillageois": null,
+          "survivalDay1RateLoup": null,
+          "survivalDay1RateSolo": null
+        },
+        {
+          "player": "76561198072633122",
+          "killRateVillageois": null,
+          "killRateLoup": null,
+          "killRateSolo": null,
+          "survivalRateVillageois": null,
+          "survivalRateLoup": null,
+          "survivalRateSolo": null,
+          "survivalDay1RateVillageois": null,
+          "survivalDay1RateLoup": null,
+          "survivalDay1RateSolo": null
+        },
+        {
+          "player": "76561198093251320",
+          "killRateVillageois": null,
+          "killRateLoup": null,
+          "killRateSolo": null,
+          "survivalRateVillageois": null,
+          "survivalRateLoup": null,
+          "survivalRateSolo": null,
+          "survivalDay1RateVillageois": null,
+          "survivalDay1RateLoup": null,
+          "survivalDay1RateSolo": null
+        },
+        {
+          "player": "76561198277339785",
+          "killRateVillageois": null,
+          "killRateLoup": null,
+          "killRateSolo": null,
+          "survivalRateVillageois": null,
+          "survivalRateLoup": null,
+          "survivalRateSolo": null,
+          "survivalDay1RateVillageois": null,
+          "survivalDay1RateLoup": null,
+          "survivalDay1RateSolo": null
+        },
+        {
+          "player": "76561198866958119",
+          "killRateVillageois": null,
+          "killRateLoup": null,
+          "killRateSolo": null,
+          "survivalRateVillageois": null,
+          "survivalRateLoup": null,
+          "survivalRateSolo": null,
+          "survivalDay1RateVillageois": null,
+          "survivalDay1RateLoup": null,
+          "survivalDay1RateSolo": null
+        },
+        {
+          "player": "76561199084091418",
+          "killRateVillageois": null,
+          "killRateLoup": null,
+          "killRateSolo": null,
+          "survivalRateVillageois": null,
+          "survivalRateLoup": null,
+          "survivalRateSolo": null,
+          "survivalDay1RateVillageois": null,
+          "survivalDay1RateLoup": null,
+          "survivalDay1RateSolo": null
+        }
+      ],
+      "mostDeadlyKiller": "Lilith"
+    },
+    "hunterStats": {
+      "totalHunters": 0,
+      "totalGames": 1,
+      "hunterStats": [],
+      "bestHunter": null,
+      "bestAverageHunter": null
+    },
+    "campStats": [],
+    "votingStats": {
+      "playerBehaviorStats": [
+        {
+          "player": "76561199001967591",
+          "playerName": "MioMeph",
+          "totalMeetings": 1,
+          "totalVotes": 0,
+          "totalSkips": 1,
+          "totalAbstentions": 0,
+          "votingRate": 0,
+          "skippingRate": 100,
+          "abstentionRate": 0,
+          "aggressivenessScore": -50,
+          "aggressivenessVillageois": -50,
+          "aggressivenessLoup": null,
+          "aggressivenessSolo": null,
+          "meetingsVillageois": 1,
+          "meetingsLoup": 0,
+          "meetingsSolo": 0
+        },
+        {
+          "player": "76561198194518481",
+          "playerName": "Rritchie",
+          "totalMeetings": 0,
+          "totalVotes": 0,
+          "totalSkips": 0,
+          "totalAbstentions": 0,
+          "votingRate": 0,
+          "skippingRate": 0,
+          "abstentionRate": 0,
+          "aggressivenessScore": 0,
+          "aggressivenessVillageois": null,
+          "aggressivenessLoup": null,
+          "aggressivenessSolo": null,
+          "meetingsVillageois": 0,
+          "meetingsLoup": 0,
+          "meetingsSolo": 0
+        },
+        {
+          "player": "76561198045075683",
+          "playerName": "Le Fofo",
+          "totalMeetings": 0,
+          "totalVotes": 0,
+          "totalSkips": 0,
+          "totalAbstentions": 0,
+          "votingRate": 0,
+          "skippingRate": 0,
+          "abstentionRate": 0,
+          "aggressivenessScore": 0,
+          "aggressivenessVillageois": null,
+          "aggressivenessLoup": null,
+          "aggressivenessSolo": null,
+          "meetingsVillageois": 0,
+          "meetingsLoup": 0,
+          "meetingsSolo": 0
+        },
+        {
+          "player": "76561198352283959",
+          "playerName": "Looking4HotBoyfriend",
+          "totalMeetings": 1,
+          "totalVotes": 0,
+          "totalSkips": 1,
+          "totalAbstentions": 0,
+          "votingRate": 0,
+          "skippingRate": 100,
+          "abstentionRate": 0,
+          "aggressivenessScore": -50,
+          "aggressivenessVillageois": -50,
+          "aggressivenessLoup": null,
+          "aggressivenessSolo": null,
+          "meetingsVillageois": 1,
+          "meetingsLoup": 0,
+          "meetingsSolo": 0
+        },
+        {
+          "player": "76561198064367175",
+          "playerName": "Holdener",
+          "totalMeetings": 1,
+          "totalVotes": 1,
+          "totalSkips": 0,
+          "totalAbstentions": 0,
+          "votingRate": 100,
+          "skippingRate": 0,
+          "abstentionRate": 0,
+          "aggressivenessScore": 100,
+          "aggressivenessVillageois": null,
+          "aggressivenessLoup": 100,
+          "aggressivenessSolo": null,
+          "meetingsVillageois": 0,
+          "meetingsLoup": 1,
+          "meetingsSolo": 0
+        },
+        {
+          "player": "76561198067038553",
+          "playerName": "Lilith",
+          "totalMeetings": 1,
+          "totalVotes": 0,
+          "totalSkips": 0,
+          "totalAbstentions": 1,
+          "votingRate": 0,
+          "skippingRate": 0,
+          "abstentionRate": 100,
+          "aggressivenessScore": -70,
+          "aggressivenessVillageois": null,
+          "aggressivenessLoup": -70,
+          "aggressivenessSolo": null,
+          "meetingsVillageois": 0,
+          "meetingsLoup": 1,
+          "meetingsSolo": 0
+        },
+        {
+          "player": "76561198072633122",
+          "playerName": "Arkän Moody",
+          "totalMeetings": 0,
+          "totalVotes": 0,
+          "totalSkips": 0,
+          "totalAbstentions": 0,
+          "votingRate": 0,
+          "skippingRate": 0,
+          "abstentionRate": 0,
+          "aggressivenessScore": 0,
+          "aggressivenessVillageois": null,
+          "aggressivenessLoup": null,
+          "aggressivenessSolo": null,
+          "meetingsVillageois": 0,
+          "meetingsLoup": 0,
+          "meetingsSolo": 0
+        },
+        {
+          "player": "76561198093251320",
+          "playerName": "Bakotaku",
+          "totalMeetings": 1,
+          "totalVotes": 1,
+          "totalSkips": 0,
+          "totalAbstentions": 0,
+          "votingRate": 100,
+          "skippingRate": 0,
+          "abstentionRate": 0,
+          "aggressivenessScore": 100,
+          "aggressivenessVillageois": 100,
+          "aggressivenessLoup": null,
+          "aggressivenessSolo": null,
+          "meetingsVillageois": 1,
+          "meetingsLoup": 0,
+          "meetingsSolo": 0
+        },
+        {
+          "player": "76561198277339785",
+          "playerName": "Karnarok",
+          "totalMeetings": 0,
+          "totalVotes": 0,
+          "totalSkips": 0,
+          "totalAbstentions": 0,
+          "votingRate": 0,
+          "skippingRate": 0,
+          "abstentionRate": 0,
+          "aggressivenessScore": 0,
+          "aggressivenessVillageois": null,
+          "aggressivenessLoup": null,
+          "aggressivenessSolo": null,
+          "meetingsVillageois": 0,
+          "meetingsLoup": 0,
+          "meetingsSolo": 0
+        },
+        {
+          "player": "76561198866958119",
+          "playerName": "Ewennfleuri",
+          "totalMeetings": 1,
+          "totalVotes": 0,
+          "totalSkips": 0,
+          "totalAbstentions": 1,
+          "votingRate": 0,
+          "skippingRate": 0,
+          "abstentionRate": 100,
+          "aggressivenessScore": -70,
+          "aggressivenessVillageois": -70,
+          "aggressivenessLoup": null,
+          "aggressivenessSolo": null,
+          "meetingsVillageois": 1,
+          "meetingsLoup": 0,
+          "meetingsSolo": 0
+        },
+        {
+          "player": "76561199084091418",
+          "playerName": "Saelune",
+          "totalMeetings": 1,
+          "totalVotes": 0,
+          "totalSkips": 0,
+          "totalAbstentions": 1,
+          "votingRate": 0,
+          "skippingRate": 0,
+          "abstentionRate": 100,
+          "aggressivenessScore": -70,
+          "aggressivenessVillageois": -70,
+          "aggressivenessLoup": null,
+          "aggressivenessSolo": null,
+          "meetingsVillageois": 1,
+          "meetingsLoup": 0,
+          "meetingsSolo": 0
+        }
+      ],
+      "playerAccuracyStats": [
+        {
+          "player": "76561199001967591",
+          "playerName": "MioMeph",
+          "totalMeetings": 1,
+          "totalVotes": 0,
+          "votesForEnemyCamp": 0,
+          "votesForOwnCamp": 0,
+          "accuracyRate": 0,
+          "friendlyFireRate": 0,
+          "accuracyVillageois": null,
+          "accuracyLoup": null,
+          "accuracySolo": null,
+          "votesVillageois": 0,
+          "votesLoup": 0,
+          "votesSolo": 0
+        },
+        {
+          "player": "76561198194518481",
+          "playerName": "Rritchie",
+          "totalMeetings": 0,
+          "totalVotes": 0,
+          "votesForEnemyCamp": 0,
+          "votesForOwnCamp": 0,
+          "accuracyRate": 0,
+          "friendlyFireRate": 0,
+          "accuracyVillageois": null,
+          "accuracyLoup": null,
+          "accuracySolo": null,
+          "votesVillageois": 0,
+          "votesLoup": 0,
+          "votesSolo": 0
+        },
+        {
+          "player": "76561198045075683",
+          "playerName": "Le Fofo",
+          "totalMeetings": 0,
+          "totalVotes": 0,
+          "votesForEnemyCamp": 0,
+          "votesForOwnCamp": 0,
+          "accuracyRate": 0,
+          "friendlyFireRate": 0,
+          "accuracyVillageois": null,
+          "accuracyLoup": null,
+          "accuracySolo": null,
+          "votesVillageois": 0,
+          "votesLoup": 0,
+          "votesSolo": 0
+        },
+        {
+          "player": "76561198352283959",
+          "playerName": "Looking4HotBoyfriend",
+          "totalMeetings": 1,
+          "totalVotes": 0,
+          "votesForEnemyCamp": 0,
+          "votesForOwnCamp": 0,
+          "accuracyRate": 0,
+          "friendlyFireRate": 0,
+          "accuracyVillageois": null,
+          "accuracyLoup": null,
+          "accuracySolo": null,
+          "votesVillageois": 0,
+          "votesLoup": 0,
+          "votesSolo": 0
+        },
+        {
+          "player": "76561198064367175",
+          "playerName": "Holdener",
+          "totalMeetings": 1,
+          "totalVotes": 1,
+          "votesForEnemyCamp": 1,
+          "votesForOwnCamp": 0,
+          "accuracyRate": 100,
+          "friendlyFireRate": 0,
+          "accuracyVillageois": null,
+          "accuracyLoup": 100,
+          "accuracySolo": null,
+          "votesVillageois": 0,
+          "votesLoup": 1,
+          "votesSolo": 0
+        },
+        {
+          "player": "76561198067038553",
+          "playerName": "Lilith",
+          "totalMeetings": 1,
+          "totalVotes": 0,
+          "votesForEnemyCamp": 0,
+          "votesForOwnCamp": 0,
+          "accuracyRate": 0,
+          "friendlyFireRate": 0,
+          "accuracyVillageois": null,
+          "accuracyLoup": null,
+          "accuracySolo": null,
+          "votesVillageois": 0,
+          "votesLoup": 0,
+          "votesSolo": 0
+        },
+        {
+          "player": "76561198072633122",
+          "playerName": "Arkän Moody",
+          "totalMeetings": 0,
+          "totalVotes": 0,
+          "votesForEnemyCamp": 0,
+          "votesForOwnCamp": 0,
+          "accuracyRate": 0,
+          "friendlyFireRate": 0,
+          "accuracyVillageois": null,
+          "accuracyLoup": null,
+          "accuracySolo": null,
+          "votesVillageois": 0,
+          "votesLoup": 0,
+          "votesSolo": 0
+        },
+        {
+          "player": "76561198093251320",
+          "playerName": "Bakotaku",
+          "totalMeetings": 1,
+          "totalVotes": 1,
+          "votesForEnemyCamp": 0,
+          "votesForOwnCamp": 1,
+          "accuracyRate": 0,
+          "friendlyFireRate": 100,
+          "accuracyVillageois": 0,
+          "accuracyLoup": null,
+          "accuracySolo": null,
+          "votesVillageois": 1,
+          "votesLoup": 0,
+          "votesSolo": 0
+        },
+        {
+          "player": "76561198277339785",
+          "playerName": "Karnarok",
+          "totalMeetings": 0,
+          "totalVotes": 0,
+          "votesForEnemyCamp": 0,
+          "votesForOwnCamp": 0,
+          "accuracyRate": 0,
+          "friendlyFireRate": 0,
+          "accuracyVillageois": null,
+          "accuracyLoup": null,
+          "accuracySolo": null,
+          "votesVillageois": 0,
+          "votesLoup": 0,
+          "votesSolo": 0
+        },
+        {
+          "player": "76561198866958119",
+          "playerName": "Ewennfleuri",
+          "totalMeetings": 1,
+          "totalVotes": 0,
+          "votesForEnemyCamp": 0,
+          "votesForOwnCamp": 0,
+          "accuracyRate": 0,
+          "friendlyFireRate": 0,
+          "accuracyVillageois": null,
+          "accuracyLoup": null,
+          "accuracySolo": null,
+          "votesVillageois": 0,
+          "votesLoup": 0,
+          "votesSolo": 0
+        },
+        {
+          "player": "76561199084091418",
+          "playerName": "Saelune",
+          "totalMeetings": 1,
+          "totalVotes": 0,
+          "votesForEnemyCamp": 0,
+          "votesForOwnCamp": 0,
+          "accuracyRate": 0,
+          "friendlyFireRate": 0,
+          "accuracyVillageois": null,
+          "accuracyLoup": null,
+          "accuracySolo": null,
+          "votesVillageois": 0,
+          "votesLoup": 0,
+          "votesSolo": 0
+        }
+      ],
+      "playerTargetStats": [
+        {
+          "player": "76561199001967591",
+          "playerName": "MioMeph",
+          "totalTimesTargeted": 0,
+          "timesTargetedByEnemyCamp": 0,
+          "timesTargetedByOwnCamp": 0,
+          "timesTargetedAsVillager": 0,
+          "timesTargetedAsWolf": 0,
+          "timesTargetedAsSpecial": 0,
+          "eliminationsByVote": 0,
+          "survivalRate": 100
+        },
+        {
+          "player": "76561198194518481",
+          "playerName": "Rritchie",
+          "totalTimesTargeted": 0,
+          "timesTargetedByEnemyCamp": 0,
+          "timesTargetedByOwnCamp": 0,
+          "timesTargetedAsVillager": 0,
+          "timesTargetedAsWolf": 0,
+          "timesTargetedAsSpecial": 0,
+          "eliminationsByVote": 0,
+          "survivalRate": 100
+        },
+        {
+          "player": "76561198045075683",
+          "playerName": "Le Fofo",
+          "totalTimesTargeted": 0,
+          "timesTargetedByEnemyCamp": 0,
+          "timesTargetedByOwnCamp": 0,
+          "timesTargetedAsVillager": 0,
+          "timesTargetedAsWolf": 0,
+          "timesTargetedAsSpecial": 0,
+          "eliminationsByVote": 0,
+          "survivalRate": 100
+        },
+        {
+          "player": "76561198352283959",
+          "playerName": "Looking4HotBoyfriend",
+          "totalTimesTargeted": 0,
+          "timesTargetedByEnemyCamp": 0,
+          "timesTargetedByOwnCamp": 0,
+          "timesTargetedAsVillager": 0,
+          "timesTargetedAsWolf": 0,
+          "timesTargetedAsSpecial": 0,
+          "eliminationsByVote": 0,
+          "survivalRate": 100
+        },
+        {
+          "player": "76561198064367175",
+          "playerName": "Holdener",
+          "totalTimesTargeted": 0,
+          "timesTargetedByEnemyCamp": 0,
+          "timesTargetedByOwnCamp": 0,
+          "timesTargetedAsVillager": 0,
+          "timesTargetedAsWolf": 0,
+          "timesTargetedAsSpecial": 0,
+          "eliminationsByVote": 0,
+          "survivalRate": 100
+        },
+        {
+          "player": "76561198067038553",
+          "playerName": "Lilith",
+          "totalTimesTargeted": 0,
+          "timesTargetedByEnemyCamp": 0,
+          "timesTargetedByOwnCamp": 0,
+          "timesTargetedAsVillager": 0,
+          "timesTargetedAsWolf": 0,
+          "timesTargetedAsSpecial": 0,
+          "eliminationsByVote": 0,
+          "survivalRate": 100
+        },
+        {
+          "player": "76561198072633122",
+          "playerName": "Arkän Moody",
+          "totalTimesTargeted": 0,
+          "timesTargetedByEnemyCamp": 0,
+          "timesTargetedByOwnCamp": 0,
+          "timesTargetedAsVillager": 0,
+          "timesTargetedAsWolf": 0,
+          "timesTargetedAsSpecial": 0,
+          "eliminationsByVote": 0,
+          "survivalRate": 100
+        },
+        {
+          "player": "76561198093251320",
+          "playerName": "Bakotaku",
+          "totalTimesTargeted": 0,
+          "timesTargetedByEnemyCamp": 0,
+          "timesTargetedByOwnCamp": 0,
+          "timesTargetedAsVillager": 0,
+          "timesTargetedAsWolf": 0,
+          "timesTargetedAsSpecial": 0,
+          "eliminationsByVote": 0,
+          "survivalRate": 100
+        },
+        {
+          "player": "76561198277339785",
+          "playerName": "Karnarok",
+          "totalTimesTargeted": 0,
+          "timesTargetedByEnemyCamp": 0,
+          "timesTargetedByOwnCamp": 0,
+          "timesTargetedAsVillager": 0,
+          "timesTargetedAsWolf": 0,
+          "timesTargetedAsSpecial": 0,
+          "eliminationsByVote": 0,
+          "survivalRate": 100
+        },
+        {
+          "player": "76561198866958119",
+          "playerName": "Ewennfleuri",
+          "totalTimesTargeted": 2,
+          "timesTargetedByEnemyCamp": 1,
+          "timesTargetedByOwnCamp": 1,
+          "timesTargetedAsVillager": 2,
+          "timesTargetedAsWolf": 0,
+          "timesTargetedAsSpecial": 0,
+          "eliminationsByVote": 0,
+          "survivalRate": 100
+        },
+        {
+          "player": "76561199084091418",
+          "playerName": "Saelune",
+          "totalTimesTargeted": 0,
+          "timesTargetedByEnemyCamp": 0,
+          "timesTargetedByOwnCamp": 0,
+          "timesTargetedAsVillager": 0,
+          "timesTargetedAsWolf": 0,
+          "timesTargetedAsSpecial": 0,
+          "eliminationsByVote": 0,
+          "survivalRate": 100
+        }
+      ],
+      "playerFirstVoteStats": [
+        {
+          "player": "76561199001967591",
+          "playerName": "MioMeph",
+          "totalMeetingsWithVotes": 0,
+          "timesFirstToVote": 0,
+          "timesEarlyVote": 0,
+          "firstVoteRate": 0,
+          "earlyVoteRate": 0,
+          "earlyVoteRateVillageois": null,
+          "earlyVoteRateLoup": null,
+          "earlyVoteRateSolo": null,
+          "meetingsWithVotesVillageois": 0,
+          "meetingsWithVotesLoup": 0,
+          "meetingsWithVotesSolo": 0
+        },
+        {
+          "player": "76561198194518481",
+          "playerName": "Rritchie",
+          "totalMeetingsWithVotes": 0,
+          "timesFirstToVote": 0,
+          "timesEarlyVote": 0,
+          "firstVoteRate": 0,
+          "earlyVoteRate": 0,
+          "earlyVoteRateVillageois": null,
+          "earlyVoteRateLoup": null,
+          "earlyVoteRateSolo": null,
+          "meetingsWithVotesVillageois": 0,
+          "meetingsWithVotesLoup": 0,
+          "meetingsWithVotesSolo": 0
+        },
+        {
+          "player": "76561198045075683",
+          "playerName": "Le Fofo",
+          "totalMeetingsWithVotes": 0,
+          "timesFirstToVote": 0,
+          "timesEarlyVote": 0,
+          "firstVoteRate": 0,
+          "earlyVoteRate": 0,
+          "earlyVoteRateVillageois": null,
+          "earlyVoteRateLoup": null,
+          "earlyVoteRateSolo": null,
+          "meetingsWithVotesVillageois": 0,
+          "meetingsWithVotesLoup": 0,
+          "meetingsWithVotesSolo": 0
+        },
+        {
+          "player": "76561198352283959",
+          "playerName": "Looking4HotBoyfriend",
+          "totalMeetingsWithVotes": 0,
+          "timesFirstToVote": 0,
+          "timesEarlyVote": 0,
+          "firstVoteRate": 0,
+          "earlyVoteRate": 0,
+          "earlyVoteRateVillageois": null,
+          "earlyVoteRateLoup": null,
+          "earlyVoteRateSolo": null,
+          "meetingsWithVotesVillageois": 0,
+          "meetingsWithVotesLoup": 0,
+          "meetingsWithVotesSolo": 0
+        },
+        {
+          "player": "76561198064367175",
+          "playerName": "Holdener",
+          "totalMeetingsWithVotes": 1,
+          "timesFirstToVote": 0,
+          "timesEarlyVote": 0,
+          "firstVoteRate": 0,
+          "earlyVoteRate": 0,
+          "earlyVoteRateVillageois": null,
+          "earlyVoteRateLoup": 0,
+          "earlyVoteRateSolo": null,
+          "meetingsWithVotesVillageois": 0,
+          "meetingsWithVotesLoup": 1,
+          "meetingsWithVotesSolo": 0
+        },
+        {
+          "player": "76561198067038553",
+          "playerName": "Lilith",
+          "totalMeetingsWithVotes": 0,
+          "timesFirstToVote": 0,
+          "timesEarlyVote": 0,
+          "firstVoteRate": 0,
+          "earlyVoteRate": 0,
+          "earlyVoteRateVillageois": null,
+          "earlyVoteRateLoup": null,
+          "earlyVoteRateSolo": null,
+          "meetingsWithVotesVillageois": 0,
+          "meetingsWithVotesLoup": 0,
+          "meetingsWithVotesSolo": 0
+        },
+        {
+          "player": "76561198072633122",
+          "playerName": "Arkän Moody",
+          "totalMeetingsWithVotes": 0,
+          "timesFirstToVote": 0,
+          "timesEarlyVote": 0,
+          "firstVoteRate": 0,
+          "earlyVoteRate": 0,
+          "earlyVoteRateVillageois": null,
+          "earlyVoteRateLoup": null,
+          "earlyVoteRateSolo": null,
+          "meetingsWithVotesVillageois": 0,
+          "meetingsWithVotesLoup": 0,
+          "meetingsWithVotesSolo": 0
+        },
+        {
+          "player": "76561198093251320",
+          "playerName": "Bakotaku",
+          "totalMeetingsWithVotes": 1,
+          "timesFirstToVote": 1,
+          "timesEarlyVote": 1,
+          "firstVoteRate": 100,
+          "earlyVoteRate": 100,
+          "earlyVoteRateVillageois": 100,
+          "earlyVoteRateLoup": null,
+          "earlyVoteRateSolo": null,
+          "meetingsWithVotesVillageois": 1,
+          "meetingsWithVotesLoup": 0,
+          "meetingsWithVotesSolo": 0
+        },
+        {
+          "player": "76561198277339785",
+          "playerName": "Karnarok",
+          "totalMeetingsWithVotes": 0,
+          "timesFirstToVote": 0,
+          "timesEarlyVote": 0,
+          "firstVoteRate": 0,
+          "earlyVoteRate": 0,
+          "earlyVoteRateVillageois": null,
+          "earlyVoteRateLoup": null,
+          "earlyVoteRateSolo": null,
+          "meetingsWithVotesVillageois": 0,
+          "meetingsWithVotesLoup": 0,
+          "meetingsWithVotesSolo": 0
+        },
+        {
+          "player": "76561198866958119",
+          "playerName": "Ewennfleuri",
+          "totalMeetingsWithVotes": 0,
+          "timesFirstToVote": 0,
+          "timesEarlyVote": 0,
+          "firstVoteRate": 0,
+          "earlyVoteRate": 0,
+          "earlyVoteRateVillageois": null,
+          "earlyVoteRateLoup": null,
+          "earlyVoteRateSolo": null,
+          "meetingsWithVotesVillageois": 0,
+          "meetingsWithVotesLoup": 0,
+          "meetingsWithVotesSolo": 0
+        },
+        {
+          "player": "76561199084091418",
+          "playerName": "Saelune",
+          "totalMeetingsWithVotes": 0,
+          "timesFirstToVote": 0,
+          "timesEarlyVote": 0,
+          "firstVoteRate": 0,
+          "earlyVoteRate": 0,
+          "earlyVoteRateVillageois": null,
+          "earlyVoteRateLoup": null,
+          "earlyVoteRateSolo": null,
+          "meetingsWithVotesVillageois": 0,
+          "meetingsWithVotesLoup": 0,
+          "meetingsWithVotesSolo": 0
+        }
+      ],
+      "playerMeetingSurvivalStats": [
+        {
+          "player": "76561199001967591",
+          "playerName": "MioMeph",
+          "villageoisMeetings": 1,
+          "villageoisDeathsAtMeetings": 0,
+          "survivalAtMeetingVillageois": 100,
+          "loupMeetings": 0,
+          "loupDeathsAtMeetings": 0,
+          "survivalAtMeetingLoup": null,
+          "soloMeetings": 0,
+          "soloDeathsAtMeetings": 0,
+          "survivalAtMeetingSolo": null
+        },
+        {
+          "player": "76561198194518481",
+          "playerName": "Rritchie",
+          "villageoisMeetings": 0,
+          "villageoisDeathsAtMeetings": 0,
+          "survivalAtMeetingVillageois": null,
+          "loupMeetings": 0,
+          "loupDeathsAtMeetings": 0,
+          "survivalAtMeetingLoup": null,
+          "soloMeetings": 0,
+          "soloDeathsAtMeetings": 0,
+          "survivalAtMeetingSolo": null
+        },
+        {
+          "player": "76561198045075683",
+          "playerName": "Le Fofo",
+          "villageoisMeetings": 0,
+          "villageoisDeathsAtMeetings": 0,
+          "survivalAtMeetingVillageois": null,
+          "loupMeetings": 0,
+          "loupDeathsAtMeetings": 0,
+          "survivalAtMeetingLoup": null,
+          "soloMeetings": 0,
+          "soloDeathsAtMeetings": 0,
+          "survivalAtMeetingSolo": null
+        },
+        {
+          "player": "76561198352283959",
+          "playerName": "Looking4HotBoyfriend",
+          "villageoisMeetings": 1,
+          "villageoisDeathsAtMeetings": 0,
+          "survivalAtMeetingVillageois": 100,
+          "loupMeetings": 0,
+          "loupDeathsAtMeetings": 0,
+          "survivalAtMeetingLoup": null,
+          "soloMeetings": 0,
+          "soloDeathsAtMeetings": 0,
+          "survivalAtMeetingSolo": null
+        },
+        {
+          "player": "76561198064367175",
+          "playerName": "Holdener",
+          "villageoisMeetings": 0,
+          "villageoisDeathsAtMeetings": 0,
+          "survivalAtMeetingVillageois": null,
+          "loupMeetings": 1,
+          "loupDeathsAtMeetings": 0,
+          "survivalAtMeetingLoup": 100,
+          "soloMeetings": 0,
+          "soloDeathsAtMeetings": 0,
+          "survivalAtMeetingSolo": null
+        },
+        {
+          "player": "76561198067038553",
+          "playerName": "Lilith",
+          "villageoisMeetings": 0,
+          "villageoisDeathsAtMeetings": 0,
+          "survivalAtMeetingVillageois": null,
+          "loupMeetings": 1,
+          "loupDeathsAtMeetings": 0,
+          "survivalAtMeetingLoup": 100,
+          "soloMeetings": 0,
+          "soloDeathsAtMeetings": 0,
+          "survivalAtMeetingSolo": null
+        },
+        {
+          "player": "76561198072633122",
+          "playerName": "Arkän Moody",
+          "villageoisMeetings": 0,
+          "villageoisDeathsAtMeetings": 0,
+          "survivalAtMeetingVillageois": null,
+          "loupMeetings": 0,
+          "loupDeathsAtMeetings": 0,
+          "survivalAtMeetingLoup": null,
+          "soloMeetings": 0,
+          "soloDeathsAtMeetings": 0,
+          "survivalAtMeetingSolo": null
+        },
+        {
+          "player": "76561198093251320",
+          "playerName": "Bakotaku",
+          "villageoisMeetings": 1,
+          "villageoisDeathsAtMeetings": 0,
+          "survivalAtMeetingVillageois": 100,
+          "loupMeetings": 0,
+          "loupDeathsAtMeetings": 0,
+          "survivalAtMeetingLoup": null,
+          "soloMeetings": 0,
+          "soloDeathsAtMeetings": 0,
+          "survivalAtMeetingSolo": null
+        },
+        {
+          "player": "76561198277339785",
+          "playerName": "Karnarok",
+          "villageoisMeetings": 0,
+          "villageoisDeathsAtMeetings": 0,
+          "survivalAtMeetingVillageois": null,
+          "loupMeetings": 0,
+          "loupDeathsAtMeetings": 0,
+          "survivalAtMeetingLoup": null,
+          "soloMeetings": 0,
+          "soloDeathsAtMeetings": 0,
+          "survivalAtMeetingSolo": null
+        },
+        {
+          "player": "76561198866958119",
+          "playerName": "Ewennfleuri",
+          "villageoisMeetings": 1,
+          "villageoisDeathsAtMeetings": 0,
+          "survivalAtMeetingVillageois": 100,
+          "loupMeetings": 0,
+          "loupDeathsAtMeetings": 0,
+          "survivalAtMeetingLoup": null,
+          "soloMeetings": 0,
+          "soloDeathsAtMeetings": 0,
+          "survivalAtMeetingSolo": null
+        },
+        {
+          "player": "76561199084091418",
+          "playerName": "Saelune",
+          "villageoisMeetings": 1,
+          "villageoisDeathsAtMeetings": 0,
+          "survivalAtMeetingVillageois": 100,
+          "loupMeetings": 0,
+          "loupDeathsAtMeetings": 0,
+          "survivalAtMeetingLoup": null,
+          "soloMeetings": 0,
+          "soloDeathsAtMeetings": 0,
+          "survivalAtMeetingSolo": null
+        }
+      ]
+    },
+    "talkingStats": {
+      "playerStats": [
+        {
+          "playerId": "76561199001967591",
+          "player": "MioMeph",
+          "gamesPlayed": 1,
+          "totalSecondsOutside": 70,
+          "totalSecondsDuring": 11,
+          "totalSecondsAll": 81,
+          "totalGameDurationSeconds": 548.256,
+          "secondsOutsidePer60Min": 459.6392925932411,
+          "secondsDuringPer60Min": 72.2290316932236,
+          "secondsAllPer60Min": 531.8683242864647,
+          "villageoisGames": 1,
+          "secondsOutsideVillageoisPer60Min": 459.6392925932411,
+          "secondsDuringVillageoisPer60Min": 72.2290316932236,
+          "secondsAllVillageoisPer60Min": 531.8683242864647,
+          "loupGames": 0,
+          "secondsOutsideLoupPer60Min": 0,
+          "secondsDuringLoupPer60Min": 0,
+          "secondsAllLoupPer60Min": 0,
+          "soloGames": 0,
+          "secondsOutsideSoloPer60Min": 0,
+          "secondsDuringSoloPer60Min": 0,
+          "secondsAllSoloPer60Min": 0
+        },
+        {
+          "playerId": "76561198194518481",
+          "player": "Rritchie",
+          "gamesPlayed": 1,
+          "totalSecondsOutside": 21,
+          "totalSecondsDuring": 0,
+          "totalSecondsAll": 21,
+          "totalGameDurationSeconds": 138.569,
+          "secondsOutsidePer60Min": 545.5765719605396,
+          "secondsDuringPer60Min": 0,
+          "secondsAllPer60Min": 545.5765719605396,
+          "villageoisGames": 1,
+          "secondsOutsideVillageoisPer60Min": 545.5765719605396,
+          "secondsDuringVillageoisPer60Min": 0,
+          "secondsAllVillageoisPer60Min": 545.5765719605396,
+          "loupGames": 0,
+          "secondsOutsideLoupPer60Min": 0,
+          "secondsDuringLoupPer60Min": 0,
+          "secondsAllLoupPer60Min": 0,
+          "soloGames": 0,
+          "secondsOutsideSoloPer60Min": 0,
+          "secondsDuringSoloPer60Min": 0,
+          "secondsAllSoloPer60Min": 0
+        },
+        {
+          "playerId": "76561198045075683",
+          "player": "Le Fofo",
+          "gamesPlayed": 1,
+          "totalSecondsOutside": 41,
+          "totalSecondsDuring": 0,
+          "totalSecondsAll": 41,
+          "totalGameDurationSeconds": 156.176,
+          "secondsOutsidePer60Min": 945.0875934842743,
+          "secondsDuringPer60Min": 0,
+          "secondsAllPer60Min": 945.0875934842743,
+          "villageoisGames": 0,
+          "secondsOutsideVillageoisPer60Min": 0,
+          "secondsDuringVillageoisPer60Min": 0,
+          "secondsAllVillageoisPer60Min": 0,
+          "loupGames": 0,
+          "secondsOutsideLoupPer60Min": 0,
+          "secondsDuringLoupPer60Min": 0,
+          "secondsAllLoupPer60Min": 0,
+          "soloGames": 1,
+          "secondsOutsideSoloPer60Min": 945.0875934842743,
+          "secondsDuringSoloPer60Min": 0,
+          "secondsAllSoloPer60Min": 945.0875934842743
+        },
+        {
+          "playerId": "76561198352283959",
+          "player": "Looking4HotBoyfriend",
+          "gamesPlayed": 1,
+          "totalSecondsOutside": 81,
+          "totalSecondsDuring": 14,
+          "totalSecondsAll": 95,
+          "totalGameDurationSeconds": 570.65,
+          "secondsOutsidePer60Min": 510.99623236659954,
+          "secondsDuringPer60Min": 88.3203364584246,
+          "secondsAllPer60Min": 599.3165688250241,
+          "villageoisGames": 1,
+          "secondsOutsideVillageoisPer60Min": 510.99623236659954,
+          "secondsDuringVillageoisPer60Min": 88.3203364584246,
+          "secondsAllVillageoisPer60Min": 599.3165688250241,
+          "loupGames": 0,
+          "secondsOutsideLoupPer60Min": 0,
+          "secondsDuringLoupPer60Min": 0,
+          "secondsAllLoupPer60Min": 0,
+          "soloGames": 0,
+          "secondsOutsideSoloPer60Min": 0,
+          "secondsDuringSoloPer60Min": 0,
+          "secondsAllSoloPer60Min": 0
+        },
+        {
+          "playerId": "76561198064367175",
+          "player": "Holdener",
+          "gamesPlayed": 1,
+          "totalSecondsOutside": 79,
+          "totalSecondsDuring": 34,
+          "totalSecondsAll": 113,
+          "totalGameDurationSeconds": 570.65,
+          "secondsOutsidePer60Min": 498.3790414439674,
+          "secondsDuringPer60Min": 214.49224568474548,
+          "secondsAllPer60Min": 712.8712871287129,
+          "villageoisGames": 0,
+          "secondsOutsideVillageoisPer60Min": 0,
+          "secondsDuringVillageoisPer60Min": 0,
+          "secondsAllVillageoisPer60Min": 0,
+          "loupGames": 1,
+          "secondsOutsideLoupPer60Min": 498.3790414439674,
+          "secondsDuringLoupPer60Min": 214.49224568474548,
+          "secondsAllLoupPer60Min": 712.8712871287129,
+          "soloGames": 0,
+          "secondsOutsideSoloPer60Min": 0,
+          "secondsDuringSoloPer60Min": 0,
+          "secondsAllSoloPer60Min": 0
+        },
+        {
+          "playerId": "76561198067038553",
+          "player": "Lilith",
+          "gamesPlayed": 1,
+          "totalSecondsOutside": 150,
+          "totalSecondsDuring": 38,
+          "totalSecondsAll": 188,
+          "totalGameDurationSeconds": 570.65,
+          "secondsOutsidePer60Min": 946.2893191974065,
+          "secondsDuringPer60Min": 239.72662753000967,
+          "secondsAllPer60Min": 1186.0159467274161,
+          "villageoisGames": 0,
+          "secondsOutsideVillageoisPer60Min": 0,
+          "secondsDuringVillageoisPer60Min": 0,
+          "secondsAllVillageoisPer60Min": 0,
+          "loupGames": 1,
+          "secondsOutsideLoupPer60Min": 946.2893191974065,
+          "secondsDuringLoupPer60Min": 239.72662753000967,
+          "secondsAllLoupPer60Min": 1186.0159467274161,
+          "soloGames": 0,
+          "secondsOutsideSoloPer60Min": 0,
+          "secondsDuringSoloPer60Min": 0,
+          "secondsAllSoloPer60Min": 0
+        },
+        {
+          "playerId": "76561198072633122",
+          "player": "Arkän Moody",
+          "gamesPlayed": 1,
+          "totalSecondsOutside": 13,
+          "totalSecondsDuring": 0,
+          "totalSecondsAll": 13,
+          "totalGameDurationSeconds": 182.607,
+          "secondsOutsidePer60Min": 256.28809410373094,
+          "secondsDuringPer60Min": 0,
+          "secondsAllPer60Min": 256.28809410373094,
+          "villageoisGames": 1,
+          "secondsOutsideVillageoisPer60Min": 256.28809410373094,
+          "secondsDuringVillageoisPer60Min": 0,
+          "secondsAllVillageoisPer60Min": 256.28809410373094,
+          "loupGames": 0,
+          "secondsOutsideLoupPer60Min": 0,
+          "secondsDuringLoupPer60Min": 0,
+          "secondsAllLoupPer60Min": 0,
+          "soloGames": 0,
+          "secondsOutsideSoloPer60Min": 0,
+          "secondsDuringSoloPer60Min": 0,
+          "secondsAllSoloPer60Min": 0
+        },
+        {
+          "playerId": "76561198093251320",
+          "player": "Bakotaku",
+          "gamesPlayed": 1,
+          "totalSecondsOutside": 47,
+          "totalSecondsDuring": 41,
+          "totalSecondsAll": 88,
+          "totalGameDurationSeconds": 481.518,
+          "secondsOutsidePer60Min": 351.3887331314717,
+          "secondsDuringPer60Min": 306.5305969870285,
+          "secondsAllPer60Min": 657.9193301185003,
+          "villageoisGames": 1,
+          "secondsOutsideVillageoisPer60Min": 351.3887331314717,
+          "secondsDuringVillageoisPer60Min": 306.5305969870285,
+          "secondsAllVillageoisPer60Min": 657.9193301185003,
+          "loupGames": 0,
+          "secondsOutsideLoupPer60Min": 0,
+          "secondsDuringLoupPer60Min": 0,
+          "secondsAllLoupPer60Min": 0,
+          "soloGames": 0,
+          "secondsOutsideSoloPer60Min": 0,
+          "secondsDuringSoloPer60Min": 0,
+          "secondsAllSoloPer60Min": 0
+        },
+        {
+          "playerId": "76561198277339785",
+          "player": "Karnarok",
+          "gamesPlayed": 1,
+          "totalSecondsOutside": 47,
+          "totalSecondsDuring": 0,
+          "totalSecondsAll": 47,
+          "totalGameDurationSeconds": 164.597,
+          "secondsOutsidePer60Min": 1027.9652727570976,
+          "secondsDuringPer60Min": 0,
+          "secondsAllPer60Min": 1027.9652727570976,
+          "villageoisGames": 0,
+          "secondsOutsideVillageoisPer60Min": 0,
+          "secondsDuringVillageoisPer60Min": 0,
+          "secondsAllVillageoisPer60Min": 0,
+          "loupGames": 0,
+          "secondsOutsideLoupPer60Min": 0,
+          "secondsDuringLoupPer60Min": 0,
+          "secondsAllLoupPer60Min": 0,
+          "soloGames": 1,
+          "secondsOutsideSoloPer60Min": 1027.9652727570976,
+          "secondsDuringSoloPer60Min": 0,
+          "secondsAllSoloPer60Min": 1027.9652727570976
+        },
+        {
+          "playerId": "76561198866958119",
+          "player": "Ewennfleuri",
+          "gamesPlayed": 1,
+          "totalSecondsOutside": 98,
+          "totalSecondsDuring": 32,
+          "totalSecondsAll": 130,
+          "totalGameDurationSeconds": 540.343,
+          "secondsOutsidePer60Min": 652.9186091056977,
+          "secondsDuringPer60Min": 213.19791317737068,
+          "secondsAllPer60Min": 866.1165222830684,
+          "villageoisGames": 1,
+          "secondsOutsideVillageoisPer60Min": 652.9186091056977,
+          "secondsDuringVillageoisPer60Min": 213.19791317737068,
+          "secondsAllVillageoisPer60Min": 866.1165222830684,
+          "loupGames": 0,
+          "secondsOutsideLoupPer60Min": 0,
+          "secondsDuringLoupPer60Min": 0,
+          "secondsAllLoupPer60Min": 0,
+          "soloGames": 0,
+          "secondsOutsideSoloPer60Min": 0,
+          "secondsDuringSoloPer60Min": 0,
+          "secondsAllSoloPer60Min": 0
+        },
+        {
+          "playerId": "76561199084091418",
+          "player": "Saelune",
+          "gamesPlayed": 1,
+          "totalSecondsOutside": 237,
+          "totalSecondsDuring": 54,
+          "totalSecondsAll": 291,
+          "totalGameDurationSeconds": 570.65,
+          "secondsOutsidePer60Min": 1495.1371243319022,
+          "secondsDuringPer60Min": 340.66415491106636,
+          "secondsAllPer60Min": 1835.8012792429686,
+          "villageoisGames": 1,
+          "secondsOutsideVillageoisPer60Min": 1495.1371243319022,
+          "secondsDuringVillageoisPer60Min": 340.66415491106636,
+          "secondsAllVillageoisPer60Min": 1835.8012792429686,
+          "loupGames": 0,
+          "secondsOutsideLoupPer60Min": 0,
+          "secondsDuringLoupPer60Min": 0,
+          "secondsAllLoupPer60Min": 0,
+          "soloGames": 0,
+          "secondsOutsideSoloPer60Min": 0,
+          "secondsDuringSoloPer60Min": 0,
+          "secondsAllSoloPer60Min": 0
+        }
+      ],
+      "totalGames": 1,
+      "gamesWithTalkingData": 1
+    }
+  }
+}
