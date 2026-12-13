@@ -1,5 +1,5 @@
 {
-  "TotalRecords": 44,
+  "TotalRecords": 49,
   "Players": [
     {
       "Joueur": "Adrasse",
@@ -87,7 +87,7 @@
       "Image": null,
       "Twitch": null,
       "Youtube": null,
-      "Couleur": "Orange"
+      "Couleur": "Rose"
     },
     {
       "Joueur": "Holdener",
@@ -106,12 +106,28 @@
       "Couleur": "Marron"
     },
     {
+      "Joueur": "JoRis",
+      "SteamID": "76561199527533774",
+      "Image": null,
+      "Twitch": null,
+      "Youtube": null,
+      "Couleur": "Gris"
+    },
+    {
       "Joueur": "Joy",
       "SteamID": "76561198111374489",
       "Image": null,
       "Twitch": null,
       "Youtube": null,
       "Couleur": "Rouge"
+    },
+    {
+      "Joueur": "Jun",
+      "SteamID": "76561198268171446",
+      "Image": null,
+      "Twitch": null,
+      "Youtube": null,
+      "Couleur": "Vert foncé"
     },
     {
       "Joueur": "Karnarok",
@@ -200,6 +216,14 @@
       "Twitch": null,
       "Youtube": null,
       "Couleur": "Gris"
+    },
+    {
+      "Joueur": "Meyame",
+      "SteamID": "76561198325153510",
+      "Image": null,
+      "Twitch": null,
+      "Youtube": null,
+      "Couleur": "Rouge"
     },
     {
       "Joueur": "mharty",
@@ -306,6 +330,14 @@
       "Couleur": "Marron"
     },
     {
+      "Joueur": "Trollrace Swoo",
+      "SteamID": "76561198021226501",
+      "Image": null,
+      "Twitch": null,
+      "Youtube": null,
+      "Couleur": "Rouge"
+    },
+    {
       "Joueur": "viserion",
       "SteamID": "76561198252871868",
       "Image": null,
@@ -320,6 +352,14 @@
       "Twitch": null,
       "Youtube": null,
       "Couleur": "Violet"
+    },
+    {
+      "Joueur": "Yanaco21",
+      "SteamID": "76561198841032400",
+      "Image": null,
+      "Twitch": null,
+      "Youtube": null,
+      "Couleur": "Bleu royal"
     },
     {
       "Joueur": "Yara",
