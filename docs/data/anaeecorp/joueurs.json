@@ -1,5 +1,5 @@
 {
-  "TotalRecords": 49,
+  "TotalRecords": 52,
   "Players": [
     {
       "Joueur": "Adrasse",
@@ -82,6 +82,14 @@
       "Couleur": "Gris"
     },
     {
+      "Joueur": "Faucon Ardent",
+      "SteamID": "76561198032612458",
+      "Image": null,
+      "Twitch": null,
+      "Youtube": null,
+      "Couleur": "Bleu royal"
+    },
+    {
       "Joueur": "GrognYass",
       "SteamID": "76561199583009383",
       "Image": null,
@@ -138,6 +146,14 @@
       "Couleur": "Vert pomme"
     },
     {
+      "Joueur": "Kicia",
+      "SteamID": "76561199231479887",
+      "Image": null,
+      "Twitch": null,
+      "Youtube": null,
+      "Couleur": "Rouge"
+    },
+    {
       "Joueur": "lepape_enrouelibre",
       "SteamID": "76561199383633459",
       "Image": null,
@@ -160,6 +176,14 @@
       "Twitch": null,
       "Youtube": null,
       "Couleur": "Vert foncé"
+    },
+    {
+      "Joueur": "Lidrarius",
+      "SteamID": "76561198056912264",
+      "Image": null,
+      "Twitch": null,
+      "Youtube": null,
+      "Couleur": "Turquoise"
     },
     {
       "Joueur": "Liszto",
