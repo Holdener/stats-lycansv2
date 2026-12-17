@@ -238,6 +238,66 @@
           }
         },
         {
+          "id": "villageois-series-all",
+          "title": "🏘️ Top 7 Série Villageois",
+          "description": "7ème plus longue série Villageois: 10 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 7,
+          "value": 10,
+          "totalRanked": 40,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "villageois-series"
+          }
+        },
+        {
+          "id": "loup-series-all",
+          "title": "🐺 Top 4 Série Loup",
+          "description": "4ème plus longue série Loup: 3 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 4,
+          "value": 3,
+          "totalRanked": 28,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loup-series"
+          }
+        },
+        {
+          "id": "win-series-all",
+          "title": "🏆 Top 4 Série de Victoires",
+          "description": "4ème plus longue série de victoires: 6 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 4,
+          "value": 6,
+          "totalRanked": 31,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "win-series"
+          }
+        },
+        {
+          "id": "loss-series-all",
+          "title": "💀 Top 12 Série de Défaites",
+          "description": "12ème plus longue série de défaites: 7 parties consécutives",
+          "type": "bad",
+          "category": "series",
+          "rank": 12,
+          "value": 7,
+          "totalRanked": 41,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loss-series"
+          }
+        },
+        {
           "id": "aggressiveness-all",
           "title": "🚨 Rang 18 Score d'Agressivité aux votes",
           "description": "18ème score d'agressivité: -3.7 (min. 25 meetings)",
@@ -529,6 +589,66 @@
             "tab": "rankings",
             "subTab": "campStats",
             "chartSection": "camp-loup"
+          }
+        },
+        {
+          "id": "villageois-series-modded",
+          "title": "🏘️ Top 7 Série Villageois (Parties Moddées)",
+          "description": "7ème plus longue série Villageois: 10 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 7,
+          "value": 10,
+          "totalRanked": 40,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "villageois-series"
+          }
+        },
+        {
+          "id": "loup-series-modded",
+          "title": "🐺 Top 4 Série Loup (Parties Moddées)",
+          "description": "4ème plus longue série Loup: 3 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 4,
+          "value": 3,
+          "totalRanked": 28,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loup-series"
+          }
+        },
+        {
+          "id": "win-series-modded",
+          "title": "🏆 Top 4 Série de Victoires (Parties Moddées)",
+          "description": "4ème plus longue série de victoires: 6 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 4,
+          "value": 6,
+          "totalRanked": 31,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "win-series"
+          }
+        },
+        {
+          "id": "loss-series-modded",
+          "title": "💀 Top 12 Série de Défaites (Parties Moddées)",
+          "description": "12ème plus longue série de défaites: 7 parties consécutives",
+          "type": "bad",
+          "category": "series",
+          "rank": 12,
+          "value": 7,
+          "totalRanked": 41,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loss-series"
           }
         },
         {
@@ -876,13 +996,13 @@
         },
         {
           "id": "villageois-series-all",
-          "title": "🏘️ Top 8 Série Villageois",
-          "description": "8ème plus longue série Villageois: 3 parties consécutives",
+          "title": "🏘️ Top 7 Série Villageois",
+          "description": "7ème plus longue série Villageois: 10 parties consécutives",
           "type": "good",
           "category": "series",
-          "rank": 8,
-          "value": 3,
-          "totalRanked": 12,
+          "rank": 7,
+          "value": 10,
+          "totalRanked": 40,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -890,14 +1010,29 @@
           }
         },
         {
-          "id": "win-series-all",
-          "title": "🏆 Top 2 Série de Victoires",
-          "description": "2ème plus longue série de victoires: 3 parties consécutives",
+          "id": "loup-series-all",
+          "title": "🐺 Top 15 Série Loup",
+          "description": "15ème plus longue série Loup: 2 parties consécutives",
           "type": "good",
           "category": "series",
-          "rank": 2,
-          "value": 3,
-          "totalRanked": 5,
+          "rank": 15,
+          "value": 2,
+          "totalRanked": 28,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loup-series"
+          }
+        },
+        {
+          "id": "win-series-all",
+          "title": "🏆 Top 9 Série de Victoires",
+          "description": "9ème plus longue série de victoires: 5 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 9,
+          "value": 5,
+          "totalRanked": 31,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -906,13 +1041,13 @@
         },
         {
           "id": "loss-series-all",
-          "title": "💀 Top 4 Série de Défaites",
-          "description": "4ème plus longue série de défaites: 4 parties consécutives",
+          "title": "💀 Top 3 Série de Défaites",
+          "description": "3ème plus longue série de défaites: 9 parties consécutives",
           "type": "bad",
           "category": "series",
-          "rank": 4,
-          "value": 4,
-          "totalRanked": 12,
+          "rank": 3,
+          "value": 9,
+          "totalRanked": 41,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -1260,13 +1395,13 @@
         },
         {
           "id": "villageois-series-modded",
-          "title": "🏘️ Top 8 Série Villageois (Parties Moddées)",
-          "description": "8ème plus longue série Villageois: 3 parties consécutives",
+          "title": "🏘️ Top 7 Série Villageois (Parties Moddées)",
+          "description": "7ème plus longue série Villageois: 10 parties consécutives",
           "type": "good",
           "category": "series",
-          "rank": 8,
-          "value": 3,
-          "totalRanked": 12,
+          "rank": 7,
+          "value": 10,
+          "totalRanked": 40,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -1274,14 +1409,29 @@
           }
         },
         {
-          "id": "win-series-modded",
-          "title": "🏆 Top 2 Série de Victoires (Parties Moddées)",
-          "description": "2ème plus longue série de victoires: 3 parties consécutives",
+          "id": "loup-series-modded",
+          "title": "🐺 Top 15 Série Loup (Parties Moddées)",
+          "description": "15ème plus longue série Loup: 2 parties consécutives",
           "type": "good",
           "category": "series",
-          "rank": 2,
-          "value": 3,
-          "totalRanked": 5,
+          "rank": 15,
+          "value": 2,
+          "totalRanked": 28,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loup-series"
+          }
+        },
+        {
+          "id": "win-series-modded",
+          "title": "🏆 Top 9 Série de Victoires (Parties Moddées)",
+          "description": "9ème plus longue série de victoires: 5 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 9,
+          "value": 5,
+          "totalRanked": 31,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -1290,13 +1440,13 @@
         },
         {
           "id": "loss-series-modded",
-          "title": "💀 Top 4 Série de Défaites (Parties Moddées)",
-          "description": "4ème plus longue série de défaites: 4 parties consécutives",
+          "title": "💀 Top 3 Série de Défaites (Parties Moddées)",
+          "description": "3ème plus longue série de défaites: 9 parties consécutives",
           "type": "bad",
           "category": "series",
-          "rank": 4,
-          "value": 4,
-          "totalRanked": 12,
+          "rank": 3,
+          "value": 9,
+          "totalRanked": 41,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -1663,13 +1813,13 @@
         },
         {
           "id": "villageois-series-all",
-          "title": "🏘️ Top 3 Série Villageois",
-          "description": "3ème plus longue série Villageois: 5 parties consécutives",
+          "title": "🏘️ Top 1 Série Villageois",
+          "description": "1ère plus longue série Villageois: 13 parties consécutives",
           "type": "good",
           "category": "series",
-          "rank": 3,
-          "value": 5,
-          "totalRanked": 12,
+          "rank": 1,
+          "value": 13,
+          "totalRanked": 40,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -1677,14 +1827,44 @@
           }
         },
         {
-          "id": "loss-series-all",
-          "title": "💀 Top 4 Série de Défaites",
-          "description": "4ème plus longue série de défaites: 4 parties consécutives",
-          "type": "bad",
+          "id": "loup-series-all",
+          "title": "🐺 Top 1 Série Loup",
+          "description": "1ère plus longue série Loup: 4 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 1,
+          "value": 4,
+          "totalRanked": 28,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loup-series"
+          }
+        },
+        {
+          "id": "win-series-all",
+          "title": "🏆 Top 4 Série de Victoires",
+          "description": "4ème plus longue série de victoires: 6 parties consécutives",
+          "type": "good",
           "category": "series",
           "rank": 4,
-          "value": 4,
-          "totalRanked": 12,
+          "value": 6,
+          "totalRanked": 31,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "win-series"
+          }
+        },
+        {
+          "id": "loss-series-all",
+          "title": "💀 Top 12 Série de Défaites",
+          "description": "12ème plus longue série de défaites: 7 parties consécutives",
+          "type": "bad",
+          "category": "series",
+          "rank": 12,
+          "value": 7,
+          "totalRanked": 41,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -2047,13 +2227,13 @@
         },
         {
           "id": "villageois-series-modded",
-          "title": "🏘️ Top 3 Série Villageois (Parties Moddées)",
-          "description": "3ème plus longue série Villageois: 5 parties consécutives",
+          "title": "🏘️ Top 1 Série Villageois (Parties Moddées)",
+          "description": "1ère plus longue série Villageois: 13 parties consécutives",
           "type": "good",
           "category": "series",
-          "rank": 3,
-          "value": 5,
-          "totalRanked": 12,
+          "rank": 1,
+          "value": 13,
+          "totalRanked": 40,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -2061,14 +2241,44 @@
           }
         },
         {
-          "id": "loss-series-modded",
-          "title": "💀 Top 4 Série de Défaites (Parties Moddées)",
-          "description": "4ème plus longue série de défaites: 4 parties consécutives",
-          "type": "bad",
+          "id": "loup-series-modded",
+          "title": "🐺 Top 1 Série Loup (Parties Moddées)",
+          "description": "1ère plus longue série Loup: 4 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 1,
+          "value": 4,
+          "totalRanked": 28,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loup-series"
+          }
+        },
+        {
+          "id": "win-series-modded",
+          "title": "🏆 Top 4 Série de Victoires (Parties Moddées)",
+          "description": "4ème plus longue série de victoires: 6 parties consécutives",
+          "type": "good",
           "category": "series",
           "rank": 4,
-          "value": 4,
-          "totalRanked": 12,
+          "value": 6,
+          "totalRanked": 31,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "win-series"
+          }
+        },
+        {
+          "id": "loss-series-modded",
+          "title": "💀 Top 12 Série de Défaites (Parties Moddées)",
+          "description": "12ème plus longue série de défaites: 7 parties consécutives",
+          "type": "bad",
+          "category": "series",
+          "rank": 12,
+          "value": 7,
+          "totalRanked": 41,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -2434,6 +2644,66 @@
           }
         },
         {
+          "id": "villageois-series-all",
+          "title": "🏘️ Top 10 Série Villageois",
+          "description": "10ème plus longue série Villageois: 8 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 10,
+          "value": 8,
+          "totalRanked": 40,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "villageois-series"
+          }
+        },
+        {
+          "id": "loup-series-all",
+          "title": "🐺 Top 4 Série Loup",
+          "description": "4ème plus longue série Loup: 3 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 4,
+          "value": 3,
+          "totalRanked": 28,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loup-series"
+          }
+        },
+        {
+          "id": "win-series-all",
+          "title": "🏆 Top 4 Série de Victoires",
+          "description": "4ème plus longue série de victoires: 6 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 4,
+          "value": 6,
+          "totalRanked": 31,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "win-series"
+          }
+        },
+        {
+          "id": "loss-series-all",
+          "title": "💀 Top 7 Série de Défaites",
+          "description": "7ème plus longue série de défaites: 8 parties consécutives",
+          "type": "bad",
+          "category": "series",
+          "rank": 7,
+          "value": 8,
+          "totalRanked": 41,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loss-series"
+          }
+        },
+        {
           "id": "aggressiveness-all",
           "title": "🚨 Rang 3 Score d'Agressivité aux votes",
           "description": "3ème score d'agressivité: 15.6 (min. 25 meetings)",
@@ -2788,6 +3058,66 @@
           }
         },
         {
+          "id": "villageois-series-modded",
+          "title": "🏘️ Top 10 Série Villageois (Parties Moddées)",
+          "description": "10ème plus longue série Villageois: 8 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 10,
+          "value": 8,
+          "totalRanked": 40,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "villageois-series"
+          }
+        },
+        {
+          "id": "loup-series-modded",
+          "title": "🐺 Top 4 Série Loup (Parties Moddées)",
+          "description": "4ème plus longue série Loup: 3 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 4,
+          "value": 3,
+          "totalRanked": 28,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loup-series"
+          }
+        },
+        {
+          "id": "win-series-modded",
+          "title": "🏆 Top 4 Série de Victoires (Parties Moddées)",
+          "description": "4ème plus longue série de victoires: 6 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 4,
+          "value": 6,
+          "totalRanked": 31,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "win-series"
+          }
+        },
+        {
+          "id": "loss-series-modded",
+          "title": "💀 Top 7 Série de Défaites (Parties Moddées)",
+          "description": "7ème plus longue série de défaites: 8 parties consécutives",
+          "type": "bad",
+          "category": "series",
+          "rank": 7,
+          "value": 8,
+          "totalRanked": 41,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loss-series"
+          }
+        },
+        {
           "id": "aggressiveness-modded",
           "title": "🚨 Rang 3 Score d'Agressivité aux votes (Parties Moddées)",
           "description": "3ème score d'agressivité: 15.6 (min. 25 meetings)",
@@ -3001,6 +3331,66 @@
           }
         },
         {
+          "id": "villageois-series-all",
+          "title": "🏘️ Top 21 Série Villageois",
+          "description": "21ème plus longue série Villageois: 5 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 21,
+          "value": 5,
+          "totalRanked": 40,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "villageois-series"
+          }
+        },
+        {
+          "id": "loup-series-all",
+          "title": "🐺 Top 15 Série Loup",
+          "description": "15ème plus longue série Loup: 2 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 15,
+          "value": 2,
+          "totalRanked": 28,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loup-series"
+          }
+        },
+        {
+          "id": "win-series-all",
+          "title": "🏆 Top 25 Série de Victoires",
+          "description": "25ème plus longue série de victoires: 3 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 25,
+          "value": 3,
+          "totalRanked": 31,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "win-series"
+          }
+        },
+        {
+          "id": "loss-series-all",
+          "title": "💀 Top 3 Série de Défaites",
+          "description": "3ème plus longue série de défaites: 9 parties consécutives",
+          "type": "bad",
+          "category": "series",
+          "rank": 3,
+          "value": 9,
+          "totalRanked": 41,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loss-series"
+          }
+        },
+        {
           "id": "aggressiveness-all",
           "title": "🚨 Rang 36 Score d'Agressivité aux votes",
           "description": "36ème score d'agressivité: -36.3 (min. 25 meetings)",
@@ -3207,6 +3597,66 @@
             "tab": "rankings",
             "subTab": "deathStats",
             "chartSection": "max-kills-per-phase"
+          }
+        },
+        {
+          "id": "villageois-series-modded",
+          "title": "🏘️ Top 21 Série Villageois (Parties Moddées)",
+          "description": "21ème plus longue série Villageois: 5 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 21,
+          "value": 5,
+          "totalRanked": 40,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "villageois-series"
+          }
+        },
+        {
+          "id": "loup-series-modded",
+          "title": "🐺 Top 15 Série Loup (Parties Moddées)",
+          "description": "15ème plus longue série Loup: 2 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 15,
+          "value": 2,
+          "totalRanked": 28,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loup-series"
+          }
+        },
+        {
+          "id": "win-series-modded",
+          "title": "🏆 Top 25 Série de Victoires (Parties Moddées)",
+          "description": "25ème plus longue série de victoires: 3 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 25,
+          "value": 3,
+          "totalRanked": 31,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "win-series"
+          }
+        },
+        {
+          "id": "loss-series-modded",
+          "title": "💀 Top 3 Série de Défaites (Parties Moddées)",
+          "description": "3ème plus longue série de défaites: 9 parties consécutives",
+          "type": "bad",
+          "category": "series",
+          "rank": 3,
+          "value": 9,
+          "totalRanked": 41,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loss-series"
           }
         },
         {
@@ -3508,6 +3958,66 @@
           }
         },
         {
+          "id": "villageois-series-all",
+          "title": "🏘️ Top 6 Série Villageois",
+          "description": "6ème plus longue série Villageois: 11 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 6,
+          "value": 11,
+          "totalRanked": 40,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "villageois-series"
+          }
+        },
+        {
+          "id": "loup-series-all",
+          "title": "🐺 Top 15 Série Loup",
+          "description": "15ème plus longue série Loup: 2 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 15,
+          "value": 2,
+          "totalRanked": 28,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loup-series"
+          }
+        },
+        {
+          "id": "win-series-all",
+          "title": "🏆 Top 25 Série de Victoires",
+          "description": "25ème plus longue série de victoires: 3 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 25,
+          "value": 3,
+          "totalRanked": 31,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "win-series"
+          }
+        },
+        {
+          "id": "loss-series-all",
+          "title": "💀 Top 7 Série de Défaites",
+          "description": "7ème plus longue série de défaites: 8 parties consécutives",
+          "type": "bad",
+          "category": "series",
+          "rank": 7,
+          "value": 8,
+          "totalRanked": 41,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loss-series"
+          }
+        },
+        {
           "id": "aggressiveness-all",
           "title": "🚨 Rang 29 Score d'Agressivité aux votes",
           "description": "29ème score d'agressivité: -20.3 (min. 25 meetings)",
@@ -3799,6 +4309,66 @@
             "tab": "rankings",
             "subTab": "campStats",
             "chartSection": "camp-loup"
+          }
+        },
+        {
+          "id": "villageois-series-modded",
+          "title": "🏘️ Top 6 Série Villageois (Parties Moddées)",
+          "description": "6ème plus longue série Villageois: 11 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 6,
+          "value": 11,
+          "totalRanked": 40,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "villageois-series"
+          }
+        },
+        {
+          "id": "loup-series-modded",
+          "title": "🐺 Top 15 Série Loup (Parties Moddées)",
+          "description": "15ème plus longue série Loup: 2 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 15,
+          "value": 2,
+          "totalRanked": 28,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loup-series"
+          }
+        },
+        {
+          "id": "win-series-modded",
+          "title": "🏆 Top 25 Série de Victoires (Parties Moddées)",
+          "description": "25ème plus longue série de victoires: 3 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 25,
+          "value": 3,
+          "totalRanked": 31,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "win-series"
+          }
+        },
+        {
+          "id": "loss-series-modded",
+          "title": "💀 Top 7 Série de Défaites (Parties Moddées)",
+          "description": "7ème plus longue série de défaites: 8 parties consécutives",
+          "type": "bad",
+          "category": "series",
+          "rank": 7,
+          "value": 8,
+          "totalRanked": 41,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loss-series"
           }
         },
         {
@@ -4161,13 +4731,13 @@
         },
         {
           "id": "villageois-series-all",
-          "title": "🏘️ Top 8 Série Villageois",
-          "description": "8ème plus longue série Villageois: 3 parties consécutives",
+          "title": "🏘️ Top 15 Série Villageois",
+          "description": "15ème plus longue série Villageois: 7 parties consécutives",
           "type": "good",
           "category": "series",
-          "rank": 8,
-          "value": 3,
-          "totalRanked": 12,
+          "rank": 15,
+          "value": 7,
+          "totalRanked": 40,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -4176,13 +4746,13 @@
         },
         {
           "id": "loup-series-all",
-          "title": "🐺 Top 1 Série Loup",
-          "description": "1ère plus longue série Loup: 3 parties consécutives",
+          "title": "🐺 Top 4 Série Loup",
+          "description": "4ème plus longue série Loup: 3 parties consécutives",
           "type": "good",
           "category": "series",
-          "rank": 1,
+          "rank": 4,
           "value": 3,
-          "totalRanked": 6,
+          "totalRanked": 28,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -4190,14 +4760,29 @@
           }
         },
         {
+          "id": "win-series-all",
+          "title": "🏆 Top 15 Série de Victoires",
+          "description": "15ème plus longue série de victoires: 4 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 15,
+          "value": 4,
+          "totalRanked": 31,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "win-series"
+          }
+        },
+        {
           "id": "loss-series-all",
-          "title": "💀 Top 2 Série de Défaites",
-          "description": "2ème plus longue série de défaites: 5 parties consécutives",
+          "title": "💀 Top 12 Série de Défaites",
+          "description": "12ème plus longue série de défaites: 7 parties consécutives",
           "type": "bad",
           "category": "series",
-          "rank": 2,
-          "value": 5,
-          "totalRanked": 12,
+          "rank": 12,
+          "value": 7,
+          "totalRanked": 41,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -4560,13 +5145,13 @@
         },
         {
           "id": "villageois-series-modded",
-          "title": "🏘️ Top 8 Série Villageois (Parties Moddées)",
-          "description": "8ème plus longue série Villageois: 3 parties consécutives",
+          "title": "🏘️ Top 15 Série Villageois (Parties Moddées)",
+          "description": "15ème plus longue série Villageois: 7 parties consécutives",
           "type": "good",
           "category": "series",
-          "rank": 8,
-          "value": 3,
-          "totalRanked": 12,
+          "rank": 15,
+          "value": 7,
+          "totalRanked": 40,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -4575,13 +5160,13 @@
         },
         {
           "id": "loup-series-modded",
-          "title": "🐺 Top 1 Série Loup (Parties Moddées)",
-          "description": "1ère plus longue série Loup: 3 parties consécutives",
+          "title": "🐺 Top 4 Série Loup (Parties Moddées)",
+          "description": "4ème plus longue série Loup: 3 parties consécutives",
           "type": "good",
           "category": "series",
-          "rank": 1,
+          "rank": 4,
           "value": 3,
-          "totalRanked": 6,
+          "totalRanked": 28,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -4589,14 +5174,29 @@
           }
         },
         {
+          "id": "win-series-modded",
+          "title": "🏆 Top 15 Série de Victoires (Parties Moddées)",
+          "description": "15ème plus longue série de victoires: 4 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 15,
+          "value": 4,
+          "totalRanked": 31,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "win-series"
+          }
+        },
+        {
           "id": "loss-series-modded",
-          "title": "💀 Top 2 Série de Défaites (Parties Moddées)",
-          "description": "2ème plus longue série de défaites: 5 parties consécutives",
+          "title": "💀 Top 12 Série de Défaites (Parties Moddées)",
+          "description": "12ème plus longue série de défaites: 7 parties consécutives",
           "type": "bad",
           "category": "series",
-          "rank": 2,
-          "value": 5,
-          "totalRanked": 12,
+          "rank": 12,
+          "value": 7,
+          "totalRanked": 41,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -4962,14 +5562,29 @@
           }
         },
         {
-          "id": "loup-series-all",
-          "title": "🐺 Top 4 Série Loup",
-          "description": "4ème plus longue série Loup: 2 parties consécutives",
+          "id": "villageois-series-all",
+          "title": "🏘️ Top 9 Série Villageois",
+          "description": "9ème plus longue série Villageois: 9 parties consécutives",
           "type": "good",
           "category": "series",
-          "rank": 4,
+          "rank": 9,
+          "value": 9,
+          "totalRanked": 40,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "villageois-series"
+          }
+        },
+        {
+          "id": "loup-series-all",
+          "title": "🐺 Top 15 Série Loup",
+          "description": "15ème plus longue série Loup: 2 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 15,
           "value": 2,
-          "totalRanked": 6,
+          "totalRanked": 28,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -4977,14 +5592,29 @@
           }
         },
         {
+          "id": "win-series-all",
+          "title": "🏆 Top 15 Série de Victoires",
+          "description": "15ème plus longue série de victoires: 4 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 15,
+          "value": 4,
+          "totalRanked": 31,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "win-series"
+          }
+        },
+        {
           "id": "loss-series-all",
-          "title": "💀 Top 2 Série de Défaites",
-          "description": "2ème plus longue série de défaites: 5 parties consécutives",
+          "title": "💀 Top 20 Série de Défaites",
+          "description": "20ème plus longue série de défaites: 6 parties consécutives",
           "type": "bad",
           "category": "series",
-          "rank": 2,
-          "value": 5,
-          "totalRanked": 12,
+          "rank": 20,
+          "value": 6,
+          "totalRanked": 41,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -5346,14 +5976,29 @@
           }
         },
         {
-          "id": "loup-series-modded",
-          "title": "🐺 Top 4 Série Loup (Parties Moddées)",
-          "description": "4ème plus longue série Loup: 2 parties consécutives",
+          "id": "villageois-series-modded",
+          "title": "🏘️ Top 9 Série Villageois (Parties Moddées)",
+          "description": "9ème plus longue série Villageois: 9 parties consécutives",
           "type": "good",
           "category": "series",
-          "rank": 4,
+          "rank": 9,
+          "value": 9,
+          "totalRanked": 40,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "villageois-series"
+          }
+        },
+        {
+          "id": "loup-series-modded",
+          "title": "🐺 Top 15 Série Loup (Parties Moddées)",
+          "description": "15ème plus longue série Loup: 2 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 15,
           "value": 2,
-          "totalRanked": 6,
+          "totalRanked": 28,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -5361,14 +6006,29 @@
           }
         },
         {
+          "id": "win-series-modded",
+          "title": "🏆 Top 15 Série de Victoires (Parties Moddées)",
+          "description": "15ème plus longue série de victoires: 4 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 15,
+          "value": 4,
+          "totalRanked": 31,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "win-series"
+          }
+        },
+        {
           "id": "loss-series-modded",
-          "title": "💀 Top 2 Série de Défaites (Parties Moddées)",
-          "description": "2ème plus longue série de défaites: 5 parties consécutives",
+          "title": "💀 Top 20 Série de Défaites (Parties Moddées)",
+          "description": "20ème plus longue série de défaites: 6 parties consécutives",
           "type": "bad",
           "category": "series",
-          "rank": 2,
-          "value": 5,
-          "totalRanked": 12,
+          "rank": 20,
+          "value": 6,
+          "totalRanked": 41,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -5765,13 +6425,13 @@
         },
         {
           "id": "villageois-series-all",
-          "title": "🏘️ Top 8 Série Villageois",
-          "description": "8ème plus longue série Villageois: 3 parties consécutives",
+          "title": "🏘️ Top 1 Série Villageois",
+          "description": "1ère plus longue série Villageois: 13 parties consécutives",
           "type": "good",
           "category": "series",
-          "rank": 8,
-          "value": 3,
-          "totalRanked": 12,
+          "rank": 1,
+          "value": 13,
+          "totalRanked": 40,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -5780,13 +6440,13 @@
         },
         {
           "id": "loup-series-all",
-          "title": "🐺 Top 4 Série Loup",
-          "description": "4ème plus longue série Loup: 2 parties consécutives",
+          "title": "🐺 Top 15 Série Loup",
+          "description": "15ème plus longue série Loup: 2 parties consécutives",
           "type": "good",
           "category": "series",
-          "rank": 4,
+          "rank": 15,
           "value": 2,
-          "totalRanked": 6,
+          "totalRanked": 28,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -5796,12 +6456,12 @@
         {
           "id": "win-series-all",
           "title": "🏆 Top 2 Série de Victoires",
-          "description": "2ème plus longue série de victoires: 3 parties consécutives",
+          "description": "2ème plus longue série de victoires: 7 parties consécutives",
           "type": "good",
           "category": "series",
           "rank": 2,
-          "value": 3,
-          "totalRanked": 5,
+          "value": 7,
+          "totalRanked": 31,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -5810,13 +6470,13 @@
         },
         {
           "id": "loss-series-all",
-          "title": "💀 Top 8 Série de Défaites",
-          "description": "8ème plus longue série de défaites: 3 parties consécutives",
+          "title": "💀 Top 12 Série de Défaites",
+          "description": "12ème plus longue série de défaites: 7 parties consécutives",
           "type": "bad",
           "category": "series",
-          "rank": 8,
-          "value": 3,
-          "totalRanked": 12,
+          "rank": 12,
+          "value": 7,
+          "totalRanked": 41,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -6209,13 +6869,13 @@
         },
         {
           "id": "villageois-series-modded",
-          "title": "🏘️ Top 8 Série Villageois (Parties Moddées)",
-          "description": "8ème plus longue série Villageois: 3 parties consécutives",
+          "title": "🏘️ Top 1 Série Villageois (Parties Moddées)",
+          "description": "1ère plus longue série Villageois: 13 parties consécutives",
           "type": "good",
           "category": "series",
-          "rank": 8,
-          "value": 3,
-          "totalRanked": 12,
+          "rank": 1,
+          "value": 13,
+          "totalRanked": 40,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -6224,13 +6884,13 @@
         },
         {
           "id": "loup-series-modded",
-          "title": "🐺 Top 4 Série Loup (Parties Moddées)",
-          "description": "4ème plus longue série Loup: 2 parties consécutives",
+          "title": "🐺 Top 15 Série Loup (Parties Moddées)",
+          "description": "15ème plus longue série Loup: 2 parties consécutives",
           "type": "good",
           "category": "series",
-          "rank": 4,
+          "rank": 15,
           "value": 2,
-          "totalRanked": 6,
+          "totalRanked": 28,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -6240,12 +6900,12 @@
         {
           "id": "win-series-modded",
           "title": "🏆 Top 2 Série de Victoires (Parties Moddées)",
-          "description": "2ème plus longue série de victoires: 3 parties consécutives",
+          "description": "2ème plus longue série de victoires: 7 parties consécutives",
           "type": "good",
           "category": "series",
           "rank": 2,
-          "value": 3,
-          "totalRanked": 5,
+          "value": 7,
+          "totalRanked": 31,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -6254,13 +6914,13 @@
         },
         {
           "id": "loss-series-modded",
-          "title": "💀 Top 8 Série de Défaites (Parties Moddées)",
-          "description": "8ème plus longue série de défaites: 3 parties consécutives",
+          "title": "💀 Top 12 Série de Défaites (Parties Moddées)",
+          "description": "12ème plus longue série de défaites: 7 parties consécutives",
           "type": "bad",
           "category": "series",
-          "rank": 8,
-          "value": 3,
-          "totalRanked": 12,
+          "rank": 12,
+          "value": 7,
+          "totalRanked": 41,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -6596,6 +7256,66 @@
           }
         },
         {
+          "id": "villageois-series-all",
+          "title": "🏘️ Top 19 Série Villageois",
+          "description": "19ème plus longue série Villageois: 6 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 19,
+          "value": 6,
+          "totalRanked": 40,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "villageois-series"
+          }
+        },
+        {
+          "id": "loup-series-all",
+          "title": "🐺 Top 15 Série Loup",
+          "description": "15ème plus longue série Loup: 2 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 15,
+          "value": 2,
+          "totalRanked": 28,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loup-series"
+          }
+        },
+        {
+          "id": "win-series-all",
+          "title": "🏆 Top 4 Série de Victoires",
+          "description": "4ème plus longue série de victoires: 6 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 4,
+          "value": 6,
+          "totalRanked": 31,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "win-series"
+          }
+        },
+        {
+          "id": "loss-series-all",
+          "title": "💀 Top 7 Série de Défaites",
+          "description": "7ème plus longue série de défaites: 8 parties consécutives",
+          "type": "bad",
+          "category": "series",
+          "rank": 7,
+          "value": 8,
+          "totalRanked": 41,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loss-series"
+          }
+        },
+        {
           "id": "aggressiveness-all",
           "title": "🚨 Rang 24 Score d'Agressivité aux votes",
           "description": "24ème score d'agressivité: -9.6 (min. 25 meetings)",
@@ -6917,6 +7637,66 @@
             "tab": "rankings",
             "subTab": "campStats",
             "chartSection": "solo-roles"
+          }
+        },
+        {
+          "id": "villageois-series-modded",
+          "title": "🏘️ Top 19 Série Villageois (Parties Moddées)",
+          "description": "19ème plus longue série Villageois: 6 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 19,
+          "value": 6,
+          "totalRanked": 40,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "villageois-series"
+          }
+        },
+        {
+          "id": "loup-series-modded",
+          "title": "🐺 Top 15 Série Loup (Parties Moddées)",
+          "description": "15ème plus longue série Loup: 2 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 15,
+          "value": 2,
+          "totalRanked": 28,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loup-series"
+          }
+        },
+        {
+          "id": "win-series-modded",
+          "title": "🏆 Top 4 Série de Victoires (Parties Moddées)",
+          "description": "4ème plus longue série de victoires: 6 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 4,
+          "value": 6,
+          "totalRanked": 31,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "win-series"
+          }
+        },
+        {
+          "id": "loss-series-modded",
+          "title": "💀 Top 7 Série de Défaites (Parties Moddées)",
+          "description": "7ème plus longue série de défaites: 8 parties consécutives",
+          "type": "bad",
+          "category": "series",
+          "rank": 7,
+          "value": 8,
+          "totalRanked": 41,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loss-series"
           }
         },
         {
@@ -7248,6 +8028,66 @@
           }
         },
         {
+          "id": "villageois-series-all",
+          "title": "🏘️ Top 10 Série Villageois",
+          "description": "10ème plus longue série Villageois: 8 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 10,
+          "value": 8,
+          "totalRanked": 40,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "villageois-series"
+          }
+        },
+        {
+          "id": "loup-series-all",
+          "title": "🐺 Top 4 Série Loup",
+          "description": "4ème plus longue série Loup: 3 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 4,
+          "value": 3,
+          "totalRanked": 28,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loup-series"
+          }
+        },
+        {
+          "id": "win-series-all",
+          "title": "🏆 Top 2 Série de Victoires",
+          "description": "2ème plus longue série de victoires: 7 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 2,
+          "value": 7,
+          "totalRanked": 31,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "win-series"
+          }
+        },
+        {
+          "id": "loss-series-all",
+          "title": "💀 Top 12 Série de Défaites",
+          "description": "12ème plus longue série de défaites: 7 parties consécutives",
+          "type": "bad",
+          "category": "series",
+          "rank": 12,
+          "value": 7,
+          "totalRanked": 41,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loss-series"
+          }
+        },
+        {
           "id": "aggressiveness-all",
           "title": "🚨 Rang 30 Score d'Agressivité aux votes",
           "description": "30ème score d'agressivité: -21.6 (min. 25 meetings)",
@@ -7572,6 +8412,66 @@
           }
         },
         {
+          "id": "villageois-series-modded",
+          "title": "🏘️ Top 10 Série Villageois (Parties Moddées)",
+          "description": "10ème plus longue série Villageois: 8 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 10,
+          "value": 8,
+          "totalRanked": 40,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "villageois-series"
+          }
+        },
+        {
+          "id": "loup-series-modded",
+          "title": "🐺 Top 4 Série Loup (Parties Moddées)",
+          "description": "4ème plus longue série Loup: 3 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 4,
+          "value": 3,
+          "totalRanked": 28,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loup-series"
+          }
+        },
+        {
+          "id": "win-series-modded",
+          "title": "🏆 Top 2 Série de Victoires (Parties Moddées)",
+          "description": "2ème plus longue série de victoires: 7 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 2,
+          "value": 7,
+          "totalRanked": 31,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "win-series"
+          }
+        },
+        {
+          "id": "loss-series-modded",
+          "title": "💀 Top 12 Série de Défaites (Parties Moddées)",
+          "description": "12ème plus longue série de défaites: 7 parties consécutives",
+          "type": "bad",
+          "category": "series",
+          "rank": 12,
+          "value": 7,
+          "totalRanked": 41,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loss-series"
+          }
+        },
+        {
           "id": "aggressiveness-modded",
           "title": "🚨 Rang 30 Score d'Agressivité aux votes (Parties Moddées)",
           "description": "30ème score d'agressivité: -21.6 (min. 25 meetings)",
@@ -7785,6 +8685,66 @@
           }
         },
         {
+          "id": "villageois-series-all",
+          "title": "🏘️ Top 19 Série Villageois",
+          "description": "19ème plus longue série Villageois: 6 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 19,
+          "value": 6,
+          "totalRanked": 40,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "villageois-series"
+          }
+        },
+        {
+          "id": "loup-series-all",
+          "title": "🐺 Top 15 Série Loup",
+          "description": "15ème plus longue série Loup: 2 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 15,
+          "value": 2,
+          "totalRanked": 28,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loup-series"
+          }
+        },
+        {
+          "id": "win-series-all",
+          "title": "🏆 Top 15 Série de Victoires",
+          "description": "15ème plus longue série de victoires: 4 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 15,
+          "value": 4,
+          "totalRanked": 31,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "win-series"
+          }
+        },
+        {
+          "id": "loss-series-all",
+          "title": "💀 Top 32 Série de Défaites",
+          "description": "32ème plus longue série de défaites: 3 parties consécutives",
+          "type": "bad",
+          "category": "series",
+          "rank": 32,
+          "value": 3,
+          "totalRanked": 41,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loss-series"
+          }
+        },
+        {
           "id": "aggressiveness-all",
           "title": "🚨 Rang 10 Score d'Agressivité aux votes",
           "description": "10ème score d'agressivité: 2.8 (min. 25 meetings)",
@@ -7991,6 +8951,66 @@
             "tab": "rankings",
             "subTab": "deathStats",
             "chartSection": "max-kills-per-phase"
+          }
+        },
+        {
+          "id": "villageois-series-modded",
+          "title": "🏘️ Top 19 Série Villageois (Parties Moddées)",
+          "description": "19ème plus longue série Villageois: 6 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 19,
+          "value": 6,
+          "totalRanked": 40,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "villageois-series"
+          }
+        },
+        {
+          "id": "loup-series-modded",
+          "title": "🐺 Top 15 Série Loup (Parties Moddées)",
+          "description": "15ème plus longue série Loup: 2 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 15,
+          "value": 2,
+          "totalRanked": 28,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loup-series"
+          }
+        },
+        {
+          "id": "win-series-modded",
+          "title": "🏆 Top 15 Série de Victoires (Parties Moddées)",
+          "description": "15ème plus longue série de victoires: 4 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 15,
+          "value": 4,
+          "totalRanked": 31,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "win-series"
+          }
+        },
+        {
+          "id": "loss-series-modded",
+          "title": "💀 Top 32 Série de Défaites (Parties Moddées)",
+          "description": "32ème plus longue série de défaites: 3 parties consécutives",
+          "type": "bad",
+          "category": "series",
+          "rank": 32,
+          "value": 3,
+          "totalRanked": 41,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loss-series"
           }
         },
         {
@@ -8307,6 +9327,66 @@
           }
         },
         {
+          "id": "villageois-series-all",
+          "title": "🏘️ Top 15 Série Villageois",
+          "description": "15ème plus longue série Villageois: 7 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 15,
+          "value": 7,
+          "totalRanked": 40,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "villageois-series"
+          }
+        },
+        {
+          "id": "loup-series-all",
+          "title": "🐺 Top 4 Série Loup",
+          "description": "4ème plus longue série Loup: 3 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 4,
+          "value": 3,
+          "totalRanked": 28,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loup-series"
+          }
+        },
+        {
+          "id": "win-series-all",
+          "title": "🏆 Top 15 Série de Victoires",
+          "description": "15ème plus longue série de victoires: 4 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 15,
+          "value": 4,
+          "totalRanked": 31,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "win-series"
+          }
+        },
+        {
+          "id": "loss-series-all",
+          "title": "💀 Top 3 Série de Défaites",
+          "description": "3ème plus longue série de défaites: 9 parties consécutives",
+          "type": "bad",
+          "category": "series",
+          "rank": 3,
+          "value": 9,
+          "totalRanked": 41,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loss-series"
+          }
+        },
+        {
           "id": "aggressiveness-all",
           "title": "🚨 Rang 23 Score d'Agressivité aux votes",
           "description": "23ème score d'agressivité: -8.9 (min. 25 meetings)",
@@ -8613,6 +9693,66 @@
             "tab": "rankings",
             "subTab": "campStats",
             "chartSection": "solo-roles"
+          }
+        },
+        {
+          "id": "villageois-series-modded",
+          "title": "🏘️ Top 15 Série Villageois (Parties Moddées)",
+          "description": "15ème plus longue série Villageois: 7 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 15,
+          "value": 7,
+          "totalRanked": 40,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "villageois-series"
+          }
+        },
+        {
+          "id": "loup-series-modded",
+          "title": "🐺 Top 4 Série Loup (Parties Moddées)",
+          "description": "4ème plus longue série Loup: 3 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 4,
+          "value": 3,
+          "totalRanked": 28,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loup-series"
+          }
+        },
+        {
+          "id": "win-series-modded",
+          "title": "🏆 Top 15 Série de Victoires (Parties Moddées)",
+          "description": "15ème plus longue série de victoires: 4 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 15,
+          "value": 4,
+          "totalRanked": 31,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "win-series"
+          }
+        },
+        {
+          "id": "loss-series-modded",
+          "title": "💀 Top 3 Série de Défaites (Parties Moddées)",
+          "description": "3ème plus longue série de défaites: 9 parties consécutives",
+          "type": "bad",
+          "category": "series",
+          "rank": 3,
+          "value": 9,
+          "totalRanked": 41,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loss-series"
           }
         },
         {
@@ -8929,6 +10069,66 @@
           }
         },
         {
+          "id": "villageois-series-all",
+          "title": "🏘️ Top 15 Série Villageois",
+          "description": "15ème plus longue série Villageois: 7 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 15,
+          "value": 7,
+          "totalRanked": 40,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "villageois-series"
+          }
+        },
+        {
+          "id": "loup-series-all",
+          "title": "🐺 Top 15 Série Loup",
+          "description": "15ème plus longue série Loup: 2 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 15,
+          "value": 2,
+          "totalRanked": 28,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loup-series"
+          }
+        },
+        {
+          "id": "win-series-all",
+          "title": "🏆 Top 1 Série de Victoires",
+          "description": "1ère plus longue série de victoires: 9 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 1,
+          "value": 9,
+          "totalRanked": 31,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "win-series"
+          }
+        },
+        {
+          "id": "loss-series-all",
+          "title": "💀 Top 23 Série de Défaites",
+          "description": "23ème plus longue série de défaites: 5 parties consécutives",
+          "type": "bad",
+          "category": "series",
+          "rank": 23,
+          "value": 5,
+          "totalRanked": 41,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loss-series"
+          }
+        },
+        {
           "id": "aggressiveness-all",
           "title": "🚨 Rang 8 Score d'Agressivité aux votes",
           "description": "8ème score d'agressivité: 6.6 (min. 25 meetings)",
@@ -9238,6 +10438,66 @@
           }
         },
         {
+          "id": "villageois-series-modded",
+          "title": "🏘️ Top 15 Série Villageois (Parties Moddées)",
+          "description": "15ème plus longue série Villageois: 7 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 15,
+          "value": 7,
+          "totalRanked": 40,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "villageois-series"
+          }
+        },
+        {
+          "id": "loup-series-modded",
+          "title": "🐺 Top 15 Série Loup (Parties Moddées)",
+          "description": "15ème plus longue série Loup: 2 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 15,
+          "value": 2,
+          "totalRanked": 28,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loup-series"
+          }
+        },
+        {
+          "id": "win-series-modded",
+          "title": "🏆 Top 1 Série de Victoires (Parties Moddées)",
+          "description": "1ère plus longue série de victoires: 9 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 1,
+          "value": 9,
+          "totalRanked": 31,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "win-series"
+          }
+        },
+        {
+          "id": "loss-series-modded",
+          "title": "💀 Top 23 Série de Défaites (Parties Moddées)",
+          "description": "23ème plus longue série de défaites: 5 parties consécutives",
+          "type": "bad",
+          "category": "series",
+          "rank": 23,
+          "value": 5,
+          "totalRanked": 41,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loss-series"
+          }
+        },
+        {
           "id": "aggressiveness-modded",
           "title": "🚨 Rang 8 Score d'Agressivité aux votes (Parties Moddées)",
           "description": "8ème score d'agressivité: 6.6 (min. 25 meetings)",
@@ -9536,6 +10796,66 @@
           }
         },
         {
+          "id": "villageois-series-all",
+          "title": "🏘️ Top 5 Série Villageois",
+          "description": "5ème plus longue série Villageois: 12 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 5,
+          "value": 12,
+          "totalRanked": 40,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "villageois-series"
+          }
+        },
+        {
+          "id": "loup-series-all",
+          "title": "🐺 Top 15 Série Loup",
+          "description": "15ème plus longue série Loup: 2 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 15,
+          "value": 2,
+          "totalRanked": 28,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loup-series"
+          }
+        },
+        {
+          "id": "win-series-all",
+          "title": "🏆 Top 25 Série de Victoires",
+          "description": "25ème plus longue série de victoires: 3 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 25,
+          "value": 3,
+          "totalRanked": 31,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "win-series"
+          }
+        },
+        {
+          "id": "loss-series-all",
+          "title": "💀 Top 7 Série de Défaites",
+          "description": "7ème plus longue série de défaites: 8 parties consécutives",
+          "type": "bad",
+          "category": "series",
+          "rank": 7,
+          "value": 8,
+          "totalRanked": 41,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loss-series"
+          }
+        },
+        {
           "id": "aggressiveness-all",
           "title": "🚨 Rang 20 Score d'Agressivité aux votes",
           "description": "20ème score d'agressivité: -5.0 (min. 25 meetings)",
@@ -9827,6 +11147,66 @@
             "tab": "rankings",
             "subTab": "campStats",
             "chartSection": "solo-roles"
+          }
+        },
+        {
+          "id": "villageois-series-modded",
+          "title": "🏘️ Top 5 Série Villageois (Parties Moddées)",
+          "description": "5ème plus longue série Villageois: 12 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 5,
+          "value": 12,
+          "totalRanked": 40,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "villageois-series"
+          }
+        },
+        {
+          "id": "loup-series-modded",
+          "title": "🐺 Top 15 Série Loup (Parties Moddées)",
+          "description": "15ème plus longue série Loup: 2 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 15,
+          "value": 2,
+          "totalRanked": 28,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loup-series"
+          }
+        },
+        {
+          "id": "win-series-modded",
+          "title": "🏆 Top 25 Série de Victoires (Parties Moddées)",
+          "description": "25ème plus longue série de victoires: 3 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 25,
+          "value": 3,
+          "totalRanked": 31,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "win-series"
+          }
+        },
+        {
+          "id": "loss-series-modded",
+          "title": "💀 Top 7 Série de Défaites (Parties Moddées)",
+          "description": "7ème plus longue série de défaites: 8 parties consécutives",
+          "type": "bad",
+          "category": "series",
+          "rank": 7,
+          "value": 8,
+          "totalRanked": 41,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loss-series"
           }
         },
         {
@@ -10190,12 +11570,12 @@
         {
           "id": "villageois-series-all",
           "title": "🏘️ Top 1 Série Villageois",
-          "description": "1ère plus longue série Villageois: 6 parties consécutives",
+          "description": "1ère plus longue série Villageois: 13 parties consécutives",
           "type": "good",
           "category": "series",
           "rank": 1,
-          "value": 6,
-          "totalRanked": 12,
+          "value": 13,
+          "totalRanked": 40,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -10205,12 +11585,12 @@
         {
           "id": "loup-series-all",
           "title": "🐺 Top 4 Série Loup",
-          "description": "4ème plus longue série Loup: 2 parties consécutives",
+          "description": "4ème plus longue série Loup: 3 parties consécutives",
           "type": "good",
           "category": "series",
           "rank": 4,
-          "value": 2,
-          "totalRanked": 6,
+          "value": 3,
+          "totalRanked": 28,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -10218,14 +11598,29 @@
           }
         },
         {
+          "id": "win-series-all",
+          "title": "🏆 Top 15 Série de Victoires",
+          "description": "15ème plus longue série de victoires: 4 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 15,
+          "value": 4,
+          "totalRanked": 31,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "win-series"
+          }
+        },
+        {
           "id": "loss-series-all",
-          "title": "💀 Top 8 Série de Défaites",
-          "description": "8ème plus longue série de défaites: 3 parties consécutives",
+          "title": "💀 Top 23 Série de Défaites",
+          "description": "23ème plus longue série de défaites: 5 parties consécutives",
           "type": "bad",
           "category": "series",
-          "rank": 8,
-          "value": 3,
-          "totalRanked": 12,
+          "rank": 23,
+          "value": 5,
+          "totalRanked": 41,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -10589,12 +11984,12 @@
         {
           "id": "villageois-series-modded",
           "title": "🏘️ Top 1 Série Villageois (Parties Moddées)",
-          "description": "1ère plus longue série Villageois: 6 parties consécutives",
+          "description": "1ère plus longue série Villageois: 13 parties consécutives",
           "type": "good",
           "category": "series",
           "rank": 1,
-          "value": 6,
-          "totalRanked": 12,
+          "value": 13,
+          "totalRanked": 40,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -10604,12 +11999,12 @@
         {
           "id": "loup-series-modded",
           "title": "🐺 Top 4 Série Loup (Parties Moddées)",
-          "description": "4ème plus longue série Loup: 2 parties consécutives",
+          "description": "4ème plus longue série Loup: 3 parties consécutives",
           "type": "good",
           "category": "series",
           "rank": 4,
-          "value": 2,
-          "totalRanked": 6,
+          "value": 3,
+          "totalRanked": 28,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -10617,14 +12012,29 @@
           }
         },
         {
+          "id": "win-series-modded",
+          "title": "🏆 Top 15 Série de Victoires (Parties Moddées)",
+          "description": "15ème plus longue série de victoires: 4 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 15,
+          "value": 4,
+          "totalRanked": 31,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "win-series"
+          }
+        },
+        {
           "id": "loss-series-modded",
-          "title": "💀 Top 8 Série de Défaites (Parties Moddées)",
-          "description": "8ème plus longue série de défaites: 3 parties consécutives",
+          "title": "💀 Top 23 Série de Défaites (Parties Moddées)",
+          "description": "23ème plus longue série de défaites: 5 parties consécutives",
           "type": "bad",
           "category": "series",
-          "rank": 8,
-          "value": 3,
-          "totalRanked": 12,
+          "rank": 23,
+          "value": 5,
+          "totalRanked": 41,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -10787,6 +12197,66 @@
           }
         },
         {
+          "id": "villageois-series-all",
+          "title": "🏘️ Top 21 Série Villageois",
+          "description": "21ème plus longue série Villageois: 5 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 21,
+          "value": 5,
+          "totalRanked": 40,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "villageois-series"
+          }
+        },
+        {
+          "id": "loup-series-all",
+          "title": "🐺 Top 15 Série Loup",
+          "description": "15ème plus longue série Loup: 2 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 15,
+          "value": 2,
+          "totalRanked": 28,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loup-series"
+          }
+        },
+        {
+          "id": "win-series-all",
+          "title": "🏆 Top 15 Série de Victoires",
+          "description": "15ème plus longue série de victoires: 4 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 15,
+          "value": 4,
+          "totalRanked": 31,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "win-series"
+          }
+        },
+        {
+          "id": "loss-series-all",
+          "title": "💀 Top 23 Série de Défaites",
+          "description": "23ème plus longue série de défaites: 5 parties consécutives",
+          "type": "bad",
+          "category": "series",
+          "rank": 23,
+          "value": 5,
+          "totalRanked": 41,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loss-series"
+          }
+        },
+        {
           "id": "aggressiveness-all",
           "title": "🚨 Rang 27 Score d'Agressivité aux votes",
           "description": "27ème score d'agressivité: -16.4 (min. 25 meetings)",
@@ -10922,6 +12392,66 @@
           }
         },
         {
+          "id": "villageois-series-modded",
+          "title": "🏘️ Top 21 Série Villageois (Parties Moddées)",
+          "description": "21ème plus longue série Villageois: 5 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 21,
+          "value": 5,
+          "totalRanked": 40,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "villageois-series"
+          }
+        },
+        {
+          "id": "loup-series-modded",
+          "title": "🐺 Top 15 Série Loup (Parties Moddées)",
+          "description": "15ème plus longue série Loup: 2 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 15,
+          "value": 2,
+          "totalRanked": 28,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loup-series"
+          }
+        },
+        {
+          "id": "win-series-modded",
+          "title": "🏆 Top 15 Série de Victoires (Parties Moddées)",
+          "description": "15ème plus longue série de victoires: 4 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 15,
+          "value": 4,
+          "totalRanked": 31,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "win-series"
+          }
+        },
+        {
+          "id": "loss-series-modded",
+          "title": "💀 Top 23 Série de Défaites (Parties Moddées)",
+          "description": "23ème plus longue série de défaites: 5 parties consécutives",
+          "type": "bad",
+          "category": "series",
+          "rank": 23,
+          "value": 5,
+          "totalRanked": 41,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loss-series"
+          }
+        },
+        {
           "id": "aggressiveness-modded",
           "title": "🚨 Rang 27 Score d'Agressivité aux votes (Parties Moddées)",
           "description": "27ème score d'agressivité: -16.4 (min. 25 meetings)",
@@ -10972,8 +12502,40 @@
     "76561199383633459": {
       "playerId": "76561199383633459",
       "playerName": "lepape_enrouelibre",
-      "allGamesRankings": [],
-      "moddedOnlyRankings": []
+      "allGamesRankings": [
+        {
+          "id": "villageois-series-all",
+          "title": "🏘️ Top 34 Série Villageois",
+          "description": "34ème plus longue série Villageois: 3 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 34,
+          "value": 3,
+          "totalRanked": 40,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "villageois-series"
+          }
+        }
+      ],
+      "moddedOnlyRankings": [
+        {
+          "id": "villageois-series-modded",
+          "title": "🏘️ Top 34 Série Villageois (Parties Moddées)",
+          "description": "34ème plus longue série Villageois: 3 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 34,
+          "value": 3,
+          "totalRanked": 40,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "villageois-series"
+          }
+        }
+      ]
     },
     "76561198049133034": {
       "playerId": "76561198049133034",
@@ -11036,6 +12598,36 @@
             "tab": "rankings",
             "subTab": "deathStats",
             "chartSection": "max-kills-per-phase"
+          }
+        },
+        {
+          "id": "villageois-series-all",
+          "title": "🏘️ Top 27 Série Villageois",
+          "description": "27ème plus longue série Villageois: 4 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 27,
+          "value": 4,
+          "totalRanked": 40,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "villageois-series"
+          }
+        },
+        {
+          "id": "loss-series-all",
+          "title": "💀 Top 28 Série de Défaites",
+          "description": "28ème plus longue série de défaites: 4 parties consécutives",
+          "type": "bad",
+          "category": "series",
+          "rank": 28,
+          "value": 4,
+          "totalRanked": 41,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loss-series"
           }
         },
         {
@@ -11125,6 +12717,36 @@
             "tab": "rankings",
             "subTab": "deathStats",
             "chartSection": "max-kills-per-phase"
+          }
+        },
+        {
+          "id": "villageois-series-modded",
+          "title": "🏘️ Top 27 Série Villageois (Parties Moddées)",
+          "description": "27ème plus longue série Villageois: 4 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 27,
+          "value": 4,
+          "totalRanked": 40,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "villageois-series"
+          }
+        },
+        {
+          "id": "loss-series-modded",
+          "title": "💀 Top 28 Série de Défaites (Parties Moddées)",
+          "description": "28ème plus longue série de défaites: 4 parties consécutives",
+          "type": "bad",
+          "category": "series",
+          "rank": 28,
+          "value": 4,
+          "totalRanked": 41,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loss-series"
           }
         },
         {
@@ -11453,13 +13075,13 @@
         },
         {
           "id": "villageois-series-all",
-          "title": "🏘️ Top 8 Série Villageois",
-          "description": "8ème plus longue série Villageois: 3 parties consécutives",
+          "title": "🏘️ Top 15 Série Villageois",
+          "description": "15ème plus longue série Villageois: 7 parties consécutives",
           "type": "good",
           "category": "series",
-          "rank": 8,
-          "value": 3,
-          "totalRanked": 12,
+          "rank": 15,
+          "value": 7,
+          "totalRanked": 40,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -11467,14 +13089,29 @@
           }
         },
         {
-          "id": "win-series-all",
-          "title": "🏆 Top 2 Série de Victoires",
-          "description": "2ème plus longue série de victoires: 3 parties consécutives",
+          "id": "loup-series-all",
+          "title": "🐺 Top 4 Série Loup",
+          "description": "4ème plus longue série Loup: 3 parties consécutives",
           "type": "good",
           "category": "series",
-          "rank": 2,
+          "rank": 4,
           "value": 3,
-          "totalRanked": 5,
+          "totalRanked": 28,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loup-series"
+          }
+        },
+        {
+          "id": "win-series-all",
+          "title": "🏆 Top 15 Série de Victoires",
+          "description": "15ème plus longue série de victoires: 4 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 15,
+          "value": 4,
+          "totalRanked": 31,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -11483,13 +13120,13 @@
         },
         {
           "id": "loss-series-all",
-          "title": "💀 Top 8 Série de Défaites",
-          "description": "8ème plus longue série de défaites: 3 parties consécutives",
+          "title": "💀 Top 12 Série de Défaites",
+          "description": "12ème plus longue série de défaites: 7 parties consécutives",
           "type": "bad",
           "category": "series",
-          "rank": 8,
-          "value": 3,
-          "totalRanked": 12,
+          "rank": 12,
+          "value": 7,
+          "totalRanked": 41,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -11852,13 +13489,13 @@
         },
         {
           "id": "villageois-series-modded",
-          "title": "🏘️ Top 8 Série Villageois (Parties Moddées)",
-          "description": "8ème plus longue série Villageois: 3 parties consécutives",
+          "title": "🏘️ Top 15 Série Villageois (Parties Moddées)",
+          "description": "15ème plus longue série Villageois: 7 parties consécutives",
           "type": "good",
           "category": "series",
-          "rank": 8,
-          "value": 3,
-          "totalRanked": 12,
+          "rank": 15,
+          "value": 7,
+          "totalRanked": 40,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -11866,14 +13503,29 @@
           }
         },
         {
-          "id": "win-series-modded",
-          "title": "🏆 Top 2 Série de Victoires (Parties Moddées)",
-          "description": "2ème plus longue série de victoires: 3 parties consécutives",
+          "id": "loup-series-modded",
+          "title": "🐺 Top 4 Série Loup (Parties Moddées)",
+          "description": "4ème plus longue série Loup: 3 parties consécutives",
           "type": "good",
           "category": "series",
-          "rank": 2,
+          "rank": 4,
           "value": 3,
-          "totalRanked": 5,
+          "totalRanked": 28,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loup-series"
+          }
+        },
+        {
+          "id": "win-series-modded",
+          "title": "🏆 Top 15 Série de Victoires (Parties Moddées)",
+          "description": "15ème plus longue série de victoires: 4 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 15,
+          "value": 4,
+          "totalRanked": 31,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -11882,13 +13534,13 @@
         },
         {
           "id": "loss-series-modded",
-          "title": "💀 Top 8 Série de Défaites (Parties Moddées)",
-          "description": "8ème plus longue série de défaites: 3 parties consécutives",
+          "title": "💀 Top 12 Série de Défaites (Parties Moddées)",
+          "description": "12ème plus longue série de défaites: 7 parties consécutives",
           "type": "bad",
           "category": "series",
-          "rank": 8,
-          "value": 3,
-          "totalRanked": 12,
+          "rank": 12,
+          "value": 7,
+          "totalRanked": 41,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -11992,6 +13644,51 @@
             "subTab": "deathStats",
             "chartSection": "max-kills-per-phase"
           }
+        },
+        {
+          "id": "villageois-series-all",
+          "title": "🏘️ Top 27 Série Villageois",
+          "description": "27ème plus longue série Villageois: 4 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 27,
+          "value": 4,
+          "totalRanked": 40,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "villageois-series"
+          }
+        },
+        {
+          "id": "win-series-all",
+          "title": "🏆 Top 25 Série de Victoires",
+          "description": "25ème plus longue série de victoires: 3 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 25,
+          "value": 3,
+          "totalRanked": 31,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "win-series"
+          }
+        },
+        {
+          "id": "loss-series-all",
+          "title": "💀 Top 32 Série de Défaites",
+          "description": "32ème plus longue série de défaites: 3 parties consécutives",
+          "type": "bad",
+          "category": "series",
+          "rank": 32,
+          "value": 3,
+          "totalRanked": 41,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loss-series"
+          }
         }
       ],
       "moddedOnlyRankings": [
@@ -12023,6 +13720,51 @@
             "tab": "rankings",
             "subTab": "deathStats",
             "chartSection": "max-kills-per-phase"
+          }
+        },
+        {
+          "id": "villageois-series-modded",
+          "title": "🏘️ Top 27 Série Villageois (Parties Moddées)",
+          "description": "27ème plus longue série Villageois: 4 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 27,
+          "value": 4,
+          "totalRanked": 40,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "villageois-series"
+          }
+        },
+        {
+          "id": "win-series-modded",
+          "title": "🏆 Top 25 Série de Victoires (Parties Moddées)",
+          "description": "25ème plus longue série de victoires: 3 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 25,
+          "value": 3,
+          "totalRanked": 31,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "win-series"
+          }
+        },
+        {
+          "id": "loss-series-modded",
+          "title": "💀 Top 32 Série de Défaites (Parties Moddées)",
+          "description": "32ème plus longue série de défaites: 3 parties consécutives",
+          "type": "bad",
+          "category": "series",
+          "rank": 32,
+          "value": 3,
+          "totalRanked": 41,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loss-series"
           }
         }
       ]
@@ -12289,6 +14031,51 @@
             "tab": "rankings",
             "subTab": "campStats",
             "chartSection": "solo-roles"
+          }
+        },
+        {
+          "id": "villageois-series-all",
+          "title": "🏘️ Top 21 Série Villageois",
+          "description": "21ème plus longue série Villageois: 5 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 21,
+          "value": 5,
+          "totalRanked": 40,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "villageois-series"
+          }
+        },
+        {
+          "id": "win-series-all",
+          "title": "🏆 Top 15 Série de Victoires",
+          "description": "15ème plus longue série de victoires: 4 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 15,
+          "value": 4,
+          "totalRanked": 31,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "win-series"
+          }
+        },
+        {
+          "id": "loss-series-all",
+          "title": "💀 Top 12 Série de Défaites",
+          "description": "12ème plus longue série de défaites: 7 parties consécutives",
+          "type": "bad",
+          "category": "series",
+          "rank": 12,
+          "value": 7,
+          "totalRanked": 41,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loss-series"
           }
         },
         {
@@ -12616,6 +14403,51 @@
           }
         },
         {
+          "id": "villageois-series-modded",
+          "title": "🏘️ Top 21 Série Villageois (Parties Moddées)",
+          "description": "21ème plus longue série Villageois: 5 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 21,
+          "value": 5,
+          "totalRanked": 40,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "villageois-series"
+          }
+        },
+        {
+          "id": "win-series-modded",
+          "title": "🏆 Top 15 Série de Victoires (Parties Moddées)",
+          "description": "15ème plus longue série de victoires: 4 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 15,
+          "value": 4,
+          "totalRanked": 31,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "win-series"
+          }
+        },
+        {
+          "id": "loss-series-modded",
+          "title": "💀 Top 12 Série de Défaites (Parties Moddées)",
+          "description": "12ème plus longue série de défaites: 7 parties consécutives",
+          "type": "bad",
+          "category": "series",
+          "rank": 12,
+          "value": 7,
+          "totalRanked": 41,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loss-series"
+          }
+        },
+        {
           "id": "aggressiveness-modded",
           "title": "🚨 Rang 25 Score d'Agressivité aux votes (Parties Moddées)",
           "description": "25ème score d'agressivité: -10.3 (min. 25 meetings)",
@@ -12829,6 +14661,66 @@
           }
         },
         {
+          "id": "villageois-series-all",
+          "title": "🏘️ Top 34 Série Villageois",
+          "description": "34ème plus longue série Villageois: 3 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 34,
+          "value": 3,
+          "totalRanked": 40,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "villageois-series"
+          }
+        },
+        {
+          "id": "loup-series-all",
+          "title": "🐺 Top 4 Série Loup",
+          "description": "4ème plus longue série Loup: 3 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 4,
+          "value": 3,
+          "totalRanked": 28,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loup-series"
+          }
+        },
+        {
+          "id": "win-series-all",
+          "title": "🏆 Top 9 Série de Victoires",
+          "description": "9ème plus longue série de victoires: 5 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 9,
+          "value": 5,
+          "totalRanked": 31,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "win-series"
+          }
+        },
+        {
+          "id": "loss-series-all",
+          "title": "💀 Top 23 Série de Défaites",
+          "description": "23ème plus longue série de défaites: 5 parties consécutives",
+          "type": "bad",
+          "category": "series",
+          "rank": 23,
+          "value": 5,
+          "totalRanked": 41,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loss-series"
+          }
+        },
+        {
           "id": "aggressiveness-all",
           "title": "🚨 Rang 32 Score d'Agressivité aux votes",
           "description": "32ème score d'agressivité: -27.2 (min. 25 meetings)",
@@ -13038,6 +14930,66 @@
           }
         },
         {
+          "id": "villageois-series-modded",
+          "title": "🏘️ Top 34 Série Villageois (Parties Moddées)",
+          "description": "34ème plus longue série Villageois: 3 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 34,
+          "value": 3,
+          "totalRanked": 40,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "villageois-series"
+          }
+        },
+        {
+          "id": "loup-series-modded",
+          "title": "🐺 Top 4 Série Loup (Parties Moddées)",
+          "description": "4ème plus longue série Loup: 3 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 4,
+          "value": 3,
+          "totalRanked": 28,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loup-series"
+          }
+        },
+        {
+          "id": "win-series-modded",
+          "title": "🏆 Top 9 Série de Victoires (Parties Moddées)",
+          "description": "9ème plus longue série de victoires: 5 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 9,
+          "value": 5,
+          "totalRanked": 31,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "win-series"
+          }
+        },
+        {
+          "id": "loss-series-modded",
+          "title": "💀 Top 23 Série de Défaites (Parties Moddées)",
+          "description": "23ème plus longue série de défaites: 5 parties consécutives",
+          "type": "bad",
+          "category": "series",
+          "rank": 23,
+          "value": 5,
+          "totalRanked": 41,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loss-series"
+          }
+        },
+        {
           "id": "aggressiveness-modded",
           "title": "🚨 Rang 32 Score d'Agressivité aux votes (Parties Moddées)",
           "description": "32ème score d'agressivité: -27.2 (min. 25 meetings)",
@@ -13238,6 +15190,51 @@
           }
         },
         {
+          "id": "villageois-series-all",
+          "title": "🏘️ Top 27 Série Villageois",
+          "description": "27ème plus longue série Villageois: 4 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 27,
+          "value": 4,
+          "totalRanked": 40,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "villageois-series"
+          }
+        },
+        {
+          "id": "win-series-all",
+          "title": "🏆 Top 25 Série de Victoires",
+          "description": "25ème plus longue série de victoires: 3 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 25,
+          "value": 3,
+          "totalRanked": 31,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "win-series"
+          }
+        },
+        {
+          "id": "loss-series-all",
+          "title": "💀 Top 20 Série de Défaites",
+          "description": "20ème plus longue série de défaites: 6 parties consécutives",
+          "type": "bad",
+          "category": "series",
+          "rank": 20,
+          "value": 6,
+          "totalRanked": 41,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loss-series"
+          }
+        },
+        {
           "id": "aggressiveness-all",
           "title": "🚨 Rang 14 Score d'Agressivité aux votes",
           "description": "14ème score d'agressivité: -1.5 (min. 25 meetings)",
@@ -13434,6 +15431,51 @@
           }
         },
         {
+          "id": "villageois-series-modded",
+          "title": "🏘️ Top 27 Série Villageois (Parties Moddées)",
+          "description": "27ème plus longue série Villageois: 4 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 27,
+          "value": 4,
+          "totalRanked": 40,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "villageois-series"
+          }
+        },
+        {
+          "id": "win-series-modded",
+          "title": "🏆 Top 25 Série de Victoires (Parties Moddées)",
+          "description": "25ème plus longue série de victoires: 3 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 25,
+          "value": 3,
+          "totalRanked": 31,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "win-series"
+          }
+        },
+        {
+          "id": "loss-series-modded",
+          "title": "💀 Top 20 Série de Défaites (Parties Moddées)",
+          "description": "20ème plus longue série de défaites: 6 parties consécutives",
+          "type": "bad",
+          "category": "series",
+          "rank": 20,
+          "value": 6,
+          "totalRanked": 41,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loss-series"
+          }
+        },
+        {
           "id": "aggressiveness-modded",
           "title": "🚨 Rang 14 Score d'Agressivité aux votes (Parties Moddées)",
           "description": "14ème score d'agressivité: -1.5 (min. 25 meetings)",
@@ -13500,8 +15542,70 @@
     "76561198061978533": {
       "playerId": "76561198061978533",
       "playerName": "Mumux",
-      "allGamesRankings": [],
-      "moddedOnlyRankings": []
+      "allGamesRankings": [
+        {
+          "id": "villageois-series-all",
+          "title": "🏘️ Top 27 Série Villageois",
+          "description": "27ème plus longue série Villageois: 4 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 27,
+          "value": 4,
+          "totalRanked": 40,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "villageois-series"
+          }
+        },
+        {
+          "id": "win-series-all",
+          "title": "🏆 Top 15 Série de Victoires",
+          "description": "15ème plus longue série de victoires: 4 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 15,
+          "value": 4,
+          "totalRanked": 31,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "win-series"
+          }
+        }
+      ],
+      "moddedOnlyRankings": [
+        {
+          "id": "villageois-series-modded",
+          "title": "🏘️ Top 27 Série Villageois (Parties Moddées)",
+          "description": "27ème plus longue série Villageois: 4 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 27,
+          "value": 4,
+          "totalRanked": 40,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "villageois-series"
+          }
+        },
+        {
+          "id": "win-series-modded",
+          "title": "🏆 Top 15 Série de Victoires (Parties Moddées)",
+          "description": "15ème plus longue série de victoires: 4 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 15,
+          "value": 4,
+          "totalRanked": 31,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "win-series"
+          }
+        }
+      ]
     },
     "76561198316125070": {
       "playerId": "76561198316125070",
@@ -13536,6 +15640,21 @@
             "subTab": "deathStats",
             "chartSection": "max-kills-per-phase"
           }
+        },
+        {
+          "id": "villageois-series-all",
+          "title": "🏘️ Top 27 Série Villageois",
+          "description": "27ème plus longue série Villageois: 4 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 27,
+          "value": 4,
+          "totalRanked": 40,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "villageois-series"
+          }
         }
       ],
       "moddedOnlyRankings": [
@@ -13568,14 +15687,91 @@
             "subTab": "deathStats",
             "chartSection": "max-kills-per-phase"
           }
+        },
+        {
+          "id": "villageois-series-modded",
+          "title": "🏘️ Top 27 Série Villageois (Parties Moddées)",
+          "description": "27ème plus longue série Villageois: 4 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 27,
+          "value": 4,
+          "totalRanked": 40,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "villageois-series"
+          }
         }
       ]
     },
     "76561199015177731": {
       "playerId": "76561199015177731",
       "playerName": "AlpiLegis",
-      "allGamesRankings": [],
-      "moddedOnlyRankings": []
+      "allGamesRankings": [
+        {
+          "id": "villageois-series-all",
+          "title": "🏘️ Top 34 Série Villageois",
+          "description": "34ème plus longue série Villageois: 3 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 34,
+          "value": 3,
+          "totalRanked": 40,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "villageois-series"
+          }
+        },
+        {
+          "id": "loss-series-all",
+          "title": "💀 Top 32 Série de Défaites",
+          "description": "32ème plus longue série de défaites: 3 parties consécutives",
+          "type": "bad",
+          "category": "series",
+          "rank": 32,
+          "value": 3,
+          "totalRanked": 41,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loss-series"
+          }
+        }
+      ],
+      "moddedOnlyRankings": [
+        {
+          "id": "villageois-series-modded",
+          "title": "🏘️ Top 34 Série Villageois (Parties Moddées)",
+          "description": "34ème plus longue série Villageois: 3 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 34,
+          "value": 3,
+          "totalRanked": 40,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "villageois-series"
+          }
+        },
+        {
+          "id": "loss-series-modded",
+          "title": "💀 Top 32 Série de Défaites (Parties Moddées)",
+          "description": "32ème plus longue série de défaites: 3 parties consécutives",
+          "type": "bad",
+          "category": "series",
+          "rank": 32,
+          "value": 3,
+          "totalRanked": 41,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loss-series"
+          }
+        }
+      ]
     },
     "76561198791487287": {
       "playerId": "76561198791487287",
@@ -13610,6 +15806,36 @@
             "subTab": "deathStats",
             "chartSection": "max-kills-per-phase"
           }
+        },
+        {
+          "id": "win-series-all",
+          "title": "🏆 Top 25 Série de Victoires",
+          "description": "25ème plus longue série de victoires: 3 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 25,
+          "value": 3,
+          "totalRanked": 31,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "win-series"
+          }
+        },
+        {
+          "id": "loss-series-all",
+          "title": "💀 Top 32 Série de Défaites",
+          "description": "32ème plus longue série de défaites: 3 parties consécutives",
+          "type": "bad",
+          "category": "series",
+          "rank": 32,
+          "value": 3,
+          "totalRanked": 41,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loss-series"
+          }
         }
       ],
       "moddedOnlyRankings": [
@@ -13641,6 +15867,36 @@
             "tab": "rankings",
             "subTab": "deathStats",
             "chartSection": "max-kills-per-phase"
+          }
+        },
+        {
+          "id": "win-series-modded",
+          "title": "🏆 Top 25 Série de Victoires (Parties Moddées)",
+          "description": "25ème plus longue série de victoires: 3 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 25,
+          "value": 3,
+          "totalRanked": 31,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "win-series"
+          }
+        },
+        {
+          "id": "loss-series-modded",
+          "title": "💀 Top 32 Série de Défaites (Parties Moddées)",
+          "description": "32ème plus longue série de défaites: 3 parties consécutives",
+          "type": "bad",
+          "category": "series",
+          "rank": 32,
+          "value": 3,
+          "totalRanked": 41,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loss-series"
           }
         }
       ]
@@ -13721,6 +15977,21 @@
             "tab": "rankings",
             "subTab": "deathStats",
             "chartSection": "max-kills-per-phase"
+          }
+        },
+        {
+          "id": "loss-series-all",
+          "title": "💀 Top 2 Série de Défaites",
+          "description": "2ème plus longue série de défaites: 10 parties consécutives",
+          "type": "bad",
+          "category": "series",
+          "rank": 2,
+          "value": 10,
+          "totalRanked": 41,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loss-series"
           }
         },
         {
@@ -13846,6 +16117,21 @@
           }
         },
         {
+          "id": "loss-series-modded",
+          "title": "💀 Top 2 Série de Défaites (Parties Moddées)",
+          "description": "2ème plus longue série de défaites: 10 parties consécutives",
+          "type": "bad",
+          "category": "series",
+          "rank": 2,
+          "value": 10,
+          "totalRanked": 41,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loss-series"
+          }
+        },
+        {
           "id": "aggressiveness-modded",
           "title": "🚨 Rang 34 Score d'Agressivité aux votes (Parties Moddées)",
           "description": "34ème score d'agressivité: -29.8 (min. 25 meetings)",
@@ -13926,6 +16212,21 @@
             "subTab": "deathStats",
             "chartSection": "max-kills-per-phase"
           }
+        },
+        {
+          "id": "loss-series-all",
+          "title": "💀 Top 32 Série de Défaites",
+          "description": "32ème plus longue série de défaites: 3 parties consécutives",
+          "type": "bad",
+          "category": "series",
+          "rank": 32,
+          "value": 3,
+          "totalRanked": 41,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loss-series"
+          }
         }
       ],
       "moddedOnlyRankings": [
@@ -13957,6 +16258,21 @@
             "tab": "rankings",
             "subTab": "deathStats",
             "chartSection": "max-kills-per-phase"
+          }
+        },
+        {
+          "id": "loss-series-modded",
+          "title": "💀 Top 32 Série de Défaites (Parties Moddées)",
+          "description": "32ème plus longue série de défaites: 3 parties consécutives",
+          "type": "bad",
+          "category": "series",
+          "rank": 32,
+          "value": 3,
+          "totalRanked": 41,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loss-series"
           }
         }
       ]
@@ -14022,6 +16338,36 @@
             "tab": "rankings",
             "subTab": "deathStats",
             "chartSection": "max-kills-per-phase"
+          }
+        },
+        {
+          "id": "loup-series-all",
+          "title": "🐺 Top 15 Série Loup",
+          "description": "15ème plus longue série Loup: 2 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 15,
+          "value": 2,
+          "totalRanked": 28,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loup-series"
+          }
+        },
+        {
+          "id": "loss-series-all",
+          "title": "💀 Top 3 Série de Défaites",
+          "description": "3ème plus longue série de défaites: 9 parties consécutives",
+          "type": "bad",
+          "category": "series",
+          "rank": 3,
+          "value": 9,
+          "totalRanked": 41,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loss-series"
           }
         },
         {
@@ -14129,6 +16475,36 @@
             "tab": "rankings",
             "subTab": "deathStats",
             "chartSection": "max-kills-per-phase"
+          }
+        },
+        {
+          "id": "loup-series-modded",
+          "title": "🐺 Top 15 Série Loup (Parties Moddées)",
+          "description": "15ème plus longue série Loup: 2 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 15,
+          "value": 2,
+          "totalRanked": 28,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loup-series"
+          }
+        },
+        {
+          "id": "loss-series-modded",
+          "title": "💀 Top 3 Série de Défaites (Parties Moddées)",
+          "description": "3ème plus longue série de défaites: 9 parties consécutives",
+          "type": "bad",
+          "category": "series",
+          "rank": 3,
+          "value": 9,
+          "totalRanked": 41,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loss-series"
           }
         },
         {
@@ -14241,6 +16617,66 @@
             "subTab": "deathStats",
             "chartSection": "max-kills-per-phase"
           }
+        },
+        {
+          "id": "villageois-series-all",
+          "title": "🏘️ Top 34 Série Villageois",
+          "description": "34ème plus longue série Villageois: 3 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 34,
+          "value": 3,
+          "totalRanked": 40,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "villageois-series"
+          }
+        },
+        {
+          "id": "loup-series-all",
+          "title": "🐺 Top 15 Série Loup",
+          "description": "15ème plus longue série Loup: 2 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 15,
+          "value": 2,
+          "totalRanked": 28,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loup-series"
+          }
+        },
+        {
+          "id": "win-series-all",
+          "title": "🏆 Top 15 Série de Victoires",
+          "description": "15ème plus longue série de victoires: 4 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 15,
+          "value": 4,
+          "totalRanked": 31,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "win-series"
+          }
+        },
+        {
+          "id": "loss-series-all",
+          "title": "💀 Top 7 Série de Défaites",
+          "description": "7ème plus longue série de défaites: 8 parties consécutives",
+          "type": "bad",
+          "category": "series",
+          "rank": 7,
+          "value": 8,
+          "totalRanked": 41,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loss-series"
+          }
         }
       ],
       "moddedOnlyRankings": [
@@ -14301,6 +16737,66 @@
             "tab": "rankings",
             "subTab": "deathStats",
             "chartSection": "max-kills-per-phase"
+          }
+        },
+        {
+          "id": "villageois-series-modded",
+          "title": "🏘️ Top 34 Série Villageois (Parties Moddées)",
+          "description": "34ème plus longue série Villageois: 3 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 34,
+          "value": 3,
+          "totalRanked": 40,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "villageois-series"
+          }
+        },
+        {
+          "id": "loup-series-modded",
+          "title": "🐺 Top 15 Série Loup (Parties Moddées)",
+          "description": "15ème plus longue série Loup: 2 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 15,
+          "value": 2,
+          "totalRanked": 28,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loup-series"
+          }
+        },
+        {
+          "id": "win-series-modded",
+          "title": "🏆 Top 15 Série de Victoires (Parties Moddées)",
+          "description": "15ème plus longue série de victoires: 4 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 15,
+          "value": 4,
+          "totalRanked": 31,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "win-series"
+          }
+        },
+        {
+          "id": "loss-series-modded",
+          "title": "💀 Top 7 Série de Défaites (Parties Moddées)",
+          "description": "7ème plus longue série de défaites: 8 parties consécutives",
+          "type": "bad",
+          "category": "series",
+          "rank": 7,
+          "value": 8,
+          "totalRanked": 41,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loss-series"
           }
         }
       ]
@@ -14508,6 +17004,51 @@
           }
         },
         {
+          "id": "villageois-series-all",
+          "title": "🏘️ Top 27 Série Villageois",
+          "description": "27ème plus longue série Villageois: 4 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 27,
+          "value": 4,
+          "totalRanked": 40,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "villageois-series"
+          }
+        },
+        {
+          "id": "win-series-all",
+          "title": "🏆 Top 9 Série de Victoires",
+          "description": "9ème plus longue série de victoires: 5 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 9,
+          "value": 5,
+          "totalRanked": 31,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "win-series"
+          }
+        },
+        {
+          "id": "loss-series-all",
+          "title": "💀 Top 28 Série de Défaites",
+          "description": "28ème plus longue série de défaites: 4 parties consécutives",
+          "type": "bad",
+          "category": "series",
+          "rank": 28,
+          "value": 4,
+          "totalRanked": 41,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loss-series"
+          }
+        },
+        {
           "id": "aggressiveness-all",
           "title": "🚨 Rang 31 Score d'Agressivité aux votes",
           "description": "31ème score d'agressivité: -25.9 (min. 25 meetings)",
@@ -14627,6 +17168,51 @@
             "tab": "rankings",
             "subTab": "deathStats",
             "chartSection": "max-kills-per-phase"
+          }
+        },
+        {
+          "id": "villageois-series-modded",
+          "title": "🏘️ Top 27 Série Villageois (Parties Moddées)",
+          "description": "27ème plus longue série Villageois: 4 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 27,
+          "value": 4,
+          "totalRanked": 40,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "villageois-series"
+          }
+        },
+        {
+          "id": "win-series-modded",
+          "title": "🏆 Top 9 Série de Victoires (Parties Moddées)",
+          "description": "9ème plus longue série de victoires: 5 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 9,
+          "value": 5,
+          "totalRanked": 31,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "win-series"
+          }
+        },
+        {
+          "id": "loss-series-modded",
+          "title": "💀 Top 28 Série de Défaites (Parties Moddées)",
+          "description": "28ème plus longue série de défaites: 4 parties consécutives",
+          "type": "bad",
+          "category": "series",
+          "rank": 28,
+          "value": 4,
+          "totalRanked": 41,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loss-series"
           }
         },
         {
@@ -14837,6 +17423,36 @@
             "tab": "rankings",
             "subTab": "deathStats",
             "chartSection": "max-kills-per-phase"
+          }
+        },
+        {
+          "id": "villageois-series-all",
+          "title": "🏘️ Top 21 Série Villageois",
+          "description": "21ème plus longue série Villageois: 5 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 21,
+          "value": 5,
+          "totalRanked": 40,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "villageois-series"
+          }
+        },
+        {
+          "id": "loss-series-all",
+          "title": "💀 Top 28 Série de Défaites",
+          "description": "28ème plus longue série de défaites: 4 parties consécutives",
+          "type": "bad",
+          "category": "series",
+          "rank": 28,
+          "value": 4,
+          "totalRanked": 41,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loss-series"
           }
         },
         {
@@ -15059,6 +17675,36 @@
             "tab": "rankings",
             "subTab": "deathStats",
             "chartSection": "max-kills-per-phase"
+          }
+        },
+        {
+          "id": "villageois-series-modded",
+          "title": "🏘️ Top 21 Série Villageois (Parties Moddées)",
+          "description": "21ème plus longue série Villageois: 5 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 21,
+          "value": 5,
+          "totalRanked": 40,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "villageois-series"
+          }
+        },
+        {
+          "id": "loss-series-modded",
+          "title": "💀 Top 28 Série de Défaites (Parties Moddées)",
+          "description": "28ème plus longue série de défaites: 4 parties consécutives",
+          "type": "bad",
+          "category": "series",
+          "rank": 28,
+          "value": 4,
+          "totalRanked": 41,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loss-series"
           }
         },
         {
@@ -15360,6 +18006,66 @@
           }
         },
         {
+          "id": "villageois-series-all",
+          "title": "🏘️ Top 10 Série Villageois",
+          "description": "10ème plus longue série Villageois: 8 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 10,
+          "value": 8,
+          "totalRanked": 40,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "villageois-series"
+          }
+        },
+        {
+          "id": "loup-series-all",
+          "title": "🐺 Top 15 Série Loup",
+          "description": "15ème plus longue série Loup: 2 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 15,
+          "value": 2,
+          "totalRanked": 28,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loup-series"
+          }
+        },
+        {
+          "id": "win-series-all",
+          "title": "🏆 Top 9 Série de Victoires",
+          "description": "9ème plus longue série de victoires: 5 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 9,
+          "value": 5,
+          "totalRanked": 31,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "win-series"
+          }
+        },
+        {
+          "id": "loss-series-all",
+          "title": "💀 Top 32 Série de Défaites",
+          "description": "32ème plus longue série de défaites: 3 parties consécutives",
+          "type": "bad",
+          "category": "series",
+          "rank": 32,
+          "value": 3,
+          "totalRanked": 41,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loss-series"
+          }
+        },
+        {
           "id": "aggressiveness-all",
           "title": "🚨 Rang 11 Score d'Agressivité aux votes",
           "description": "11ème score d'agressivité: 2.6 (min. 25 meetings)",
@@ -15654,6 +18360,66 @@
           }
         },
         {
+          "id": "villageois-series-modded",
+          "title": "🏘️ Top 10 Série Villageois (Parties Moddées)",
+          "description": "10ème plus longue série Villageois: 8 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 10,
+          "value": 8,
+          "totalRanked": 40,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "villageois-series"
+          }
+        },
+        {
+          "id": "loup-series-modded",
+          "title": "🐺 Top 15 Série Loup (Parties Moddées)",
+          "description": "15ème plus longue série Loup: 2 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 15,
+          "value": 2,
+          "totalRanked": 28,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loup-series"
+          }
+        },
+        {
+          "id": "win-series-modded",
+          "title": "🏆 Top 9 Série de Victoires (Parties Moddées)",
+          "description": "9ème plus longue série de victoires: 5 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 9,
+          "value": 5,
+          "totalRanked": 31,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "win-series"
+          }
+        },
+        {
+          "id": "loss-series-modded",
+          "title": "💀 Top 32 Série de Défaites (Parties Moddées)",
+          "description": "32ème plus longue série de défaites: 3 parties consécutives",
+          "type": "bad",
+          "category": "series",
+          "rank": 32,
+          "value": 3,
+          "totalRanked": 41,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loss-series"
+          }
+        },
+        {
           "id": "aggressiveness-modded",
           "title": "🚨 Rang 11 Score d'Agressivité aux votes (Parties Moddées)",
           "description": "11ème score d'agressivité: 2.6 (min. 25 meetings)",
@@ -15927,17 +18693,62 @@
         },
         {
           "id": "villageois-series-all",
-          "title": "🏘️ Top 1 Série Villageois",
-          "description": "1ère plus longue série Villageois: 6 parties consécutives",
+          "title": "🏘️ Top 10 Série Villageois",
+          "description": "10ème plus longue série Villageois: 8 parties consécutives",
           "type": "good",
           "category": "series",
-          "rank": 1,
-          "value": 6,
-          "totalRanked": 12,
+          "rank": 10,
+          "value": 8,
+          "totalRanked": 40,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
             "chartSection": "villageois-series"
+          }
+        },
+        {
+          "id": "loup-series-all",
+          "title": "🐺 Top 1 Série Loup",
+          "description": "1ère plus longue série Loup: 4 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 1,
+          "value": 4,
+          "totalRanked": 28,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loup-series"
+          }
+        },
+        {
+          "id": "win-series-all",
+          "title": "🏆 Top 4 Série de Victoires",
+          "description": "4ème plus longue série de victoires: 6 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 4,
+          "value": 6,
+          "totalRanked": 31,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "win-series"
+          }
+        },
+        {
+          "id": "loss-series-all",
+          "title": "💀 Top 20 Série de Défaites",
+          "description": "20ème plus longue série de défaites: 6 parties consécutives",
+          "type": "bad",
+          "category": "series",
+          "rank": 20,
+          "value": 6,
+          "totalRanked": 41,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loss-series"
           }
         },
         {
@@ -16210,17 +19021,62 @@
         },
         {
           "id": "villageois-series-modded",
-          "title": "🏘️ Top 1 Série Villageois (Parties Moddées)",
-          "description": "1ère plus longue série Villageois: 6 parties consécutives",
+          "title": "🏘️ Top 10 Série Villageois (Parties Moddées)",
+          "description": "10ème plus longue série Villageois: 8 parties consécutives",
           "type": "good",
           "category": "series",
-          "rank": 1,
-          "value": 6,
-          "totalRanked": 12,
+          "rank": 10,
+          "value": 8,
+          "totalRanked": 40,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
             "chartSection": "villageois-series"
+          }
+        },
+        {
+          "id": "loup-series-modded",
+          "title": "🐺 Top 1 Série Loup (Parties Moddées)",
+          "description": "1ère plus longue série Loup: 4 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 1,
+          "value": 4,
+          "totalRanked": 28,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loup-series"
+          }
+        },
+        {
+          "id": "win-series-modded",
+          "title": "🏆 Top 4 Série de Victoires (Parties Moddées)",
+          "description": "4ème plus longue série de victoires: 6 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 4,
+          "value": 6,
+          "totalRanked": 31,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "win-series"
+          }
+        },
+        {
+          "id": "loss-series-modded",
+          "title": "💀 Top 20 Série de Défaites (Parties Moddées)",
+          "description": "20ème plus longue série de défaites: 6 parties consécutives",
+          "type": "bad",
+          "category": "series",
+          "rank": 20,
+          "value": 6,
+          "totalRanked": 41,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loss-series"
           }
         },
         {
@@ -16290,8 +19146,70 @@
     "76561199502272222": {
       "playerId": "76561199502272222",
       "playerName": "LePiloteG",
-      "allGamesRankings": [],
-      "moddedOnlyRankings": []
+      "allGamesRankings": [
+        {
+          "id": "villageois-series-all",
+          "title": "🏘️ Top 34 Série Villageois",
+          "description": "34ème plus longue série Villageois: 3 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 34,
+          "value": 3,
+          "totalRanked": 40,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "villageois-series"
+          }
+        },
+        {
+          "id": "loss-series-all",
+          "title": "💀 Top 32 Série de Défaites",
+          "description": "32ème plus longue série de défaites: 3 parties consécutives",
+          "type": "bad",
+          "category": "series",
+          "rank": 32,
+          "value": 3,
+          "totalRanked": 41,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loss-series"
+          }
+        }
+      ],
+      "moddedOnlyRankings": [
+        {
+          "id": "villageois-series-modded",
+          "title": "🏘️ Top 34 Série Villageois (Parties Moddées)",
+          "description": "34ème plus longue série Villageois: 3 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 34,
+          "value": 3,
+          "totalRanked": 40,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "villageois-series"
+          }
+        },
+        {
+          "id": "loss-series-modded",
+          "title": "💀 Top 32 Série de Défaites (Parties Moddées)",
+          "description": "32ème plus longue série de défaites: 3 parties consécutives",
+          "type": "bad",
+          "category": "series",
+          "rank": 32,
+          "value": 3,
+          "totalRanked": 41,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loss-series"
+          }
+        }
+      ]
     },
     "76561198709332345": {
       "playerId": "76561198709332345",
@@ -16326,6 +19244,21 @@
             "subTab": "deathStats",
             "chartSection": "max-kills-per-phase"
           }
+        },
+        {
+          "id": "villageois-series-all",
+          "title": "🏘️ Top 34 Série Villageois",
+          "description": "34ème plus longue série Villageois: 3 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 34,
+          "value": 3,
+          "totalRanked": 40,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "villageois-series"
+          }
         }
       ],
       "moddedOnlyRankings": [
@@ -16357,6 +19290,21 @@
             "tab": "rankings",
             "subTab": "deathStats",
             "chartSection": "max-kills-per-phase"
+          }
+        },
+        {
+          "id": "villageois-series-modded",
+          "title": "🏘️ Top 34 Série Villageois (Parties Moddées)",
+          "description": "34ème plus longue série Villageois: 3 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 34,
+          "value": 3,
+          "totalRanked": 40,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "villageois-series"
           }
         }
       ]
@@ -16611,14 +19559,59 @@
           }
         },
         {
+          "id": "villageois-series-all",
+          "title": "🏘️ Top 1 Série Villageois",
+          "description": "1ère plus longue série Villageois: 13 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 1,
+          "value": 13,
+          "totalRanked": 40,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "villageois-series"
+          }
+        },
+        {
+          "id": "loup-series-all",
+          "title": "🐺 Top 1 Série Loup",
+          "description": "1ère plus longue série Loup: 4 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 1,
+          "value": 4,
+          "totalRanked": 28,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loup-series"
+          }
+        },
+        {
+          "id": "win-series-all",
+          "title": "🏆 Top 9 Série de Victoires",
+          "description": "9ème plus longue série de victoires: 5 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 9,
+          "value": 5,
+          "totalRanked": 31,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "win-series"
+          }
+        },
+        {
           "id": "loss-series-all",
-          "title": "💀 Top 4 Série de Défaites",
-          "description": "4ème plus longue série de défaites: 4 parties consécutives",
+          "title": "💀 Top 23 Série de Défaites",
+          "description": "23ème plus longue série de défaites: 5 parties consécutives",
           "type": "bad",
           "category": "series",
-          "rank": 4,
-          "value": 4,
-          "totalRanked": 12,
+          "rank": 23,
+          "value": 5,
+          "totalRanked": 41,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -16935,14 +19928,59 @@
           }
         },
         {
+          "id": "villageois-series-modded",
+          "title": "🏘️ Top 1 Série Villageois (Parties Moddées)",
+          "description": "1ère plus longue série Villageois: 13 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 1,
+          "value": 13,
+          "totalRanked": 40,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "villageois-series"
+          }
+        },
+        {
+          "id": "loup-series-modded",
+          "title": "🐺 Top 1 Série Loup (Parties Moddées)",
+          "description": "1ère plus longue série Loup: 4 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 1,
+          "value": 4,
+          "totalRanked": 28,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loup-series"
+          }
+        },
+        {
+          "id": "win-series-modded",
+          "title": "🏆 Top 9 Série de Victoires (Parties Moddées)",
+          "description": "9ème plus longue série de victoires: 5 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 9,
+          "value": 5,
+          "totalRanked": 31,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "win-series"
+          }
+        },
+        {
           "id": "loss-series-modded",
-          "title": "💀 Top 4 Série de Défaites (Parties Moddées)",
-          "description": "4ème plus longue série de défaites: 4 parties consécutives",
+          "title": "💀 Top 23 Série de Défaites (Parties Moddées)",
+          "description": "23ème plus longue série de défaites: 5 parties consécutives",
           "type": "bad",
           "category": "series",
-          "rank": 4,
-          "value": 4,
-          "totalRanked": 12,
+          "rank": 23,
+          "value": 5,
+          "totalRanked": 41,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -17048,17 +20086,47 @@
         },
         {
           "id": "villageois-series-all",
-          "title": "🏘️ Top 3 Série Villageois",
-          "description": "3ème plus longue série Villageois: 5 parties consécutives",
+          "title": "🏘️ Top 10 Série Villageois",
+          "description": "10ème plus longue série Villageois: 8 parties consécutives",
           "type": "good",
           "category": "series",
-          "rank": 3,
-          "value": 5,
-          "totalRanked": 12,
+          "rank": 10,
+          "value": 8,
+          "totalRanked": 40,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
             "chartSection": "villageois-series"
+          }
+        },
+        {
+          "id": "loup-series-all",
+          "title": "🐺 Top 15 Série Loup",
+          "description": "15ème plus longue série Loup: 2 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 15,
+          "value": 2,
+          "totalRanked": 28,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loup-series"
+          }
+        },
+        {
+          "id": "loss-series-all",
+          "title": "💀 Top 1 Série de Défaites",
+          "description": "1ère plus longue série de défaites: 11 parties consécutives",
+          "type": "bad",
+          "category": "series",
+          "rank": 1,
+          "value": 11,
+          "totalRanked": 41,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loss-series"
           }
         },
         {
@@ -17140,17 +20208,47 @@
         },
         {
           "id": "villageois-series-modded",
-          "title": "🏘️ Top 3 Série Villageois (Parties Moddées)",
-          "description": "3ème plus longue série Villageois: 5 parties consécutives",
+          "title": "🏘️ Top 10 Série Villageois (Parties Moddées)",
+          "description": "10ème plus longue série Villageois: 8 parties consécutives",
           "type": "good",
           "category": "series",
-          "rank": 3,
-          "value": 5,
-          "totalRanked": 12,
+          "rank": 10,
+          "value": 8,
+          "totalRanked": 40,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
             "chartSection": "villageois-series"
+          }
+        },
+        {
+          "id": "loup-series-modded",
+          "title": "🐺 Top 15 Série Loup (Parties Moddées)",
+          "description": "15ème plus longue série Loup: 2 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 15,
+          "value": 2,
+          "totalRanked": 28,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loup-series"
+          }
+        },
+        {
+          "id": "loss-series-modded",
+          "title": "💀 Top 1 Série de Défaites (Parties Moddées)",
+          "description": "1ère plus longue série de défaites: 11 parties consécutives",
+          "type": "bad",
+          "category": "series",
+          "rank": 1,
+          "value": 11,
+          "totalRanked": 41,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loss-series"
           }
         },
         {
@@ -17265,6 +20363,36 @@
           }
         },
         {
+          "id": "loup-series-all",
+          "title": "🐺 Top 4 Série Loup",
+          "description": "4ème plus longue série Loup: 3 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 4,
+          "value": 3,
+          "totalRanked": 28,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loup-series"
+          }
+        },
+        {
+          "id": "loss-series-all",
+          "title": "💀 Top 32 Série de Défaites",
+          "description": "32ème plus longue série de défaites: 3 parties consécutives",
+          "type": "bad",
+          "category": "series",
+          "rank": 32,
+          "value": 3,
+          "totalRanked": 41,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loss-series"
+          }
+        },
+        {
           "id": "aggressiveness-all",
           "title": "🚨 Rang 4 Score d'Agressivité aux votes",
           "description": "4ème score d'agressivité: 11.6 (min. 25 meetings)",
@@ -17351,6 +20479,36 @@
             "tab": "rankings",
             "subTab": "deathStats",
             "chartSection": "max-kills-per-phase"
+          }
+        },
+        {
+          "id": "loup-series-modded",
+          "title": "🐺 Top 4 Série Loup (Parties Moddées)",
+          "description": "4ème plus longue série Loup: 3 parties consécutives",
+          "type": "good",
+          "category": "series",
+          "rank": 4,
+          "value": 3,
+          "totalRanked": 28,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loup-series"
+          }
+        },
+        {
+          "id": "loss-series-modded",
+          "title": "💀 Top 32 Série de Défaites (Parties Moddées)",
+          "description": "32ème plus longue série de défaites: 3 parties consécutives",
+          "type": "bad",
+          "category": "series",
+          "rank": 32,
+          "value": 3,
+          "totalRanked": 41,
+          "redirectTo": {
+            "tab": "rankings",
+            "subTab": "series",
+            "chartSection": "loss-series"
           }
         },
         {
@@ -17584,13 +20742,13 @@
         },
         {
           "id": "villageois-series-all",
-          "title": "🏘️ Top 3 Série Villageois",
-          "description": "3ème plus longue série Villageois: 5 parties consécutives",
+          "title": "🏘️ Top 21 Série Villageois",
+          "description": "21ème plus longue série Villageois: 5 parties consécutives",
           "type": "good",
           "category": "series",
-          "rank": 3,
+          "rank": 21,
           "value": 5,
-          "totalRanked": 12,
+          "totalRanked": 40,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -17599,13 +20757,13 @@
         },
         {
           "id": "win-series-all",
-          "title": "🏆 Top 1 Série de Victoires",
-          "description": "1ère plus longue série de victoires: 5 parties consécutives",
+          "title": "🏆 Top 9 Série de Victoires",
+          "description": "9ème plus longue série de victoires: 5 parties consécutives",
           "type": "good",
           "category": "series",
-          "rank": 1,
+          "rank": 9,
           "value": 5,
-          "totalRanked": 5,
+          "totalRanked": 31,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -17614,13 +20772,13 @@
         },
         {
           "id": "loss-series-all",
-          "title": "💀 Top 8 Série de Défaites",
-          "description": "8ème plus longue série de défaites: 3 parties consécutives",
+          "title": "💀 Top 32 Série de Défaites",
+          "description": "32ème plus longue série de défaites: 3 parties consécutives",
           "type": "bad",
           "category": "series",
-          "rank": 8,
+          "rank": 32,
           "value": 3,
-          "totalRanked": 12,
+          "totalRanked": 41,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -17736,13 +20894,13 @@
         },
         {
           "id": "villageois-series-modded",
-          "title": "🏘️ Top 3 Série Villageois (Parties Moddées)",
-          "description": "3ème plus longue série Villageois: 5 parties consécutives",
+          "title": "🏘️ Top 21 Série Villageois (Parties Moddées)",
+          "description": "21ème plus longue série Villageois: 5 parties consécutives",
           "type": "good",
           "category": "series",
-          "rank": 3,
+          "rank": 21,
           "value": 5,
-          "totalRanked": 12,
+          "totalRanked": 40,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -17751,13 +20909,13 @@
         },
         {
           "id": "win-series-modded",
-          "title": "🏆 Top 1 Série de Victoires (Parties Moddées)",
-          "description": "1ère plus longue série de victoires: 5 parties consécutives",
+          "title": "🏆 Top 9 Série de Victoires (Parties Moddées)",
+          "description": "9ème plus longue série de victoires: 5 parties consécutives",
           "type": "good",
           "category": "series",
-          "rank": 1,
+          "rank": 9,
           "value": 5,
-          "totalRanked": 5,
+          "totalRanked": 31,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -17766,13 +20924,13 @@
         },
         {
           "id": "loss-series-modded",
-          "title": "💀 Top 8 Série de Défaites (Parties Moddées)",
-          "description": "8ème plus longue série de défaites: 3 parties consécutives",
+          "title": "💀 Top 32 Série de Défaites (Parties Moddées)",
+          "description": "32ème plus longue série de défaites: 3 parties consécutives",
           "type": "bad",
           "category": "series",
-          "rank": 8,
+          "rank": 32,
           "value": 3,
-          "totalRanked": 12,
+          "totalRanked": 41,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -17863,13 +21021,13 @@
         },
         {
           "id": "villageois-series-all",
-          "title": "🏘️ Top 3 Série Villageois",
-          "description": "3ème plus longue série Villageois: 5 parties consécutives",
+          "title": "🏘️ Top 21 Série Villageois",
+          "description": "21ème plus longue série Villageois: 5 parties consécutives",
           "type": "good",
           "category": "series",
-          "rank": 3,
+          "rank": 21,
           "value": 5,
-          "totalRanked": 12,
+          "totalRanked": 40,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -17878,13 +21036,13 @@
         },
         {
           "id": "win-series-all",
-          "title": "🏆 Top 2 Série de Victoires",
-          "description": "2ème plus longue série de victoires: 3 parties consécutives",
+          "title": "🏆 Top 25 Série de Victoires",
+          "description": "25ème plus longue série de victoires: 3 parties consécutives",
           "type": "good",
           "category": "series",
-          "rank": 2,
+          "rank": 25,
           "value": 3,
-          "totalRanked": 5,
+          "totalRanked": 31,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -17953,13 +21111,13 @@
         },
         {
           "id": "villageois-series-modded",
-          "title": "🏘️ Top 3 Série Villageois (Parties Moddées)",
-          "description": "3ème plus longue série Villageois: 5 parties consécutives",
+          "title": "🏘️ Top 21 Série Villageois (Parties Moddées)",
+          "description": "21ème plus longue série Villageois: 5 parties consécutives",
           "type": "good",
           "category": "series",
-          "rank": 3,
+          "rank": 21,
           "value": 5,
-          "totalRanked": 12,
+          "totalRanked": 40,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -17968,13 +21126,13 @@
         },
         {
           "id": "win-series-modded",
-          "title": "🏆 Top 2 Série de Victoires (Parties Moddées)",
-          "description": "2ème plus longue série de victoires: 3 parties consécutives",
+          "title": "🏆 Top 25 Série de Victoires (Parties Moddées)",
+          "description": "25ème plus longue série de victoires: 3 parties consécutives",
           "type": "good",
           "category": "series",
-          "rank": 2,
+          "rank": 25,
           "value": 3,
-          "totalRanked": 5,
+          "totalRanked": 31,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -18047,13 +21205,13 @@
         },
         {
           "id": "villageois-series-all",
-          "title": "🏘️ Top 8 Série Villageois",
-          "description": "8ème plus longue série Villageois: 3 parties consécutives",
+          "title": "🏘️ Top 34 Série Villageois",
+          "description": "34ème plus longue série Villageois: 3 parties consécutives",
           "type": "good",
           "category": "series",
-          "rank": 8,
+          "rank": 34,
           "value": 3,
-          "totalRanked": 12,
+          "totalRanked": 40,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -18062,13 +21220,13 @@
         },
         {
           "id": "loss-series-all",
-          "title": "💀 Top 1 Série de Défaites",
-          "description": "1ère plus longue série de défaites: 7 parties consécutives",
+          "title": "💀 Top 12 Série de Défaites",
+          "description": "12ème plus longue série de défaites: 7 parties consécutives",
           "type": "bad",
           "category": "series",
-          "rank": 1,
+          "rank": 12,
           "value": 7,
-          "totalRanked": 12,
+          "totalRanked": 41,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -18137,13 +21295,13 @@
         },
         {
           "id": "villageois-series-modded",
-          "title": "🏘️ Top 8 Série Villageois (Parties Moddées)",
-          "description": "8ème plus longue série Villageois: 3 parties consécutives",
+          "title": "🏘️ Top 34 Série Villageois (Parties Moddées)",
+          "description": "34ème plus longue série Villageois: 3 parties consécutives",
           "type": "good",
           "category": "series",
-          "rank": 8,
+          "rank": 34,
           "value": 3,
-          "totalRanked": 12,
+          "totalRanked": 40,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -18152,13 +21310,13 @@
         },
         {
           "id": "loss-series-modded",
-          "title": "💀 Top 1 Série de Défaites (Parties Moddées)",
-          "description": "1ère plus longue série de défaites: 7 parties consécutives",
+          "title": "💀 Top 12 Série de Défaites (Parties Moddées)",
+          "description": "12ème plus longue série de défaites: 7 parties consécutives",
           "type": "bad",
           "category": "series",
-          "rank": 1,
+          "rank": 12,
           "value": 7,
-          "totalRanked": 12,
+          "totalRanked": 41,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -18231,13 +21389,13 @@
         },
         {
           "id": "loup-series-all",
-          "title": "🐺 Top 1 Série Loup",
-          "description": "1ère plus longue série Loup: 3 parties consécutives",
+          "title": "🐺 Top 4 Série Loup",
+          "description": "4ème plus longue série Loup: 3 parties consécutives",
           "type": "good",
           "category": "series",
-          "rank": 1,
+          "rank": 4,
           "value": 3,
-          "totalRanked": 6,
+          "totalRanked": 28,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -18246,13 +21404,13 @@
         },
         {
           "id": "loss-series-all",
-          "title": "💀 Top 8 Série de Défaites",
-          "description": "8ème plus longue série de défaites: 3 parties consécutives",
+          "title": "💀 Top 32 Série de Défaites",
+          "description": "32ème plus longue série de défaites: 3 parties consécutives",
           "type": "bad",
           "category": "series",
-          "rank": 8,
+          "rank": 32,
           "value": 3,
-          "totalRanked": 12,
+          "totalRanked": 41,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -18321,13 +21479,13 @@
         },
         {
           "id": "loup-series-modded",
-          "title": "🐺 Top 1 Série Loup (Parties Moddées)",
-          "description": "1ère plus longue série Loup: 3 parties consécutives",
+          "title": "🐺 Top 4 Série Loup (Parties Moddées)",
+          "description": "4ème plus longue série Loup: 3 parties consécutives",
           "type": "good",
           "category": "series",
-          "rank": 1,
+          "rank": 4,
           "value": 3,
-          "totalRanked": 6,
+          "totalRanked": 28,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -18336,13 +21494,13 @@
         },
         {
           "id": "loss-series-modded",
-          "title": "💀 Top 8 Série de Défaites (Parties Moddées)",
-          "description": "8ème plus longue série de défaites: 3 parties consécutives",
+          "title": "💀 Top 32 Série de Défaites (Parties Moddées)",
+          "description": "32ème plus longue série de défaites: 3 parties consécutives",
           "type": "bad",
           "category": "series",
-          "rank": 8,
+          "rank": 32,
           "value": 3,
-          "totalRanked": 12,
+          "totalRanked": 41,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -18415,13 +21573,13 @@
         },
         {
           "id": "villageois-series-all",
-          "title": "🏘️ Top 7 Série Villageois",
-          "description": "7ème plus longue série Villageois: 4 parties consécutives",
+          "title": "🏘️ Top 27 Série Villageois",
+          "description": "27ème plus longue série Villageois: 4 parties consécutives",
           "type": "good",
           "category": "series",
-          "rank": 7,
+          "rank": 27,
           "value": 4,
-          "totalRanked": 12,
+          "totalRanked": 40,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -18430,13 +21588,13 @@
         },
         {
           "id": "loup-series-all",
-          "title": "🐺 Top 1 Série Loup",
-          "description": "1ère plus longue série Loup: 3 parties consécutives",
+          "title": "🐺 Top 4 Série Loup",
+          "description": "4ème plus longue série Loup: 3 parties consécutives",
           "type": "good",
           "category": "series",
-          "rank": 1,
+          "rank": 4,
           "value": 3,
-          "totalRanked": 6,
+          "totalRanked": 28,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -18445,13 +21603,13 @@
         },
         {
           "id": "loss-series-all",
-          "title": "💀 Top 4 Série de Défaites",
-          "description": "4ème plus longue série de défaites: 4 parties consécutives",
+          "title": "💀 Top 28 Série de Défaites",
+          "description": "28ème plus longue série de défaites: 4 parties consécutives",
           "type": "bad",
           "category": "series",
-          "rank": 4,
+          "rank": 28,
           "value": 4,
-          "totalRanked": 12,
+          "totalRanked": 41,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -18492,13 +21650,13 @@
         },
         {
           "id": "villageois-series-modded",
-          "title": "🏘️ Top 7 Série Villageois (Parties Moddées)",
-          "description": "7ème plus longue série Villageois: 4 parties consécutives",
+          "title": "🏘️ Top 27 Série Villageois (Parties Moddées)",
+          "description": "27ème plus longue série Villageois: 4 parties consécutives",
           "type": "good",
           "category": "series",
-          "rank": 7,
+          "rank": 27,
           "value": 4,
-          "totalRanked": 12,
+          "totalRanked": 40,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -18507,13 +21665,13 @@
         },
         {
           "id": "loup-series-modded",
-          "title": "🐺 Top 1 Série Loup (Parties Moddées)",
-          "description": "1ère plus longue série Loup: 3 parties consécutives",
+          "title": "🐺 Top 4 Série Loup (Parties Moddées)",
+          "description": "4ème plus longue série Loup: 3 parties consécutives",
           "type": "good",
           "category": "series",
-          "rank": 1,
+          "rank": 4,
           "value": 3,
-          "totalRanked": 6,
+          "totalRanked": 28,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
@@ -18522,13 +21680,13 @@
         },
         {
           "id": "loss-series-modded",
-          "title": "💀 Top 4 Série de Défaites (Parties Moddées)",
-          "description": "4ème plus longue série de défaites: 4 parties consécutives",
+          "title": "💀 Top 28 Série de Défaites (Parties Moddées)",
+          "description": "28ème plus longue série de défaites: 4 parties consécutives",
           "type": "bad",
           "category": "series",
-          "rank": 4,
+          "rank": 28,
           "value": 4,
-          "totalRanked": 12,
+          "totalRanked": 41,
           "redirectTo": {
             "tab": "rankings",
             "subTab": "series",
