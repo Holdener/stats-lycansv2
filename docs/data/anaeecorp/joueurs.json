@@ -1,5 +1,5 @@
 {
-  "TotalRecords": 52,
+  "TotalRecords": 53,
   "Players": [
     {
       "Joueur": "Adrasse",
@@ -152,6 +152,14 @@
       "Twitch": null,
       "Youtube": null,
       "Couleur": "Rouge"
+    },
+    {
+      "Joueur": "LeFinch",
+      "SteamID": "76561198702026479",
+      "Image": null,
+      "Twitch": null,
+      "Youtube": null,
+      "Couleur": "Violet"
     },
     {
       "Joueur": "lepape_enrouelibre",
